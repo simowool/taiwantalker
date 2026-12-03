@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { getCollection, getEntry, render } from 'astro:content';
 import { SITE, CATEGORIES } from '../../site';
+import Glyph from '../../components/Glyph.astro';
 
 export async function getStaticPaths() {
   // Drafts (live: false) render in `npm run dev` so you can preview them,
@@ -51,7 +52,7 @@ const jsonLd = {
 <Base title={d.question} description={d.shortAnswer} canonical={url} jsonLd={jsonLd} noindex={!d.live}>
   <div class="spread">
     <aside class="rail sticky">
-      <div><span class="k">Section</span>{CATEGORIES[d.category]}</div>
+      <div class="section-mark"><Glyph name={d.category} /><span><span class="k">Section</span>{CATEGORIES[d.category]}</span></div>
       <div><span class="k">Published</span>{fmt(d.published)}</div>
       <div>
         <span class="k">Checked against {d.sources.length} official source{d.sources.length === 1 ? '' : 's'}</span>
@@ -64,6 +65,13 @@ const jsonLd = {
 
     <article>
       <h1>{d.question}</h1>
+
+      {d.image && (
+        <figure class="photo">
+          <img src={d.image.src} alt={d.image.alt} loading="eager" />
+          {d.image.credit && <figcaption>{d.image.credit}</figcaption>}
+        </figure>
+      )}
 
       <p class="short">{d.shortAnswer}</p>
 

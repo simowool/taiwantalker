@@ -1,0 +1,19 @@
+---
+/* One simple line glyph per category. 24×24, 1.6px strokes, inherits currentColor. */
+interface Props { name: string; class?: string; }
+const { name, class: cls = '' } = Astro.props;
+const paths: Record<string, string> = {
+  company: 'M4 20V6h10v14M14 10h6v10M7 9h1M7 12h1M7 15h1M10 9h1M10 12h1M10 15h1M17 13h1M17 16h1M9 20v-3h2v3',
+  visa:    'M3 6h18v12H3zM6 10h5M6 13h3M14 9.5h4v5h-4z',
+  tax:     'M7 3h10l1 18-3-2-3 2-3-2-3 2zM9 8h6M9 11h6M9 14h4',
+  banking: 'M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18',
+  health:  'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8v8M8 12h8',
+  housing: 'M3 11l9-7 9 7M5 10v10h14V10M10 20v-5h4v5',
+  family:  'M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM2 20c0-3.5 2.7-6 6-6s6 2.5 6 6M14 20c0-2.6 1.8-4.5 4-4.5s4 1.9 4 4.5',
+  life:    'M4 8h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM17 10h2a2 2 0 0 1 0 4h-2M6 4c0 1 1 1 1 2M10 4c0 1 1 1 1 2',
+};
+const d = paths[name] ?? paths.life;
+---
+<svg class={cls} viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d={d} />
+</svg>

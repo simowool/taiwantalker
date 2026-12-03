@@ -26,6 +26,10 @@ const answers = defineCollection({
       }),
     ).min(1),
     related: z.array(z.string()).default([]), // slugs of other answers
+    // Optional photo for the top of the page. Put the file in public/images/
+    // and reference it as /images/filename.jpg. Use your own photos of Taiwan,
+    // not stock. `credit` is shown under the photo.
+    image: z.object({ src: z.string(), alt: z.string(), credit: z.string().optional() }).optional(),
   }),
 });
 

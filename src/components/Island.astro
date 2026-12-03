@@ -1,0 +1,33 @@
+---
+/* A stylised Taiwan silhouette — the "sweet potato" (番薯) locals draw on napkins.
+   Deliberately simplified, not a map. Three dots mark the cities most readers land in. */
+interface Props { class?: string; labels?: boolean; }
+const { class: cls = '', labels = true } = Astro.props;
+---
+<svg class={cls} viewBox="0 0 230 330" role="img" aria-label="Stylised outline of Taiwan" xmlns="http://www.w3.org/2000/svg">
+  <path
+    d="M86 20
+       C 104 12, 128 8, 146 16
+       C 162 24, 170 52, 172 90
+       C 174 134, 170 178, 158 216
+       C 148 250, 136 284, 120 310
+       C 114 320, 106 324, 100 316
+       C 88 298, 72 272, 58 240
+       C 46 212, 38 178, 40 146
+       C 42 112, 50 80, 62 52
+       C 68 38, 76 26, 86 20 Z"
+    fill="var(--green)"
+  />
+  <g fill="var(--paper)">
+    <circle cx="140" cy="42" r="4.5" />
+    <circle cx="62" cy="158" r="4.5" />
+    <circle cx="80" cy="262" r="4.5" />
+  </g>
+  {labels && (
+    <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+      <text x="178" y="46" fill="var(--ink-2)">Taipei</text>
+      <text x="72" y="162" fill="var(--paper)">Taichung</text>
+      <text x="66" y="266" text-anchor="end" fill="var(--ink-2)">Kaohsiung</text>
+    </g>
+  )}
+</svg>

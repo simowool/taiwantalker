@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { SITE } from '../site';
+import Island from '../components/Island.astro';
 
 interface Props {
   title: string;
@@ -41,7 +42,7 @@ const current = (p: string) => (path === p ? 'page' : undefined);
   <body>
     <div class="page">
       <header class="masthead">
-        <a class="brand" href="/">Taiwan<span>Talker</span></a>
+        <a class="brand" href="/"><Island class="mark" labels={false} />Taiwan<span>Talker</span></a>
         <nav aria-label="Site">
           <a href="/" aria-current={current('/')}>Answers</a>
           <a href="/about" aria-current={current('/about')}>About</a>

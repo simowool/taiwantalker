@@ -2,6 +2,8 @@
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { SITE, CATEGORIES } from '../site';
+import Island from '../components/Island.astro';
+import Glyph from '../components/Glyph.astro';
 
 const answers = (await getCollection('answers', (a) => a.data.live))
   .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf());
@@ -31,8 +33,13 @@ const jsonLd = {
     </aside>
 
     <section>
-      <h1>Taiwan, explained. Every answer sourced.</h1>
-      <p class="standfirst">Opening a company, getting the Gold Card, enrolling in health insurance, filing tax, renting a flat: the questions foreigners actually ask, answered from the official rules rather than from forum memory.</p>
+      <div class="hero">
+        <div>
+          <h1>Taiwan, explained. Every answer sourced.</h1>
+          <p class="standfirst">Opening a company, getting the Gold Card, enrolling in health insurance, filing tax, renting a flat: the questions foreigners actually ask, answered from the official rules rather than from forum memory.</p>
+        </div>
+        <Island class="island" />
+      </div>
 
       {byCategory.length === 0 && (
         <p class="empty">The first answers are being written now. Leave your email below and we will send them when they are ready.</p>
@@ -42,7 +49,7 @@ const jsonLd = {
         <div class="contents">
           {byCategory.map((c) => (
             <>
-              <h2>{c.label}</h2>
+              <h2><Glyph name={c.key} /> {c.label}</h2>
               <ol>
                 {c.items.map((a) => (
                   <li>

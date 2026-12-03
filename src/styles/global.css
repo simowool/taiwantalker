@@ -89,6 +89,18 @@ h2:first-child { margin-top: 0; }
 p, li { max-width: var(--measure); }
 p { margin: 0 0 1rem; }
 
+/* ---------- illustration ---------- */
+.mark { width: 0.72em; height: 1.15em; vertical-align: -0.18em; margin-right: 0.35em; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) 11rem; column-gap: 2.5rem; align-items: start; }
+.island { width: 100%; height: auto; margin-top: 0.4rem; }
+@media (max-width: 899px) { .hero { grid-template-columns: 1fr; } .island { width: 7.5rem; margin: 0 0 2rem; } }
+.contents h2 svg { vertical-align: -0.35em; margin-right: 0.35em; color: var(--green); }
+.section-mark { display: flex; gap: 0.6rem; align-items: flex-start; color: var(--green); }
+.section-mark span { color: var(--ink-2); }
+.photo { margin: 0 0 1.75rem; max-width: calc(var(--measure) + 2.8rem); }
+.photo img { display: block; width: 100%; height: auto; }
+.photo figcaption { font-family: var(--sans); font-size: 0.75rem; color: var(--ink-3); margin-top: 0.4rem; }
+
 /* ---------- home ---------- */
 .standfirst {
   font-size: 1.2rem; line-height: 1.5; color: var(--ink-2); max-width: 34rem; margin: 0 0 3rem;

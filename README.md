@@ -30,8 +30,16 @@ Then: Google Search Console and Bing Webmaster → add the domain → submit `ht
    - `sources` — official sources only. `accessed` = the day you opened it.
    - `lastVerified` — the day you last confirmed every fact against the sources. Pages older than 6 months show a warning automatically.
    - `live: false` keeps the page out of the index, sitemap, RSS and search engines while drafting. Set `true` to publish.
-3. Keep the four body sections in order: What you need · Step by step · Common mistakes · Costs and timing.
-4. `npm run build` must pass. The schema rejects missing fields and bad URLs.
+3. Optional photo at the top of the page: drop the file in `public/images/` and add to the frontmatter:
+   ```yaml
+   image:
+     src: /images/moea-counter.jpg
+     alt: Counter at the MOEA company registration office, Taipei
+     credit: Photo: Taiwan Talker
+   ```
+   Use your own photos of real places (offices, counters, forms, streets). No stock photos. Keep files under 300 KB (resize to ~1600px wide).
+4. Keep the four body sections in order: What you need · Step by step · Common mistakes · Costs and timing.
+5. `npm run build` must pass. The schema rejects missing fields and bad URLs.
 
 ## Re-verifying an answer
 
