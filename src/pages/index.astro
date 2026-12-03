@@ -10,6 +10,9 @@ const byCategory = Object.keys(CATEGORIES)
   .map((key) => ({ key, label: CATEGORIES[key], items: answers.filter((a) => a.data.category === key) }))
   .filter((c) => c.items.length > 0);
 
+const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+const latest = answers[0]?.data.lastVerified;
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -19,22 +22,40 @@ const jsonLd = {
 };
 ---
 <Base title={SITE.name} description={`${SITE.tagline} Practical answers for foreigners living, working and doing business in Taiwan, each one cited to official sources.`} jsonLd={jsonLd}>
-  <h1>Taiwan, explained.</h1>
-  <p class="lead">Straight answers for foreigners living, working and doing business in Taiwan. Every answer cites the official source and shows when it was last verified.</p>
+  <div class="spread">
+    <aside class="rail sticky">
+      <div><span class="k">What this is</span>Practical answers about Taiwan, in English, for people who are not from here.</div>
+      <div><span class="k">How it works</span>One question per page. Official sources only. Every page shows when it was last checked.</div>
+      {answers.length > 0 && <div><span class="k">Answers</span>{answers.length}</div>}
+      {latest && <div><span class="k">Last verified</span>{fmt(latest)}</div>}
+    </aside>
 
-  {byCategory.length === 0 && <p>First answers are being written. Subscribe below to hear when they land.</p>}
-
-  {byCategory.map((c) => (
     <section>
-      <h2>{c.label}</h2>
-      <ul class="list">
-        {c.items.map((a) => (
-          <li>
-            <a href={`/answers/${a.id}`}>{a.data.question}</a>
-            <p>{a.data.shortAnswer}</p>
-          </li>
-        ))}
-      </ul>
+      <h1>Taiwan, explained. Every answer sourced.</h1>
+      <p class="standfirst">Opening a company, getting the Gold Card, enrolling in health insurance, filing tax, renting a flat: the questions foreigners actually ask, answered from the official rules rather than from forum memory.</p>
+
+      {byCategory.length === 0 && (
+        <p class="empty">The first answers are being written now. Leave your email below and we will send them when they are ready.</p>
+      )}
+
+      {byCategory.length > 0 && (
+        <div class="contents">
+          {byCategory.map((c) => (
+            <>
+              <h2>{c.label}</h2>
+              <ol>
+                {c.items.map((a) => (
+                  <li>
+                    <a class="q" href={`/answers/${a.id}`}>{a.data.question}</a>
+                    <p class="a">{a.data.shortAnswer}</p>
+                    <div class="when">Verified {fmt(a.data.lastVerified)}</div>
+                  </li>
+                ))}
+              </ol>
+            </>
+          ))}
+        </div>
+      )}
     </section>
-  ))}
+  </div>
 </Base>
