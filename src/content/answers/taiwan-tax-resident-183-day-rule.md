@@ -4,7 +4,7 @@ shortAnswer: "You are a Taiwan tax resident for a calendar year if you spend 183
 category: tax
 published: 2026-12-03
 lastVerified: 2026-12-03
-live: false
+live: true
 sources:
   - agency: "Ministry of Finance, Taxation Administration (eTax portal)"
     title: "Instructions for alien individual income tax"

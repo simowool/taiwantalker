@@ -4,7 +4,7 @@ shortAnswer: "If a Taiwan employer hires you, you join NHI on your first day of 
 category: health
 published: 2026-12-03
 lastVerified: 2026-12-03
-live: false
+live: true
 sources:
   - agency: "National Health Insurance Administration, Ministry of Health and Welfare"
     title: "Foreign Nationals who Reside in Taiwan with an ARC"
