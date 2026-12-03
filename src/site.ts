@@ -4,7 +4,7 @@ export const SITE = {
   tagline: 'Taiwan, explained. Every answer sourced.',
   url: 'https://taiwantalker.com',
   operator: 'the TaiwanTalker Team',
-  contactEmail: 'hello@taiwantalker.com', // change before launch
+  contactEmail: 'ask@taiwantalker.com', // change before launch
   // Buttondown: create a free account, then put your username here.
   // Leave empty to hide the subscribe form.
   buttondownUsername: 'taiwantalker',
