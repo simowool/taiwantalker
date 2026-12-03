@@ -23,7 +23,8 @@ sources:
     url: "https://goldcard.nat.gov.tw/cms-uploads/nhi-eligibility.pdf"
     accessed: 2026-12-03
     note: "Based on Article 21 of the Act for the Recruitment and Employment of Foreign Professionals, as amended effective 25 October 2021."
-related: []
+related:
+  - taiwan-tax-resident-183-day-rule
 ---
 
 The six-month wait depends on whether you work or run a business in Taiwan, not on which residence card you hold. Find your situation below.
