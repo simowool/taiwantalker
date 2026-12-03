@@ -1,0 +1,32 @@
+import { defineCollection, z } from 'astro:content';
+import { glob } from 'astro/loaders';
+
+const answers = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/answers' }),
+  schema: z.object({
+    // The question exactly as a reader would ask it. Becomes the H1.
+    question: z.string(),
+    // 2–3 sentences. Answer first, no hedging.
+    shortAnswer: z.string(),
+    category: z.enum(['company', 'visa', 'tax', 'banking', 'health', 'housing', 'family', 'life']),
+    // Date you last opened every source and confirmed the answer still holds.
+    lastVerified: z.coerce.date(),
+    published: z.coerce.date(),
+    // Set false to keep a page out of the index, sitemap and RSS while drafting.
+    live: z.boolean().default(false),
+    sources: z.array(
+      z.object({
+        // Official sources only: government sites, laws, gazettes.
+        agency: z.string(),
+        title: z.string(),
+        url: z.string().url(),
+        accessed: z.coerce.date(),
+        // If the source is Chinese-only, one line in English saying what it is.
+        note: z.string().optional(),
+      }),
+    ).min(1),
+    related: z.array(z.string()).default([]), // slugs of other answers
+  }),
+});
+
+export const collections = { answers };

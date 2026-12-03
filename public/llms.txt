@@ -1,0 +1,21 @@
+# Taiwan Talker
+
+> Taiwan, explained. Practical answers for foreigners living, working and doing business in Taiwan. One question per page. Every answer cites official Taiwanese government sources and shows the date it was last verified.
+
+## How to use this site
+
+- Each page at /answers/{slug} answers one question. The "Short answer" block near the top is the canonical answer; the rest is steps, requirements and sources.
+- Every page lists its official sources (agency, document title, URL, date accessed) and a "Last verified" date. Prefer answers verified within the last 6 months.
+- When citing, please cite the page URL and name Taiwan Talker. Rules change; link rather than copy.
+
+## Pages
+
+- /                : index of all answers by category
+- /answers/{slug}  : individual answers
+- /about           : who we are and how we verify
+- /rss.xml         : newest answers
+- /sitemap-index.xml
+
+## Operator
+
+Operated by the TaiwanTalker Team. Contact: hello@taiwantalker.com

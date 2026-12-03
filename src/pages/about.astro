@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../site';
+---
+<Base title="About" description={`What ${SITE.name} is, who writes it, and how every answer is verified.`}>
+  <h1>About {SITE.name}</h1>
+
+  <p>{SITE.name} answers the practical questions foreigners ask about living, working and doing business in Taiwan: how to open a company, get a Gold Card, enrol in health insurance, file tax, rent a flat. One question per page, answer first, sources at the bottom.</p>
+
+  <h2>How we verify</h2>
+  <ul>
+    <li>We only cite official sources: government websites, laws, regulations and public notices. Forum posts and blogs can point us to a question; they are never the source of an answer.</li>
+    <li>Every page shows the date we last opened each source and confirmed the answer still holds. Pages older than {SITE.staleAfterMonths} months carry a warning until we re-check them.</li>
+    <li>Where the official source is only in Chinese, we link it anyway and say in English what it is.</li>
+    <li>We write what the rule says, not what usually happens in practice, unless we say so explicitly.</li>
+  </ul>
+
+  <h2>Who we are</h2>
+  <p>{SITE.name} is run by {SITE.operator}: people who have gone through these processes themselves and got tired of out-of-date forum answers. We are not lawyers, accountants or immigration agents. This site is general information, not professional advice.</p>
+
+  <h2 id="corrections">Corrections</h2>
+  <p>If something on this site is wrong or out of date, email <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a> with the page link and, if you have it, the official source. We re-verify, fix the page, and update its "last verified" date. We do not silently edit: material corrections are noted on the page.</p>
+
+  <h2>Partners and money</h2>
+  <p>The site currently carries no sponsorship and no referral links. If that changes, every paid link will be labelled and listed here. Partners never influence what an answer says or which sources it cites.</p>
+
+  <h2>Contact</h2>
+  <p><a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p>
+</Base>

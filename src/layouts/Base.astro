@@ -1,0 +1,76 @@
+---
+import '../styles/global.css';
+import { SITE } from '../site';
+
+interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+  jsonLd?: object;
+  noindex?: boolean;
+}
+const { title, description, canonical, jsonLd, noindex = false } = Astro.props;
+const canonicalUrl = canonical ?? new URL(Astro.url.pathname, SITE.url).href;
+const pageTitle = title === SITE.name ? `${SITE.name} — ${SITE.tagline}` : `${title} — ${SITE.name}`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content={SITE.name} />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap">
+        <a class="brand" href="/">{SITE.name}</a>
+        <nav>
+          <a href="/">Answers</a>
+          <a href="/about">About</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        {SITE.buttondownUsername && (
+          <form
+            action={`https://buttondown.com/api/emails/embed-subscribe/${SITE.buttondownUsername}`}
+            method="post"
+            target="_blank"
+          >
+            <label for="bd-email" style="flex-basis:100%">New answers, once a month. No spam.</label>
+            <input type="email" name="email" id="bd-email" placeholder="you@example.com" required />
+            <button type="submit">Subscribe</button>
+          </form>
+        )}
+        <nav>
+          <a href="/about">About</a>
+          <a href="/about#corrections">Corrections</a>
+          <a href="/rss.xml">RSS</a>
+          <a href={`mailto:${SITE.contactEmail}`}>Contact</a>
+        </nav>
+        <p>Operated by {SITE.operator}. Every answer cites official sources and shows the date it was last verified. This is general information, not legal advice.</p>
+      </div>
+    </footer>
+    {SITE.cloudflareAnalyticsToken && (
+      <script
+        defer
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon={JSON.stringify({ token: SITE.cloudflareAnalyticsToken })}
+      />
+    )}
+  </body>
+</html>

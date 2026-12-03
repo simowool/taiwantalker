@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { SITE, CATEGORIES } from '../site';
+
+const answers = (await getCollection('answers', (a) => a.data.live))
+  .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf());
+
+const byCategory = Object.keys(CATEGORIES)
+  .map((key) => ({ key, label: CATEGORIES[key], items: answers.filter((a) => a.data.category === key) }))
+  .filter((c) => c.items.length > 0);
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE.name,
+  url: SITE.url,
+  description: SITE.tagline,
+};
+---
+<Base title={SITE.name} description={`${SITE.tagline} Practical answers for foreigners living, working and doing business in Taiwan, each one cited to official sources.`} jsonLd={jsonLd}>
+  <h1>Taiwan, explained.</h1>
+  <p class="lead">Straight answers for foreigners living, working and doing business in Taiwan. Every answer cites the official source and shows when it was last verified.</p>
+
+  {byCategory.length === 0 && <p>First answers are being written. Subscribe below to hear when they land.</p>}
+
+  {byCategory.map((c) => (
+    <section>
+      <h2>{c.label}</h2>
+      <ul class="list">
+        {c.items.map((a) => (
+          <li>
+            <a href={`/answers/${a.id}`}>{a.data.question}</a>
+            <p>{a.data.shortAnswer}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

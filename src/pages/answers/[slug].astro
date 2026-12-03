@@ -1,0 +1,97 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, getEntry, render } from 'astro:content';
+import { SITE, CATEGORIES } from '../../site';
+
+export async function getStaticPaths() {
+  // Drafts (live: false) render in `npm run dev` so you can preview them,
+  // but are left out of the production build, sitemap and RSS entirely.
+  const answers = await getCollection('answers', (a) => a.data.live || import.meta.env.DEV);
+  return answers.map((a) => ({ params: { slug: a.id }, props: { entry: a } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const d = entry.data;
+
+const fmt = (date: Date) => date.toISOString().slice(0, 10);
+const monthsSince = (date: Date) => (Date.now() - date.valueOf()) / (1000 * 60 * 60 * 24 * 30.4);
+const stale = monthsSince(d.lastVerified) > SITE.staleAfterMonths;
+
+const related = (await Promise.all(d.related.map((slug) => getEntry('answers', slug))))
+  .filter((r): r is NonNullable<typeof r> => !!r && r.data.live);
+
+const url = new URL(`/answers/${entry.id}`, SITE.url).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'FAQPage',
+      mainEntity: [{
+        '@type': 'Question',
+        name: d.question,
+        acceptedAnswer: { '@type': 'Answer', text: d.shortAnswer },
+      }],
+    },
+    {
+      '@type': 'Article',
+      headline: d.question,
+      description: d.shortAnswer,
+      url,
+      datePublished: d.published.toISOString(),
+      dateModified: d.lastVerified.toISOString(),
+      inLanguage: 'en',
+      author: { '@type': 'Organization', name: SITE.operator },
+      publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+      citation: d.sources.map((s) => ({ '@type': 'CreativeWork', name: s.title, url: s.url, publisher: { '@type': 'GovernmentOrganization', name: s.agency } })),
+    },
+  ],
+};
+---
+<Base title={d.question} description={d.shortAnswer} canonical={url} jsonLd={jsonLd} noindex={!d.live}>
+  <article>
+    <span class="cat">{CATEGORIES[d.category]}</span>
+    <h1>{d.question}</h1>
+
+    <div class="answer">
+      <strong>Short answer</strong>
+      {d.shortAnswer}
+    </div>
+
+    <p class="meta">
+      Last verified {fmt(d.lastVerified)} against {d.sources.length} official source{d.sources.length === 1 ? '' : 's'} ·
+      First published {fmt(d.published)}
+    </p>
+
+    {stale && (
+      <div class="stale">
+        This answer was last verified more than {SITE.staleAfterMonths} months ago. Rules may have changed since. Check the sources below before relying on it.
+      </div>
+    )}
+
+    <Content />
+
+    <h2>Sources</h2>
+    <ol class="sources">
+      {d.sources.map((s) => (
+        <li>
+          <span class="agency">{s.agency}</span> — <a href={s.url} rel="noopener">{s.title}</a> (accessed {fmt(s.accessed)})
+          {s.note && <div class="note">{s.note}</div>}
+        </li>
+      ))}
+    </ol>
+
+    {related.length > 0 && (
+      <>
+        <h2>Related questions</h2>
+        <ul>
+          {related.map((r) => <li><a href={`/answers/${r.id}`}>{r.data.question}</a></li>)}
+        </ul>
+      </>
+    )}
+
+    <p class="meta" style="margin-top:2.5rem">
+      Spotted an error or a rule that changed? <a href={`mailto:${SITE.contactEmail}?subject=Correction: ${encodeURIComponent(d.question)}`}>Tell us</a> and we will re-verify and update the page.
+    </p>
+  </article>
+</Base>
