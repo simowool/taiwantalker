@@ -1,0 +1,10 @@
+# Legacy site (pre-2026) URLs. The old site is gone; send its paths to the
+# new home page so visitors from old links never hit a 404.
+# When Search Console shows which old URLs still get impressions, add
+# one-to-one rules ABOVE the catch-alls, e.g.:
+#   /old-article-about-gold-card.php   /answers/how-do-i-get-a-taiwan-employment-gold-card   301
+
+/*.php            /   301
+/*.html           /   301
+/*.asp            /   301
+/index.php        /   301
