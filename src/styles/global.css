@@ -91,7 +91,7 @@ p { margin: 0 0 1rem; }
 
 /* ---------- illustration ---------- */
 .mark { width: 0.72em; height: 1.15em; vertical-align: -0.18em; margin-right: 0.35em; }
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) 11rem; column-gap: 2.5rem; align-items: start; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) 14rem; column-gap: 2.5rem; align-items: start; }
 .island { width: 100%; height: auto; margin-top: 0.4rem; }
 @media (max-width: 899px) { .hero { grid-template-columns: 1fr; } .island { width: 7.5rem; margin: 0 0 2rem; } }
 .contents h2 svg { vertical-align: -0.35em; margin-right: 0.35em; color: var(--green); }
