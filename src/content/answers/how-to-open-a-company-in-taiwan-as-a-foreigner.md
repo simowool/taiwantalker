@@ -37,6 +37,7 @@ sources:
     accessed: 2026-12-04
     note: "Formed in 2023 from the former Investment Commission."
 related:
+  - can-i-start-a-business-on-a-taiwan-gold-card
   - when-can-i-join-nhi-taiwan-six-month-wait
   - taiwan-tax-resident-183-day-rule
 ---

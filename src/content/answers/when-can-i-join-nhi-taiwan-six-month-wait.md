@@ -24,6 +24,7 @@ sources:
     accessed: 2026-12-03
     note: "Based on Article 21 of the Act for the Recruitment and Employment of Foreign Professionals, as amended effective 25 October 2021."
 related:
+  - can-i-start-a-business-on-a-taiwan-gold-card
   - taiwan-tax-resident-183-day-rule
 ---
 
