@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../site';
+---
+<Base title={`Search — ${SITE.name}`} description="Search every Taiwan Talker answer." noindex={true}>
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+  <section class="search-page">
+    <h1>Search the answers</h1>
+    <div id="search"></div>
+    <noscript><p>Search needs JavaScript. You can also browse the <a href="/">sections on the home page</a>.</p></noscript>
+  </section>
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', () => {
+      const ui = new PagefindUI({ element: '#search', showSubResults: true, showImages: false, resetStyles: false,
+        translations: { placeholder: 'Gold Card, NHI, 183 days…' } });
+      const q = new URLSearchParams(location.search).get('q');
+      if (q) ui.triggerSearch(q);
+    });
+  </script>
+</Base>

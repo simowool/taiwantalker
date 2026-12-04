@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection, getEntry, render } from 'astro:content';
-import { SITE, CATEGORIES } from '../../site';
+import { SITE, CATEGORIES, topicUrl } from '../../site';
 import Glyph from '../../components/Glyph.astro';
 
 export async function getStaticPaths() {
@@ -46,13 +46,22 @@ const jsonLd = {
       publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
       citation: d.sources.map((s) => ({ '@type': 'CreativeWork', name: s.title, url: s.url, publisher: { '@type': 'GovernmentOrganization', name: s.agency } })),
     },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+        { '@type': 'ListItem', position: 2, name: CATEGORIES[d.category], item: new URL(topicUrl(d.category), SITE.url).href },
+        { '@type': 'ListItem', position: 3, name: d.question, item: url },
+      ],
+    },
   ],
 };
 ---
 <Base title={d.question} description={d.shortAnswer} canonical={url} jsonLd={jsonLd} noindex={!d.live}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href={topicUrl(d.category)}>{CATEGORIES[d.category]}</a></nav>
   <div class="spread">
     <aside class="rail sticky">
-      <div class="section-mark"><Glyph name={d.category} /><span><span class="k">Section</span>{CATEGORIES[d.category]}</span></div>
+      <div class="section-mark"><Glyph name={d.category} /><span><span class="k">Section</span><a href={topicUrl(d.category)}>{CATEGORIES[d.category]}</a></span></div>
       <div><span class="k">Published</span>{fmt(d.published)}</div>
       <div>
         <span class="k">Checked against {d.sources.length} official source{d.sources.length === 1 ? '' : 's'}</span>
@@ -63,7 +72,7 @@ const jsonLd = {
       <div><a href="#sources">Jump to sources</a></div>
     </aside>
 
-    <article>
+    <article data-pagefind-body data-pagefind-filter={`section:${CATEGORIES[d.category]}`}>
       <h1>{d.question}</h1>
 
       {d.image && (
@@ -95,15 +104,15 @@ const jsonLd = {
       </ol>
 
       {related.length > 0 && (
-        <>
+        <div data-pagefind-ignore>
           <h2>Related questions</h2>
           <ul>
             {related.map((r) => <li><a href={`/answers/${r.id}`}>{r.data.question}</a></li>)}
           </ul>
-        </>
+        </div>
       )}
 
-      <p class="correction">
+      <p class="correction" data-pagefind-ignore>
         Spotted an error, or a rule that has changed? <a href={`mailto:${SITE.contactEmail}?subject=Correction: ${encodeURIComponent(d.question)}`}>Tell us</a>. We re-verify, fix the page and update the stamp.
       </p>
     </article>

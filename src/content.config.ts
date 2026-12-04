@@ -8,6 +8,9 @@ const answers = defineCollection({
     question: z.string(),
     // 2–3 sentences. Answer first, no hedging.
     shortAnswer: z.string(),
+    // Optional sub-group inside a category (e.g. 'Gold Card', 'APRC'). Hubs split
+    // into sub-groups once a category has enough answers to need them.
+    topic: z.string().optional(),
     category: z.enum(['company', 'visa', 'tax', 'banking', 'health', 'housing', 'family', 'life']),
     // Date you last opened every source and confirmed the answer still holds.
     lastVerified: z.coerce.date(),

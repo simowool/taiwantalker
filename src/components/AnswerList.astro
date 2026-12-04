@@ -1,0 +1,16 @@
+---
+// A list of answers: question, short answer, verified date.
+import type { CollectionEntry } from 'astro:content';
+interface Props { items: CollectionEntry<'answers'>[]; }
+const { items } = Astro.props;
+const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+---
+<ol>
+  {items.map((a) => (
+    <li>
+      <a class="q" href={`/answers/${a.id}`}>{a.data.question}</a>
+      <p class="a">{a.data.shortAnswer}</p>
+      <div class="when">Verified {fmt(a.data.lastVerified)}</div>
+    </li>
+  ))}
+</ol>

@@ -59,3 +59,11 @@ src/pages/rss.xml.ts        RSS feed
 public/robots.txt           allows all crawlers incl. AI
 public/llms.txt             guidance for AI crawlers
 ```
+
+## Structure at scale
+
+- URLs stay flat: every answer lives at `/answers/<slug>` and never moves.
+- Each category gets a hub at `/topics/<category>` (built automatically once it has a live answer). Intros live in `CATEGORY_INTROS` in `src/site.ts`.
+- Optional `topic:` in frontmatter (e.g. `topic: "Gold Card"`). Once a category has 12+ answers, its hub splits into sub-groups by topic.
+- Search is Pagefind, built after Astro (`npm run build` runs both). Only article bodies are indexed. Local search works with `npm run build && npm run preview`, not in `npm run dev`.
+- Breadcrumbs (Home › Section) appear on hubs and answers, with BreadcrumbList schema.

@@ -1,16 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-import { SITE, CATEGORIES } from '../site';
+import { SITE, CATEGORIES, CATEGORY_INTROS, topicUrl } from '../site';
+import AnswerList from '../components/AnswerList.astro';
 import Island from '../components/Island.astro';
 import Glyph from '../components/Glyph.astro';
 
 const answers = (await getCollection('answers', (a) => a.data.live))
   .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf());
 
-const byCategory = Object.keys(CATEGORIES)
-  .map((key) => ({ key, label: CATEGORIES[key], items: answers.filter((a) => a.data.category === key) }))
-  .filter((c) => c.items.length > 0);
+const sections = Object.keys(CATEGORIES)
+  .map((key) => ({ key, label: CATEGORIES[key], count: answers.filter((a) => a.data.category === key).length }));
+const LATEST = 8;
+const latestAnswers = answers.slice(0, LATEST);
 
 const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 const latest = answers[0]?.data.lastVerified;
@@ -41,36 +43,45 @@ const jsonLd = {
         <Island class="island" />
       </div>
 
-      {byCategory.length === 0 && (
+      {answers.length === 0 && (
         <p class="empty">The first answers are being written now. Leave your email below and we will send them when they are ready.</p>
       )}
 
-      {byCategory.length > 0 && (
+      <form class="searchbox" action="/search" method="get" role="search">
+        <label for="q" class="visually-hidden">Search all answers</label>
+        <input id="q" name="q" type="search" placeholder="Search: Gold Card, NHI, 183 days…" />
+        <button type="submit">Search</button>
+      </form>
+
+      <h2 class="kicker">Sections</h2>
+      <ul class="sections">
+        {sections.map((c) => (
+          <li class={c.count === 0 ? 'soon' : ''}>
+            {c.count > 0
+              ? <a href={topicUrl(c.key)}><Glyph name={c.key} /><span class="name">{c.label}</span><span class="n">{c.count} answer{c.count === 1 ? '' : 's'}</span></a>
+              : <span><Glyph name={c.key} /><span class="name">{c.label}</span><span class="n">Coming</span></span>}
+            <p>{CATEGORY_INTROS[c.key]}</p>
+          </li>
+        ))}
+      </ul>
+
+      {latestAnswers.length > 0 && (
         <div class="contents">
-          <h2><Glyph name="housing" /> Data</h2>
-          <ol>
-            <li>
-              <a class="q" href="/rent">How much does it cost to rent in Taiwan, district by district?</a>
-              <p class="a">Median monthly rents for 149 districts in seven cities, by type of home, from the Ministry of the Interior.</p>
-              <div class="when">Verified 4 Dec 2026</div>
-            </li>
-          </ol>
-          {byCategory.map((c) => (
-            <>
-              <h2><Glyph name={c.key} /> {c.label}</h2>
-              <ol>
-                {c.items.map((a) => (
-                  <li>
-                    <a class="q" href={`/answers/${a.id}`}>{a.data.question}</a>
-                    <p class="a">{a.data.shortAnswer}</p>
-                    <div class="when">Verified {fmt(a.data.lastVerified)}</div>
-                  </li>
-                ))}
-              </ol>
-            </>
-          ))}
+          <h2>Latest answers</h2>
+          <AnswerList items={latestAnswers} />
         </div>
       )}
+
+      <div class="contents">
+        <h2><Glyph name="housing" /> Data</h2>
+        <ol>
+          <li>
+            <a class="q" href="/rent">How much does it cost to rent in Taiwan, district by district?</a>
+            <p class="a">Median monthly rents for 149 districts in seven cities, by type of home, from the Ministry of the Interior.</p>
+            <div class="when">Verified 4 Dec 2026</div>
+          </li>
+        </ol>
+      </div>
     </section>
   </div>
 </Base>
