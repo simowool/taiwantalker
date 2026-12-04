@@ -30,6 +30,7 @@ sources:
     url: "https://goldcard.nat.gov.tw/en/apply/step-2/new-applicant/"
     accessed: 2026-12-04
 related:
+  - how-to-apply-for-taiwan-gold-card-step-by-step
   - can-i-start-a-business-on-a-taiwan-gold-card
   - taiwan-aprc-permanent-residency-how-many-years
   - bring-spouse-and-children-to-taiwan-can-they-work
