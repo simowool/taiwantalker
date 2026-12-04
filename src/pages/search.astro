@@ -11,11 +11,15 @@ import { SITE } from '../site';
   </section>
   <script is:inline src="/pagefind/pagefind-ui.js"></script>
   <script is:inline>
-    window.addEventListener('DOMContentLoaded', () => {
+    // Cloudflare may run this after DOMContentLoaded has already fired, so start either way.
+    const start = () => {
+      if (!window.PagefindUI) return setTimeout(start, 50);
       const ui = new PagefindUI({ element: '#search', showSubResults: true, showImages: false, resetStyles: false,
         translations: { placeholder: 'Gold Card, NHI, 183 days…' } });
       const q = new URLSearchParams(location.search).get('q');
       if (q) ui.triggerSearch(q);
-    });
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+    else start();
   </script>
 </Base>
