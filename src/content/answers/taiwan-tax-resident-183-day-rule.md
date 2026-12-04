@@ -22,6 +22,7 @@ sources:
     accessed: 2026-12-03
     note: "Monthly minimum wage NT$29,500 from 1 January 2026."
 related:
+  - taiwan-18-percent-withholding-refund
   - when-can-i-join-nhi-taiwan-six-month-wait
 ---
 
