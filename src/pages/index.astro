@@ -47,6 +47,14 @@ const jsonLd = {
 
       {byCategory.length > 0 && (
         <div class="contents">
+          <h2><Glyph name="housing" /> Data</h2>
+          <ol>
+            <li>
+              <a class="q" href="/rent">How much does it cost to rent in Taiwan, district by district?</a>
+              <p class="a">Median monthly rents for 149 districts in seven cities, by type of home, from the Ministry of the Interior.</p>
+              <div class="when">Verified 4 Dec 2026</div>
+            </li>
+          </ol>
           {byCategory.map((c) => (
             <>
               <h2><Glyph name={c.key} /> {c.label}</h2>

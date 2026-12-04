@@ -1,0 +1,214 @@
+---
+// Rent by district. Data: src/data/rent-2026h1.json (replace each half-year,
+// then update the import below and the dates in that file).
+import Base from '../layouts/Base.astro';
+import Glyph from '../components/Glyph.astro';
+import { SITE } from '../site';
+import data from '../data/rent-2026h1.json';
+
+type Row = [string, string, number | null, number | null, number | null, number | null, number | null, number | null, number | null, number | null];
+type City = { id: string; en: string; zh: string; ov: number; wh: number; st: number; rm: number; n: number; rows: Row[] };
+const cities = data.cities as unknown as City[];
+
+const fmtDate = (s: string) => new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+const nt = (n: number) => 'NT$' + n.toLocaleString('en-US');
+const districts = cities.reduce((a, c) => a + c.n, 0);
+
+const title = 'How much does it cost to rent in Taiwan, district by district?';
+const shortAnswer =
+  'Greater Taipei is the most expensive place to rent: a studio costs a median NT$15,000 a month in Taipei and NT$14,000 in New Taipei. In Taichung and Kaohsiung the same studio is about NT$8,000; in Tainan, NT$7,500.';
+
+// First render (no JavaScript): Taipei, studios, highest first.
+const first = cities[0];
+const firstRows = first.rows
+  .filter((r) => typeof r[6] === 'number')
+  .sort((a, b) => (b[6] as number) - (a[6] as number));
+const firstMax = Math.max(...firstRows.map((r) => r[6] as number));
+
+const url = new URL('/rent', SITE.url).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Dataset',
+      name: 'Median rent by district in Taiwan’s major cities, first half of 2026',
+      description: `Median monthly rents for ${districts} districts in Taipei, New Taipei, Taoyuan, Hsinchu County, Taichung, Tainan and Kaohsiung, by type of home, from the Ministry of the Interior’s rent statistics.`,
+      url,
+      temporalCoverage: data.period,
+      spatialCoverage: 'Taiwan',
+      creator: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+      isBasedOn: 'https://moisagis.moi.gov.tw/rent/',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [{ '@type': 'Question', name: title, acceptedAnswer: { '@type': 'Answer', text: shortAnswer } }],
+    },
+  ],
+};
+---
+<Base title="Rent by district" description={shortAnswer} canonical={url} jsonLd={jsonLd}>
+  <div class="spread">
+    <aside class="rail sticky">
+      <div class="section-mark"><Glyph name="housing" /><span><span class="k">Section</span>Housing</span></div>
+      <div><span class="k">Cities</span>Taipei, New Taipei, Taoyuan, Hsinchu, Taichung, Tainan, Kaohsiung</div>
+      <div><span class="k">Data period</span>Leases in force at {fmtDate(data.period)}</div>
+      <div><span class="k">Next official update</span>Early 2027</div>
+      <div>
+        <span class="k">Checked against 2 official sources</span>
+        <span class="stamp" aria-label={`Last verified ${fmtDate(data.verified)}`}>Verified<b>{fmtDate(data.verified)}</b></span>
+      </div>
+      <div><a href="#sources">Jump to sources</a></div>
+    </aside>
+
+    <article class="rent-page">
+      <h1>{title}</h1>
+      <p class="short">{shortAnswer}</p>
+      <p class="stale">These figures are a floor, not an asking price. They come from leases registered for the government rent subsidy, which has an income cap (in Taipei, a single applicant must earn under about NT$730,000 a year). Newer and better-placed homes, and most listings you will see online, cost more.</p>
+
+      <h2>The cities compared</h2>
+      <p>Median monthly rent, in New Taiwan dollars.</p>
+      <div class="rent-scroll">
+        <table>
+          <thead><tr><th>City</th><th class="num">All homes</th><th class="num">Whole flat</th><th class="num">Studio</th><th class="num">Room</th></tr></thead>
+          <tbody>
+            {data.summary.map((s) => (
+              <tr><td>{s.en} <span class="zh">{s.zh}</span></td><td class="num">{nt(s.ov)}</td><td class="num">{nt(s.wh)}</td><td class="num">{nt(s.st)}</td><td class="num">{nt(s.rm)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="by-district">Median rent by district</h2>
+      <p>Choose a city and a type of home.</p>
+
+      <div class="rent-cities" role="group" aria-label="City">
+        {cities.map((c, i) => <button type="button" data-city={c.id} aria-pressed={i === 0 ? 'true' : 'false'}>{c.en}</button>)}
+      </div>
+      <div class="rent-types" role="group" aria-label="Type of home">
+        <button type="button" data-type="st" aria-pressed="true">Studio</button>
+        <button type="button" data-type="rm" aria-pressed="false">Room in a shared flat</button>
+        <button type="button" data-type="wh" aria-pressed="false">Whole flat</button>
+        <button type="button" data-type="ov" aria-pressed="false">All homes</button>
+      </div>
+
+      <p class="rent-head"><strong id="rent-city">{first.en} · {first.zh}</strong> <span id="rent-line">Studio: city median {nt(first.st)} a month</span></p>
+      <div class="rent-scroll">
+        <table class="rent-table">
+          <thead><tr><th>District</th><th><span class="sr">Relative rent</span></th><th class="num">Median</th><th class="num" id="rent-extra">Per ping</th></tr></thead>
+          <tbody id="rent-body">
+            {firstRows.map((r) => (
+              <tr>
+                <td>{r[0]}<span class="zh block">{r[1]}</span></td>
+                <td><span class="bar"><span style={`width:${(((r[6] as number) / firstMax) * 100).toFixed(1)}%`}></span></span></td>
+                <td class="num"><strong>{nt(r[6] as number)}</strong></td>
+                <td class="num small">{typeof r[9] === 'number' ? nt(r[9]) : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="rent-note" id="rent-note">Per ping is the median monthly rent per ping of private floor area. Districts with too few leases to publish are not shown.</p>
+
+      <h2>What moves the price</h2>
+      <ul>
+        <li><strong>Building age.</strong> Homes under five years old rent for about 20% more than those six to 30 years old, which in turn cost 10–20% more than older ones.</li>
+        <li><strong>A lift.</strong> Studios and whole flats in buildings of six floors or more run 20–30% above walk-ups of five floors or fewer.</li>
+        <li><strong>What is rented, not just where.</strong> Suburbs such as Linkou or Wugu can top the “all homes” ranking because most rentals there are whole flats in new buildings, while central districts have more small rooms.</li>
+      </ul>
+
+      <h2>Words you will see in listings</h2>
+      <table>
+        <thead><tr><th>Term</th><th>What it means</th></tr></thead>
+        <tbody>
+          <tr><td>整層 · whole flat</td><td>The entire unit, usually two or three bedrooms.</td></tr>
+          <tr><td>獨立套房 · studio</td><td>Your own room and bathroom, often with a small kitchenette.</td></tr>
+          <tr><td>分租套房 · ensuite room</td><td>A room with its own bathroom inside a shared flat.</td></tr>
+          <tr><td>雅房 · room</td><td>A room in a shared flat; the bathroom is shared too.</td></tr>
+          <tr><td>坪 · ping</td><td>Taiwan’s unit of floor area: 1 ping ≈ 3.31 m² ≈ 35.6 sq ft. Per-ping rents here use private floor area only.</td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="sources">Sources</h2>
+      <ol class="sources">
+        <li>
+          <span class="agency">Ministry of the Interior, Department of Land Administration</span>, <a href="https://www.moi.gov.tw/News_Content.aspx?n=2&s=340252" rel="noopener">Rent statistics, first half of 2026 (115年上半年租金統計)</a>
+          <span class="meta">Released {fmtDate(data.released)} · accessed {fmtDate(data.verified)}</span>
+          <span class="note">833,000 subsidised leases in force at 31 March 2026. In Chinese.</span>
+        </li>
+        <li>
+          <span class="agency">Ministry of the Interior</span>, <a href="https://moisagis.moi.gov.tw/rent/" rel="noopener">Rent lookup map (租金查詢平台)</a>
+          <span class="meta">Accessed {fmtDate(data.verified)}</span>
+          <span class="note">District medians by type of home. In Chinese; may not open from outside Taiwan.</span>
+        </li>
+      </ol>
+
+      <p class="correction">
+        Spotted an error, or a figure that has changed? <a href={`mailto:${SITE.contactEmail}?subject=Correction: Rent by district`}>Tell us</a>. We re-verify, fix the page and update the stamp.
+      </p>
+    </article>
+  </div>
+
+  <script type="application/json" id="rent-data" set:html={JSON.stringify(cities)} />
+  <script is:inline>
+    (() => {
+      const cities = JSON.parse(document.getElementById('rent-data').textContent);
+      const T = {
+        st: { label: 'Studio', i: 6, ping: 9, key: 'st', note: 'Per ping is the median monthly rent per ping of private floor area.' },
+        rm: { label: 'Room in a shared flat', i: 7, ping: null, key: 'rm', note: 'Combines ensuite rooms and rooms with a shared bathroom. No per-area figure is published for rooms.' },
+        wh: { label: 'Whole flat', i: 5, ping: 8, key: 'wh', note: 'Per ping is the median monthly rent per ping of private floor area.' },
+        ov: { label: 'All homes', i: 2, ping: null, key: 'ov', note: 'Middle half is the range from the 25th to the 75th percentile of all leases, every type of home together.' },
+      };
+      let city = cities[0].id, type = 'st';
+      const nt = (n) => 'NT$' + Number(n).toLocaleString('en-US');
+      const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+      const render = () => {
+        const c = cities.find((x) => x.id === city), t = T[type];
+        const rows = c.rows.map((r) => ({ r, v: r[t.i] })).sort((a, b) => (typeof b.v === 'number' ? b.v : -1) - (typeof a.v === 'number' ? a.v : -1));
+        const max = Math.max(...rows.filter((x) => typeof x.v === 'number').map((x) => x.v), 1);
+        const missing = rows.some((x) => typeof x.v !== 'number');
+        document.getElementById('rent-body').innerHTML = rows.map(({ r, v }) => {
+          const has = typeof v === 'number';
+          const extra = !has ? '' : type === 'ov' ? nt(r[3]) + '–' + Number(r[4]).toLocaleString('en-US') : t.ping ? (typeof r[t.ping] === 'number' ? nt(r[t.ping]) : '—') : '';
+          return '<tr><td>' + esc(r[0]) + '<span class="zh block">' + esc(r[1]) + '</span></td>' +
+            '<td><span class="bar"><span style="width:' + (has ? (v / max * 100).toFixed(1) : 0) + '%"></span></span></td>' +
+            '<td class="num">' + (has ? '<strong>' + nt(v) + '</strong>' : '<span class="small muted">Too few leases</span>') + '</td>' +
+            '<td class="num small">' + extra + '</td></tr>';
+        }).join('');
+        document.getElementById('rent-city').textContent = c.en + ' · ' + c.zh;
+        document.getElementById('rent-line').textContent = t.label + ': city median ' + nt(c[t.key]) + ' a month';
+        document.getElementById('rent-extra').textContent = type === 'ov' ? 'Middle half' : t.ping ? 'Per ping' : '';
+        document.getElementById('rent-note').textContent = t.note + (missing ? ' “Too few leases” means the Ministry publishes no figure because the district has fewer than 40 leases of this type.' : '') + ' Districts with too few leases overall are not listed.';
+        document.querySelectorAll('[data-city]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.city === city)));
+        document.querySelectorAll('[data-type]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.type === type)));
+      };
+      document.querySelectorAll('[data-city]').forEach((b) => b.addEventListener('click', () => { city = b.dataset.city; render(); }));
+      document.querySelectorAll('[data-type]').forEach((b) => b.addEventListener('click', () => { type = b.dataset.type; render(); }));
+    })();
+  </script>
+</Base>
+
+<style is:global>
+  .rent-page .rent-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: .5rem 0 1.5rem; max-width: 48rem; }
+  .rent-page .rent-scroll table { min-width: 32rem; margin: 0; max-width: none; }
+  .rent-page table { max-width: 48rem; }
+  .rent-page .num { text-align: right !important; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .rent-page .zh { font-family: var(--sans); font-size: .72rem; color: var(--ink-3); }
+  .rent-page .zh.block { display: block; }
+  .rent-page .small { font-family: var(--sans); font-size: .78rem; color: var(--ink-2); }
+  .rent-page .muted { color: var(--ink-3); }
+  .rent-page .sr { position: absolute; left: -9999px; }
+  .rent-page .rent-table td:nth-child(2) { width: 45%; }
+  .rent-page .bar { display: block; height: 10px; background: var(--green-tint); }
+  .rent-page .bar > span { display: block; height: 100%; background: var(--green); }
+  .rent-page .rent-cities, .rent-page .rent-types { display: flex; flex-wrap: wrap; font-family: var(--sans); font-size: .85rem; }
+  .rent-page .rent-cities { gap: .45rem; margin: .25rem 0 .75rem; }
+  .rent-page .rent-cities button { min-height: 44px; padding: .5rem .85rem; border: 1px solid var(--ink-3); background: var(--paper); color: var(--ink); font: inherit; cursor: pointer; }
+  .rent-page .rent-cities button[aria-pressed='true'] { background: var(--green); border-color: var(--green); color: #fff; font-weight: 500; }
+  .rent-page .rent-types { border-bottom: 1px solid var(--rule); margin-bottom: 1.4rem; }
+  .rent-page .rent-types button { min-height: 44px; padding: .55rem 0 .5rem; margin: 0 1.1rem -1px 0; border: 0; border-bottom: 3px solid transparent; background: transparent; color: var(--ink-2); font: inherit; cursor: pointer; }
+  .rent-page .rent-types button[aria-pressed='true'] { border-bottom-color: var(--green); color: var(--ink); font-weight: 600; }
+  .rent-page .rent-head { margin: 0 0 .25rem; }
+  .rent-page .rent-head strong { font-weight: 600; font-size: 1.15rem; margin-right: .8rem; }
+  .rent-page .rent-head span { font-family: var(--sans); font-size: .8rem; color: var(--ink-2); }
+  .rent-page .rent-note { font-family: var(--sans); font-size: .75rem; color: var(--ink-3); max-width: 42rem; }
+</style>

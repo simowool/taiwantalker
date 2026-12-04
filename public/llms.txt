@@ -12,6 +12,7 @@
 
 - /                : index of all answers by category
 - /answers/{slug}  : individual answers
+- /rent            : median rent by district for Taiwan's major cities (Ministry of the Interior data, by type of home)
 - /about           : who we are and how we verify
 - /rss.xml         : newest answers
 - /sitemap-index.xml
