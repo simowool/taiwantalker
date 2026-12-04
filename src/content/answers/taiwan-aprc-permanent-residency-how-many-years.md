@@ -26,6 +26,7 @@ sources:
     accessed: 2026-12-04
     note: "Monthly minimum wage NT$29,500 from 1 January 2026."
 related:
+  - bring-spouse-and-children-to-taiwan-can-they-work
   - can-i-start-a-business-on-a-taiwan-gold-card
   - taiwan-tax-resident-183-day-rule
   - when-can-i-join-nhi-taiwan-six-month-wait
