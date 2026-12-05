@@ -1,0 +1,30 @@
+# Article queue
+
+The scheduled writer takes the first unchecked item, marks it `[x]` with its slug, and writes it.
+If the queue is empty, the writer researches one new question (see the bottom of this file) and writes that.
+To change priorities, reorder or add lines here. Hints after the dash are starting points, not sources to cite blindly.
+
+- [ ] Can I convert my foreign driver's licence in Taiwan without a test? (life) — BOCA page on converting a foreign licence; Gold Card FAQ on driving licences; Highway Bureau reciprocity list
+- [ ] What is the maximum deposit a landlord in Taiwan can ask for, and what must the lease include? (housing) — Rental Housing Market Development and Regulation Act (law.moj.gov.tw); MOI standard residential lease contract. Link to /rent
+- [ ] If I leave Taiwan for a while, what happens to my NHI? (health) — NHI Q&A on staying abroad (nhi.gov.tw/en)
+- [ ] Do I need a Taiwanese partner or director to open a company in Taiwan? (company) — Company Act; DIR FAQ; link to the company answer
+- [ ] How do I hire my first employee in Taiwan? (company) — Ministry of Labor, Bureau of Labor Insurance English pages: labour insurance, labour pension 6%, minimum wage
+- [ ] How do I check that a Taiwan company is real? (company) — MOEA company registration lookup (findbiz); unified business number
+- [ ] Do I need a Taiwan company to invoice Taiwan clients? (tax) — MOF eTax: non-resident income, withholding on service fees, uniform invoices
+- [ ] Can a foreigner buy property in Taiwan? (housing) — Land Act art. 18; MOI Department of Land Administration reciprocity list
+- [ ] How much does NHI cost each month for a foreigner? (health) — NHIA premium pages; premium rate; dependants
+- [ ] How do I file my Taiwan income tax return as a foreigner? (tax) — eTax English: May filing season, online filing, documents
+- [ ] What is the Gold Card tax break on income over NT$3 million? (tax) — MOF regulations (amended 2026); Gold Card FAQ on tax
+- [ ] How do I get a Taiwan credit card as a foreigner? (banking) — Gold Card Banking and Finance page; FSC pages; June 2026 one-stop pilot (official sources only)
+- [ ] How do I send money out of Taiwan, and are there limits? (banking) — Central Bank foreign exchange rules (NT$ 5 million per-transaction declaration, annual quota)
+- [ ] Can I invest in Taiwan stocks as a foreigner? (banking) — FSC; TWSE foreign investor registration
+- [ ] Can I work part-time on a student ARC in Taiwan? (visa) — Workforce Development Agency student work permit; 20 hours/week rule
+- [ ] How does an employer get me a work permit in Taiwan? (visa) — Workforce Development Agency, Employment Service Act art. 46; salary threshold
+- [ ] Do I have to tell immigration when I move house in Taiwan? (visa) — NIA address change rules; Gold Card FAQ on updating address
+- [ ] Can my child go to a public school in Taiwan? (family) — Ministry of Education; local education bureau enrolment rules for foreign children
+- [ ] How do I get a mobile phone number in Taiwan as a foreigner? (life) — NCC rules on SIM registration and ID requirements
+- [ ] Do foreigners get a labour pension in Taiwan, and can I take it with me? (company) — Bureau of Labor Insurance: Labor Pension Act, foreign spouses/APRC holders, lump-sum withdrawal on leaving
+
+## When the queue is empty
+
+Find one new question that real people ask repeatedly (Reddit r/taiwan, r/TaiwanGoldCard, Google autocomplete on "taiwan foreigner …"). It must have at least one official English or Chinese source and must not duplicate an existing answer. Add it here as `[x]` with its slug, then write it.

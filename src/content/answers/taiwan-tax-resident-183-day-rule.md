@@ -68,3 +68,7 @@ If you end the year with 183 days or more, you file as a resident in May and the
 ## What changes next year
 
 The 6% threshold follows the minimum wage, which is reset every January. We will update this page when the 2027 figure takes effect.
+
+## What we could not confirm
+
+- **Same-day trips.** The eTax instructions say the day you arrive doesn't count and the day you leave does [1]. They don't say how a trip out and back on the same day is counted.

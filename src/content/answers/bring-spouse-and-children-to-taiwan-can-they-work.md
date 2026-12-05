@@ -57,7 +57,7 @@ For their residence to count, you must be working in Taiwan under the Employment
 - **From you:** a copy of your own ARC or Gold Card.
 - **Translations:** documents not in Chinese may need a verified Chinese translation.
 
-A police certificate is generally not required for dependents. The exception is a spouse you married after you arrived in Taiwan [2]. The application asks for your address in Taiwan but doesn't ask you to prove it, so a hotel booking or planned home is fine [1].
+Dependants don't need a police certificate, except a spouse you married after you arrived in Taiwan [2]. The application asks for your address in Taiwan but doesn't ask you to prove it, so a hotel booking or planned home is fine [1].
 
 ## Can your spouse work?
 

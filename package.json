@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "check:answers": "node scripts/check-answers.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.11",

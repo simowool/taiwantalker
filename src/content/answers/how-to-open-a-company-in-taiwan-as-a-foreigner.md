@@ -47,7 +47,7 @@ Setting up the company and getting the right to live in Taiwan are two separate 
 
 ## Three decisions before you start
 
-1. **Company type.** The common choices are a limited company (有限公司), a company limited by shares (股份有限公司) and a close company (閉鎖性股份有限公司). The Gold Card Office generally suggests a close company for startups, but a sole founder has to use a limited company [3].
+1. **Company type.** The common choices are a limited company (有限公司), a company limited by shares (股份有限公司) and a close company (閉鎖性股份有限公司). The Gold Card Office suggests a close company for startups, but a sole founder has to use a limited company [3].
 2. **Your industry.** Some industries are closed or restricted to foreign investors. Check the Department of Investment Review's negative list first [1][3].
 3. **Your capital.** Taiwan's Company Act no longer sets a minimum, so there is no minimum investment [1]. Some licensed industries set their own. Capital can be cash, machinery or raw materials, or intellectual property such as patents and trademarks [1].
 
