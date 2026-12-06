@@ -31,11 +31,31 @@ sources:
     url: "https://www.boca.gov.tw/cp-208-455-25fff-2.html"
     accessed: 2026-12-05
     note: "How the licence and translation must be authenticated. Page last updated 2017."
-  - agency: "Ministry of Foreign Affairs (published by the Highway Bureau)"
-    title: "主要國家（地區）對我國國際、國內駕駛執照態度一覽表 (Asia), 24 March 2023"
-    url: "https://ws.thb.gov.tw/001/Upload/436/relfile/12823/162050/d1309189-477f-493b-a321-88ca3167e93e.pdf"
+  - agency: "Highway Bureau, Ministry of Transportation and Communications"
+    title: "主要國家駕照互惠情形一覽表 (Driving licence reciprocity tables for major countries)"
+    url: "https://www.thb.gov.tw/News_Download.aspx?n=561&sms=12823"
     accessed: 2026-12-05
-    note: "Chinese only. Country-by-country reciprocity table for Asia; other regions are in separate files."
+    note: "Chinese only. Download page for the six regional tables, last updated 5 December 2026; files updated between January and October 2026."
+  - agency: "Ministry of Foreign Affairs (published by the Highway Bureau)"
+    title: "主要國家（地區）對我國國際、國內駕駛執照態度一覽表: 亞洲 (Asia)"
+    url: "https://ws.thb.gov.tw/001/Upload/436/relfile/12823/162050/fe2c5641-844c-4c30-ac80-a9a7abf6798e.pdf"
+    accessed: 2026-12-05
+    note: "Chinese only. Header dated 24 March 2023, with later entries up to 2025."
+  - agency: "Ministry of Foreign Affairs (published by the Highway Bureau)"
+    title: "主要國家（地區）對我國國際、國內駕駛執照態度一覽表: 北美洲 (North America)"
+    url: "https://ws.thb.gov.tw/001/Upload/436/relfile/12823/1012/04d8b024-07c3-4cb8-b710-7486135603da.pdf"
+    accessed: 2026-12-05
+    note: "Chinese only. US state by state and Canadian provinces. Header dated 7 December 2015, with entries amended up to 2024."
+  - agency: "Ministry of Foreign Affairs (published by the Highway Bureau)"
+    title: "主要國家（地區）對我國國際、國內駕駛執照態度一覽表: 歐洲 (Europe)"
+    url: "https://ws.thb.gov.tw/001/Upload/436/relfile/12823/955/b2b4d5c4-e41a-4453-b55e-dfeedc24003b.pdf"
+    accessed: 2026-12-05
+    note: "Chinese only. Header dated 7 April 2016, with later entries."
+  - agency: "Ministry of Foreign Affairs (published by the Highway Bureau)"
+    title: "主要國家（地區）對我國國際、國內駕駛執照態度一覽表: 澳洲及大洋洲 (Australia and Oceania)"
+    url: "https://ws.thb.gov.tw/001/Upload/436/relfile/12823/980/85c7bf7e-17f0-400a-849d-2d66f004242d.pdf"
+    accessed: 2026-12-05
+    note: "Chinese only. Australia state by state and New Zealand, with entries up to 2025."
 related:
   - how-to-open-a-bank-account-in-taiwan-as-a-foreigner
   - how-to-apply-for-taiwan-gold-card-step-by-step
@@ -54,7 +74,26 @@ Taiwan swaps foreign licences on the principle of "equality and reciprocity": it
 | A mainland China licence | You must pass a written test [1][2] |
 | A learner, provisional, probationary or temporary licence | Not accepted [2] |
 
-The Taipei office tells you to check the Ministry of Foreign Affairs reciprocity table before you do anything else [2]. The table is split by region and lists, for each country, whether it lets Taiwanese drivers exchange without a test [6]. For example, the Asia table dated 24 March 2023 marks South Korea as allowing a test-free exchange [6]. If your country is not clearly covered, call your local Motor Vehicles Office [5].
+The Taipei office tells you to check the reciprocity tables before you do anything else [2]. The Highway Bureau publishes them in six regional files [6]. Each one shows whether a country, or a US state, Canadian province or Australian state, lets Taiwanese drivers swap their licence without a test [7][8][9][10]. Under reciprocity, that is what decides whether Taiwan swaps yours [5].
+
+## What the tables say for common countries
+
+| Where your licence is from | Does it let Taiwanese drivers swap without a test? |
+| --- | --- |
+| Japan | Yes [7] |
+| Singapore | No: a written test is needed [7] |
+| Malaysia | No: it stopped all foreign licence conversions on 19 May 2025 [7] |
+| United Kingdom | Yes, for cars and light motorcycles [9] |
+| Germany | Yes, cars only [9] |
+| Spain, Sweden | No [9] |
+| Canada: Ontario, British Columbia, Alberta, Quebec | Yes, for cars [8] |
+| United States: Texas, Washington, New Jersey, Pennsylvania, Georgia | Yes, for cars [8] |
+| United States: California, New York, Illinois, Michigan | No [8] |
+| United States: Oregon, Utah, Virginia | A written test, but no road test [8] |
+| New Zealand | No [10] |
+| Australia: South Australia, Northern Territory | No, since 1 May 2025 [10] |
+
+These are Chinese-language tables with crowded columns, and many rows carry extra conditions such as minimum age or a set time since arrival [8][9][10]. Look up your own state or country in the file for your region, and confirm with your local Motor Vehicles Office before you pay for verification and translation [5].
 
 ## What to bring
 
@@ -95,7 +134,8 @@ An IDP from a reciprocal country lets you drive for up to 30 days without extra 
 
 ## What we could not confirm
 
-- **The full list of reciprocal countries.** We found only the Asia section of the current table [6]. Older tables for North America, Europe and Oceania are on the Highway Bureau site, but we could not confirm which version is current. That includes the state-by-state position for the United States. Check with your Motor Vehicles Office.
-- **Whether you keep your foreign licence.** The Taipei office warns it may be taken back, punched or have its corner cut, depending on reciprocity rules, but doesn't say which countries [2].
+- **How current each row is.** The download page shows the files were updated in 2026 [6], but the headers inside them carry dates from 2015 to 2023 [7][8][9][10]. The tables also describe how other countries treat Taiwanese licences. Taiwan's own pages say reciprocity decides your case [1][5], but none of them confirms row by row that Taiwan mirrors every entry.
+- **Australian states other than South Australia and the Northern Territory.** The Oceania table is hard to read for New South Wales, Queensland, Western Australia and Tasmania, so we have left them out [10].
+- **Whether you keep your foreign licence.** The Taipei office warns it may be taken back, punched or have its corner cut, depending on reciprocity rules [2]. The tables note that several places take back the licence, including Ontario, British Columbia and Ireland [8][9], but don't say whether Taiwan does the same.
 - **Gold Card holders.** None of these pages mentions the Gold Card. The residence rules above refer to an ARC or proof of stay [1][2]. Bring your passport and Gold Card, and ask first.
 - **Which exact photo size applies** outside Taipei [1][3].
