@@ -55,7 +55,7 @@ sources:
     title: "主要國家（地區）對我國國際、國內駕駛執照態度一覽表: 澳洲及大洋洲 (Australia and Oceania)"
     url: "https://ws.thb.gov.tw/001/Upload/436/relfile/12823/980/85c7bf7e-17f0-400a-849d-2d66f004242d.pdf"
     accessed: 2026-12-05
-    note: "Chinese only. Australia state by state and New Zealand, with entries up to 2025."
+    note: "Chinese only. Australia state by state and New Zealand. Revised 27 October 2026."
 related:
   - how-to-open-a-bank-account-in-taiwan-as-a-foreigner
   - how-to-apply-for-taiwan-gold-card-step-by-step
@@ -78,22 +78,25 @@ The Taipei office tells you to check the reciprocity tables before you do anythi
 
 ## What the tables say for common countries
 
-| Where your licence is from | Does it let Taiwanese drivers swap without a test? |
+| Where your licence is from | What the table says |
 | --- | --- |
-| Japan | Yes [7] |
-| Singapore | No: a written test is needed [7] |
-| Malaysia | No: it stopped all foreign licence conversions on 19 May 2025 [7] |
-| United Kingdom | Yes, for cars and light motorcycles [9] |
-| Germany | Yes, cars only [9] |
+| Japan, South Korea, Philippines | Test-free exchange [7] |
+| Singapore | No [7] |
+| Malaysia | No. Malaysia stopped all foreign licence conversions on 19 May 2025 [7] |
+| United Kingdom | Test-free for a car licence if you hold a UK category B1, B or B+E licence, are 18 or over, have permission to stay 6 months or more and pass a health check [9] |
+| Germany | Test-free, cars only [9] |
 | Spain, Sweden | No [9] |
-| Canada: Ontario, British Columbia, Alberta, Quebec | Yes, for cars [8] |
-| United States: Texas, Washington, New Jersey, Pennsylvania, Georgia | Yes, for cars [8] |
+| Canada: Ontario, British Columbia, Alberta, Quebec | Test-free for cars. Ontario and British Columbia require at least 2 years of driving, and British Columbia also asks for a driver's abstract issued within 3 months [8] |
+| United States: Texas, Washington, New Jersey, Pennsylvania, Georgia | Test-free for cars with permission to stay 6 months or more. Pennsylvania also asks for an IDP [8] |
+| United States: Utah, Virginia | A written test but no road test. Virginia adds a vision test and needs your licence to be at least 1 year old [8] |
 | United States: California, New York, Illinois, Michigan | No [8] |
-| United States: Oregon, Utah, Virginia | A written test, but no road test [8] |
+| Australia: Western Australia, Queensland | Reciprocal exchange took effect on 31 October 2026 [10] |
+| Australia: New South Wales, South Australia, Northern Territory | Reciprocal exchange starts on 1 January 2027, and is not available before then [10] |
+| Australia: Tasmania | Reciprocal exchange starts on 1 February 2027 [10] |
+| Australia: Australian Capital Territory, Victoria | No, pending an announcement [10] |
 | New Zealand | No [10] |
-| Australia: South Australia, Northern Territory | No, since 1 May 2025 [10] |
 
-These are Chinese-language tables with crowded columns, and many rows carry extra conditions such as minimum age or a set time since arrival [8][9][10]. Look up your own state or country in the file for your region, and confirm with your local Motor Vehicles Office before you pay for verification and translation [5].
+Many rows add conditions such as a minimum age, a licence class or a set time since arrival [8][9][10]. Find your own country or state in the file for your region, and confirm with your local Motor Vehicles Office before you pay for verification and translation [5].
 
 ## What to bring
 
@@ -134,8 +137,9 @@ An IDP from a reciprocal country lets you drive for up to 30 days without extra 
 
 ## What we could not confirm
 
-- **How current each row is.** The download page shows the files were updated in 2026 [6], but the headers inside them carry dates from 2015 to 2023 [7][8][9][10]. The tables also describe how other countries treat Taiwanese licences. Taiwan's own pages say reciprocity decides your case [1][5], but none of them confirms row by row that Taiwan mirrors every entry.
-- **Australian states other than South Australia and the Northern Territory.** The Oceania table is hard to read for New South Wales, Queensland, Western Australia and Tasmania, so we have left them out [10].
-- **Whether you keep your foreign licence.** The Taipei office warns it may be taken back, punched or have its corner cut, depending on reciprocity rules [2]. The tables note that several places take back the licence, including Ontario, British Columbia and Ireland [8][9], but don't say whether Taiwan does the same.
+- **How current each row is.** The download page shows all six files were updated in 2026 [6]. The Oceania file is marked as revised on 27 October 2026 [10], but the other headers carry dates from 2015 to 2023, with individual rows amended later [7][8][9].
+- **Taiwan's side of every row.** For many rows, including the UK, most US states and the Canadian provinces, the table states the conditions on which Taiwan swaps the licence [8][9]. Other rows only say how that country treats Taiwanese licences. Taiwan's own pages say reciprocity decides [1][5], but don't confirm that Taiwan mirrors every such row.
+- **What the new Australian arrangements require.** The table gives only the start dates [10]. It doesn't list documents or conditions.
+- **Whether you keep your foreign licence.** The Taipei office warns it may be taken back, punched or have its corner cut [2]. The table says Taiwan keeps Ontario, British Columbia, Alberta and Saskatchewan licences [8], and sends UK licences back to the UK [9]. For several US states, including New Jersey and Georgia, it says the licence is given back to you after checking [8]. For other countries, ask the office.
 - **Gold Card holders.** None of these pages mentions the Gold Card. The residence rules above refer to an ARC or proof of stay [1][2]. Bring your passport and Gold Card, and ask first.
 - **Which exact photo size applies** outside Taipei [1][3].
