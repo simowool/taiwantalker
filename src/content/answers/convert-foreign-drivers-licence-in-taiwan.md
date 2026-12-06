@@ -56,6 +56,11 @@ sources:
     url: "https://ws.thb.gov.tw/001/Upload/436/relfile/12823/980/85c7bf7e-17f0-400a-849d-2d66f004242d.pdf"
     accessed: 2026-12-05
     note: "Chinese only. Australia state by state and New Zealand. Revised 27 October 2026."
+  - agency: "Highway Bureau, Ministry of Transportation and Communications"
+    title: "Table for Driving License with Our Reciprocal Countries"
+    url: "https://www.thb.gov.tw/en/News.aspx?n=878&sms=12831"
+    accessed: 2026-12-05
+    note: "English versions of the regional tables. Older than the Chinese files: the Australia and Oceania file dates from October 2025 and predates the 2026 Australian arrangements."
 related:
   - how-to-open-a-bank-account-in-taiwan-as-a-foreigner
   - how-to-apply-for-taiwan-gold-card-step-by-step
@@ -96,7 +101,7 @@ The Taipei office tells you to check the reciprocity tables before you do anythi
 | Australia: Australian Capital Territory, Victoria | No, pending an announcement [10] |
 | New Zealand | No [10] |
 
-Many rows add conditions such as a minimum age, a licence class or a set time since arrival [8][9][10]. Find your own country or state in the file for your region, and confirm with your local Motor Vehicles Office before you pay for verification and translation [5].
+Many rows add conditions such as a minimum age, a licence class or a set time since arrival [8][9][10]. English versions of the tables exist, but they are older than the Chinese files. The English Australia file still says no state allows a test-free exchange [11]. Find your own country or state in the Chinese file for your region, and confirm with your local Motor Vehicles Office before you pay for verification and translation [5].
 
 ## What to bring
 
