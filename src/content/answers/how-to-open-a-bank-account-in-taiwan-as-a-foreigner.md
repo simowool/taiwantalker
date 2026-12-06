@@ -27,6 +27,7 @@ sources:
     accessed: 2026-12-04
     note: "Older notice (revised 2015) giving the fee, processing time and online application."
 related:
+  - convert-foreign-drivers-licence-in-taiwan
   - how-to-open-a-company-in-taiwan-as-a-foreigner
   - how-to-apply-for-taiwan-gold-card-step-by-step
   - taiwan-18-percent-withholding-refund
