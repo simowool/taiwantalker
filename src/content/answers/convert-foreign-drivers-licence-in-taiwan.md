@@ -60,7 +60,7 @@ sources:
     title: "Table for Driving License with Our Reciprocal Countries"
     url: "https://www.thb.gov.tw/en/News.aspx?n=878&sms=12831"
     accessed: 2026-12-05
-    note: "English versions of the regional tables. Older than the Chinese files: the Australia and Oceania file dates from October 2025 and predates the 2026 Australian arrangements."
+    note: "English versions of the regional tables. All six files are dated 19 May 2023, older than the Chinese files."
 related:
   - how-to-open-a-bank-account-in-taiwan-as-a-foreigner
   - how-to-apply-for-taiwan-gold-card-step-by-step
@@ -85,7 +85,7 @@ The Taipei office tells you to check the reciprocity tables before you do anythi
 
 | Where your licence is from | What the table says |
 | --- | --- |
-| Japan, South Korea, Philippines | Test-free exchange [7] |
+| Japan, South Korea | Test-free exchange [7] |
 | Singapore | No [7] |
 | Malaysia | No. Malaysia stopped all foreign licence conversions on 19 May 2025 [7] |
 | United Kingdom | Test-free for a car licence if you hold a UK category B1, B or B+E licence, are 18 or over, have permission to stay 6 months or more and pass a health check [9] |
@@ -93,7 +93,7 @@ The Taipei office tells you to check the reciprocity tables before you do anythi
 | Spain, Sweden | No [9] |
 | Canada: Ontario, British Columbia, Alberta, Quebec | Test-free for cars. Ontario and British Columbia require at least 2 years of driving, and British Columbia also asks for a driver's abstract issued within 3 months [8] |
 | United States: Texas, Washington, New Jersey, Pennsylvania, Georgia | Test-free for cars with permission to stay 6 months or more. Pennsylvania also asks for an IDP [8] |
-| United States: Utah, Virginia | A written test but no road test. Virginia adds a vision test and needs your licence to be at least 1 year old [8] |
+| United States: Utah, Virginia | A written test but no road test. Virginia adds a vision test [8] |
 | United States: California, New York, Illinois, Michigan | No [8] |
 | Australia: Western Australia, Queensland | Reciprocal exchange took effect on 31 October 2026 [10] |
 | Australia: New South Wales, South Australia, Northern Territory | Reciprocal exchange starts on 1 January 2027, and is not available before then [10] |
@@ -101,7 +101,7 @@ The Taipei office tells you to check the reciprocity tables before you do anythi
 | Australia: Australian Capital Territory, Victoria | No, pending an announcement [10] |
 | New Zealand | No [10] |
 
-Many rows add conditions such as a minimum age, a licence class or a set time since arrival [8][9][10]. English versions of the tables exist, but they are older than the Chinese files. The English Australia file still says no state allows a test-free exchange [11]. Find your own country or state in the Chinese file for your region, and confirm with your local Motor Vehicles Office before you pay for verification and translation [5].
+Many rows add conditions such as a minimum age, a licence class or a set time since arrival [8][9][10]. English versions of the tables exist, but they are dated May 2023 and are older than the Chinese files [11]. Find your own country or state in the Chinese file for your region, and confirm with your local Motor Vehicles Office before you pay for verification and translation [5].
 
 ## What to bring
 
@@ -148,3 +148,4 @@ An IDP from a reciprocal country lets you drive for up to 30 days without extra 
 - **Whether you keep your foreign licence.** The Taipei office warns it may be taken back, punched or have its corner cut [2]. The table says Taiwan keeps Ontario, British Columbia, Alberta and Saskatchewan licences [8], and sends UK licences back to the UK [9]. For several US states, including New Jersey and Georgia, it says the licence is given back to you after checking [8]. For other countries, ask the office.
 - **Gold Card holders.** None of these pages mentions the Gold Card. The residence rules above refer to an ARC or proof of stay [1][2]. Bring your passport and Gold Card, and ask first.
 - **Which exact photo size applies** outside Taipei [1][3].
+- **The Philippines.** The Asia table shows the Philippines accepts a Taiwan licence for local driving, but we could not read clearly whether it allows a test-free exchange [7].
