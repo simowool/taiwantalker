@@ -4,7 +4,7 @@ The scheduled writer takes the first unchecked item, marks it `[x]` with its slu
 If the queue is empty, the writer researches one new question (see the bottom of this file) and writes that.
 To change priorities, reorder or add lines here. Hints after the dash are starting points, not sources to cite blindly.
 
-- [ ] Can I convert my foreign driver's licence in Taiwan without a test? (life) — BOCA page on converting a foreign licence; Gold Card FAQ on driving licences; Highway Bureau reciprocity list
+- [x] convert-foreign-drivers-licence-in-taiwan — Can I convert my foreign driver's licence in Taiwan without a test? (life) — BOCA page on converting a foreign licence; Gold Card FAQ on driving licences; Highway Bureau reciprocity list
 - [ ] What is the maximum deposit a landlord in Taiwan can ask for, and what must the lease include? (housing) — Rental Housing Market Development and Regulation Act (law.moj.gov.tw); MOI standard residential lease contract. Link to /rent
 - [ ] If I leave Taiwan for a while, what happens to my NHI? (health) — NHI Q&A on staying abroad (nhi.gov.tw/en)
 - [ ] Do I need a Taiwanese partner or director to open a company in Taiwan? (company) — Company Act; DIR FAQ; link to the company answer

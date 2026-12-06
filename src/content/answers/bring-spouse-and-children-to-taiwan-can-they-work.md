@@ -26,6 +26,7 @@ sources:
     url: "https://goldcard.nat.gov.tw/cms-uploads/nhi-eligibility.pdf"
     accessed: 2026-12-04
 related:
+  - convert-foreign-drivers-licence-in-taiwan
   - taiwan-aprc-permanent-residency-how-many-years
   - when-can-i-join-nhi-taiwan-six-month-wait
   - can-i-start-a-business-on-a-taiwan-gold-card
