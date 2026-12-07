@@ -62,6 +62,7 @@ sources:
     accessed: 2026-12-05
     note: "English versions of the regional tables. All six files are dated 19 May 2023, older than the Chinese files."
 related:
+  - taiwan-rental-deposit-limit-and-lease-rules
   - how-to-open-a-bank-account-in-taiwan-as-a-foreigner
   - how-to-apply-for-taiwan-gold-card-step-by-step
   - bring-spouse-and-children-to-taiwan-can-they-work
