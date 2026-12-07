@@ -59,7 +59,7 @@ The MOI sample lease covers these items [2][3]:
 - **The rent:** the monthly amount and how you pay it [3].
 - **The deposit:** the amount, within the two-month cap [3].
 - **Bills and fees:** who pays utilities, management fees and other charges [3].
-- **Repairs:** who fixes what. Anything not listed as your job is the landlord's [5].
+- **Repairs:** who fixes what. Anything not confirmed as your job is the landlord's, unless you caused the damage [5].
 - **Proof the landlord can rent it to you:** you can ask for the title deed, a land registry transcript, or the original lease if they are subletting [2].
 - **Notarisation:** whether you will notarise the lease [3].
 
@@ -67,13 +67,13 @@ The MOI sample lease covers these items [2][3]:
 
 - **Raising the rent during the term,** for any reason [2][3].
 - **Banning you from registering your household** at the address, or from claiming the rent as an expense. Those clauses are void [2].
-- **Waiving your review period.** The sample lease gives you at least three days to review it before signing [2], and a waiver of that review period is void [3].
+- **Waiving your review period.** The sample lease gives you at least three days to review it before signing. A landlord who rents out homes as a business must give you a reasonable period of up to 30 days [2]. A waiver of the review period is void [3].
 
 ## Step by step
 
 1. **Ask for the lease in advance** and take your review days [2].
 2. **Check the landlord's proof of ownership** against their ID [2].
-3. **Ask about illegal additions** such as rooftop units. The sample lease does not require a legal building, but the landlord must tell you about unregistered or illegal structures [2].
+3. **Ask about illegal additions** such as rooftop units. The landlord must tell you about illegal structures, which can be demolished at any time [2].
 4. **Agree the repair list** and write it into the lease [1][5].
 5. **Pay the deposit and get a receipt** [2].
 6. **Consider notarisation.** Without it, a lease over five years loses some protection if the home is sold [2].
@@ -83,7 +83,7 @@ The MOI sample lease covers these items [2][3]:
 
 - **With notice:** the sample lease asks either side to give one month's notice. Without notice, the penalty is capped at one month's rent [2][3].
 - **Your legal grounds:** you can end the lease early with 30 days' notice if, for example, the landlord fails to fix defects after you ask, or you have a long-term illness [1].
-- **The landlord's legal grounds** include two months' unpaid rent after a demand, damage to the property, and subletting without consent. For rebuilding, the landlord must give three months' notice [1].
+- **The landlord's legal grounds** include two months' unpaid rent after a demand, damage you don't repair or pay for, and subletting without consent. For rebuilding, the landlord must give three months' notice [1].
 
 ## If something goes wrong
 
@@ -100,6 +100,5 @@ The MOI sample lease covers these items [2][3]:
 ## What we could not confirm
 
 - **Which landlords must follow the MOI's required and prohibited terms.** These rules apply to standard-form leases and were last amended on 18 April 2025 [4], but we could not open the current full text to confirm their exact scope.
-- **A 30-day review period.** The sample lease's notes mention up to 30 days for some landlords [2]. We could not confirm when that longer period applies.
 - **A deadline for returning the deposit.** Neither the Act nor the sample lease gives a number of days [1][2].
 - **An official English version of the Act.** The Ministry of Justice database was not reachable during research, so we relied on the Chinese text [1].
