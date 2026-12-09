@@ -232,3 +232,14 @@ article hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
   --pagefind-ui-primary: var(--green); --pagefind-ui-text: var(--ink); --pagefind-ui-border: var(--ink-3);
   --pagefind-ui-border-radius: 0; --pagefind-ui-font: var(--sans); --pagefind-ui-scale: 0.9;
 }
+
+/* ---------- contact form ---------- */
+.contact { display: grid; gap: 0.35rem; max-width: 36rem; font-family: var(--sans); font-size: 0.92rem; margin-top: 1.5rem; }
+.contact label { margin-top: 0.75rem; color: var(--ink); font-weight: 500; }
+.contact input, .contact select, .contact textarea { width: 100%; padding: 0.6rem 0.7rem; border: 1px solid var(--ink-3); font: inherit; background: var(--paper); color: var(--ink); }
+.contact input:focus, .contact select:focus, .contact textarea:focus { outline: 2px solid var(--green); outline-offset: 1px; border-color: var(--green); }
+.contact button { justify-self: start; margin-top: 1rem; padding: 0.6rem 1.3rem; border: 1px solid var(--green); background: var(--green); color: #fff; font: inherit; font-weight: 500; cursor: pointer; }
+.contact .fine { color: var(--ink-3); font-size: 0.8rem; margin: 0.5rem 0 0; }
+.contact .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.notice { font-family: var(--sans); font-size: 0.92rem; padding: 0.75rem 1rem; border-left: 3px solid var(--green); background: var(--paper); }
+.notice.err { border-left-color: var(--amber); }

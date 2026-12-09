@@ -1,23 +1,40 @@
 # Taiwan Talker
 
-Static site: Astro 5 + Markdown. No database, no CMS, no server. Hosted free on Cloudflare Pages.
+Astro 5 + Markdown, served by a Cloudflare Worker (static assets) with a small API:
+reader messages are stored in D1, and `/review` is the editor's desk behind Cloudflare Access.
+Every push to `main` deploys automatically through Workers Builds.
 
-## First-time setup (once)
+## Local development
 
 1. `npm install`
-2. `npm run dev` → open http://localhost:4321
-3. Edit `src/site.ts`:
-   - `contactEmail`
-   - `buttondownUsername` (after you create a free account at buttondown.com) — leave empty to hide the subscribe form
-   - `cloudflareAnalyticsToken` (Cloudflare dashboard → Analytics & Logs → Web Analytics → Add a site) — leave empty to disable
+2. `npm run dev` → http://localhost:4321 (site only; the form and /review don't run here)
+3. Full stack: `npm run build && npx wrangler dev` → http://localhost:8787.
+   Put `DEV_ACCESS_EMAIL=you@localhost` in `.dev.vars` to open `/review` locally
+   (only works on localhost). Drafts need `GITHUB_TOKEN` in `.dev.vars` too.
+4. `src/site.ts` holds site settings (Buttondown username, Analytics token, contact page path).
 
-## Deploy to Cloudflare Pages (once)
+## Hosting (Cloudflare Worker + Workers Builds)
 
-1. Push this folder to a GitHub repo.
-2. Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git → pick the repo.
-3. Build settings: Framework preset **Astro**, build command `npm run build`, output directory `dist`.
-4. After the first deploy, Custom domains → add `taiwantalker.com` and `www.taiwantalker.com` (DNS must already be on Cloudflare).
-5. Every later `git push` to `main` redeploys automatically.
+- `wrangler.jsonc` is the Worker config. The Worker answers `/api/*` and `/review*`; every other path is a static file from `dist/`.
+- Workers Builds: build command `npm run build`, deploy command `npx wrangler deploy`, production branch `main`.
+  Turn off builds for non-production branches, or the hourly `drafts` commits each trigger a build.
+- D1 database `taiwantalker` (binding `DB`). Tables are created by the Worker on first use (`messages`, `reviews`).
+- Dashboard variables (Worker → Settings → Variables and Secrets; `keep_vars` keeps them across deploys):
+  - `ACCESS_TEAM_DOMAIN` — e.g. `yourteam.cloudflareaccess.com`
+  - `ACCESS_AUD` — the Access application's Audience (AUD) tag
+  - `GITHUB_TOKEN` (secret) — fine-grained token, repository `simowool/taiwantalker` only, Contents: read and write
+- Cloudflare Access application (Zero Trust → Access → Applications → Self-hosted) with two paths:
+  `taiwantalker.com/review` and `taiwantalker.com/api/review`. Policy: allow your email.
+  `/api/contact` must stay public. The Worker also checks the Access token itself and refuses `/review` without one.
+
+## The review desk (`/review`)
+
+- **稿件**: new articles on `drafts` that aren't on `main` yet, plus everything under "## Held back" in QUEUE.md.
+  - 批准 records that you read it (stored in D1). The daily editor still checks and publishes it.
+  - 暫緩 sets `live: false` on drafts and adds a line under "## Held back" in QUEUE.md.
+  - 放行 sets `live: true` and removes the Held back line; the next daily editor run publishes it.
+- **留言**: messages from `/contact`. Reply with Gmail (opens a pre-filled draft), then mark as replied.
+  "加入題目隊列" adds the question to QUEUE.md on drafts, where the hourly writer picks it up.
 
 Then: Google Search Console and Bing Webmaster → add the domain → submit `https://taiwantalker.com/sitemap-index.xml`.
 
@@ -48,7 +65,11 @@ Open every source, confirm the facts, then update `lastVerified` and each source
 ## Structure
 
 ```
-src/site.ts                 site settings (name, operator, email, categories)
+src/site.ts                 site settings (name, operator, contact path, categories)
+src/pages/contact.astro     contact form → POST /api/contact
+worker/index.ts             Worker: static assets, /api/contact, /review
+worker/text.ts              pure helpers for QUEUE.md and frontmatter edits (tested by scripts/test-worker-text.mjs)
+wrangler.jsonc              Worker config
 src/content.config.ts       answer schema (validated at build)
 src/content/answers/*.md    the answers
 src/layouts/Base.astro      head, nav, footer, subscribe form, analytics

@@ -7,7 +7,8 @@
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
-    "check:answers": "node scripts/check-answers.mjs"
+    "check:answers": "node scripts/check-answers.mjs",
+    "test:worker": "node --experimental-strip-types --no-warnings scripts/test-worker-text.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.11",
@@ -15,6 +16,8 @@
     "astro": "^5.5.0"
   },
   "devDependencies": {
-    "pagefind": "^1.6.0"
+    "marked": "^18.4.1",
+    "pagefind": "^1.6.0",
+    "wrangler": "^4.172.1"
   }
 }

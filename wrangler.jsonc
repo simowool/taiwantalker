@@ -1,0 +1,36 @@
+// Cloudflare Worker for taiwantalker.com.
+// Workers Builds (Cloudflare dashboard → the Worker → Settings → Build) runs
+// `npm run build` then `npx wrangler deploy` on every push to main.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "taiwantalker",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "observability": { "enabled": true },
+
+  // The Astro site. Everything is served as static files except the paths below,
+  // which go to the Worker first.
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": ["/api/*", "/review", "/review/*"]
+  },
+
+  // Reader messages and review decisions. Wrangler creates the database on the
+  // first deploy if it doesn't exist yet; tables are created by the Worker.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "taiwantalker" }
+  ],
+
+  "vars": {
+    "GITHUB_REPO": "simowool/taiwantalker",
+    "ADMIN_EMAILS": "chihangwu@gmail.com"
+  },
+  // Set in the dashboard (Worker → Settings → Variables and Secrets), not here:
+  //   ACCESS_TEAM_DOMAIN  text    e.g. yourteam.cloudflareaccess.com
+  //   ACCESS_AUD          text    Audience (AUD) tag of the Access application
+  //   GITHUB_TOKEN        secret  fine-grained token, Contents read/write on this repo
+  // keep_vars stops deploys from wiping those dashboard values.
+  "keep_vars": true
+}

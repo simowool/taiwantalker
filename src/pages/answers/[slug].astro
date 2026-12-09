@@ -113,7 +113,7 @@ const jsonLd = {
       )}
 
       <p class="correction" data-pagefind-ignore>
-        Spotted an error, or a rule that has changed? <a href={`mailto:${SITE.contactEmail}?subject=Correction: ${encodeURIComponent(d.question)}`}>Tell us</a>. We re-verify, fix the page and update the stamp.
+        Spotted an error, or a rule that has changed? <a href={`${SITE.contactPath}?kind=correction&page=${encodeURIComponent(`/answers/${entry.id}`)}`}>Tell us</a>. We re-verify, fix the page and update the stamp.
       </p>
     </article>
   </div>
