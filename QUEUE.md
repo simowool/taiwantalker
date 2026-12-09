@@ -7,7 +7,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] convert-foreign-drivers-licence-in-taiwan — Can I convert my foreign driver's licence in Taiwan without a test? (life) — BOCA page on converting a foreign licence; Gold Card FAQ on driving licences; Highway Bureau reciprocity list
 - [x] taiwan-rental-deposit-limit-and-lease-rules — What is the maximum deposit a landlord in Taiwan can ask for, and what must the lease include? (housing) — Rental Housing Market Development and Regulation Act (law.moj.gov.tw); MOI standard residential lease contract. Link to /rent
 - [x] taiwan-nhi-leaving-taiwan-suspend-coverage — If I leave Taiwan for a while, what happens to my NHI? (health) — NHI Q&A on staying abroad (nhi.gov.tw/en)
-- [ ] Do I need a Taiwanese partner or director to open a company in Taiwan? (company) — Company Act; DIR FAQ; link to the company answer
+- [x] taiwan-company-do-i-need-a-local-partner-or-director — Do I need a Taiwanese partner or director to open a company in Taiwan? (company) — Company Act; DIR FAQ; link to the company answer
 - [ ] How do I hire my first employee in Taiwan? (company) — Ministry of Labor, Bureau of Labor Insurance English pages: labour insurance, labour pension 6%, minimum wage
 - [ ] How do I check that a Taiwan company is real? (company) — MOEA company registration lookup (findbiz); unified business number
 - [ ] Do I need a Taiwan company to invoice Taiwan clients? (tax) — MOF eTax: non-resident income, withholding on service fees, uniform invoices
