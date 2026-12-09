@@ -51,7 +51,7 @@ The Gold Card Office lists the limited company, the company limited by shares an
 2. **Make yourself the director.** A limited company needs at least one director, elected from among its shareholders [1]. As the sole shareholder, you are that director.
 3. **You become the "responsible person".** In a limited company or a company limited by shares, the directors are the company's responsible persons under the Act [1].
 4. **Prepare your identity documents.** The investment application needs the investor's identity documents [2][3].
-5. **Appoint an agent if you live abroad.** The Department of Investment Review's flow chart lists an agent's power of attorney among the documents [2]. Lawyers and accountants usually do this work [3].
+5. **Appoint an agent if you live abroad.** The Department of Investment Review's flow chart lists an agent's power of attorney among the documents [2]. The Gold Card Office encourages founders to consult a lawyer or accountant before setting up [3].
 
 The full filing sequence is in [How do I open a company in Taiwan as a foreigner?](/answers/how-to-open-a-company-in-taiwan-as-a-foreigner).
 
@@ -63,7 +63,7 @@ The exception is a company owned by one corporate shareholder, such as a subsidi
 
 ## Gold Card holders
 
-A Taipei registration guide notes that companies whose responsible person, director or supervisor holds an Employment Gold Card get priority processing of their registration [4]. The same guide says that if the company's representative is not a Taiwan national, you should apply for a business certificate (工商憑證) at the same time [4].
+A Taipei registration guide notes that companies whose responsible person, director or supervisor holds an Employment Gold Card get priority processing of their registration [4]. The same guide says that if the company's representative is not a Taiwan national or has no National Health Insurance card, you should apply for a business certificate (工商憑證) at the same time [4].
 
 ## Common mistakes
 
