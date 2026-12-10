@@ -27,6 +27,7 @@ sources:
     accessed: 2026-12-08
     note: "Chinese only. Form notes on Gold Card holders as directors and on non-national company representatives."
 related:
+  - hire-first-employee-in-taiwan
   - how-to-open-a-company-in-taiwan-as-a-foreigner
   - can-i-start-a-business-on-a-taiwan-gold-card
   - how-to-open-a-bank-account-in-taiwan-as-a-foreigner
