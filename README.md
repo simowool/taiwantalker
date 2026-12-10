@@ -18,7 +18,7 @@ Every push to `main` deploys automatically through Workers Builds.
 - `wrangler.jsonc` is the Worker config. The Worker answers `/api/*` and `/review*`; every other path is a static file from `dist/`.
 - Workers Builds: build command `npm run build`, deploy command `npx wrangler deploy`, production branch `main`.
   Turn off builds for non-production branches, or the hourly `drafts` commits each trigger a build.
-- D1 database `taiwantalker` (binding `DB`). Tables are created by the Worker on first use (`messages`, `reviews`).
+- Worker name `taiwantalker-site`. D1 database `taiwantalker` (binding `DB`, id in wrangler.jsonc). Tables: `messages`, `reviews`.
 - Dashboard variables (Worker → Settings → Variables and Secrets; `keep_vars` keeps them across deploys):
   - `ACCESS_TEAM_DOMAIN` — e.g. `yourteam.cloudflareaccess.com`
   - `ACCESS_AUD` — the Access application's Audience (AUD) tag

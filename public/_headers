@@ -1,0 +1,4 @@
+# Security headers Cloudflare Pages used to add by default; kept after moving to a Worker.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

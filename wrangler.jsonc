@@ -3,7 +3,7 @@
 // `npm run build` then `npx wrangler deploy` on every push to main.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "taiwantalker",
+  "name": "taiwantalker-site",
   "main": "worker/index.ts",
   "compatibility_date": "2026-11-01",
   "observability": { "enabled": true },
@@ -14,13 +14,13 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
     "run_worker_first": ["/api/*", "/review", "/review/*"]
   },
 
-  // Reader messages and review decisions. Wrangler creates the database on the
-  // first deploy if it doesn't exist yet; tables are created by the Worker.
+  // Reader messages and review decisions. Tables are created by the Worker on first use.
   "d1_databases": [
-    { "binding": "DB", "database_name": "taiwantalker" }
+    { "binding": "DB", "database_name": "taiwantalker", "database_id": "8dd760b0-0971-4838-92d0-34a6a9d751ea" }
   ],
 
   "vars": {
