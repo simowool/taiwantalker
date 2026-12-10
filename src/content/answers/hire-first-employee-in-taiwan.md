@@ -1,6 +1,6 @@
 ---
 question: "How do I hire my first employee in Taiwan?"
-shortAnswer: "Register your company as an insured unit with the Bureau of Labor Insurance, then enrol the new hire on their first day of work, probation included. Even one employee must have employment insurance and occupational accident insurance, plus National Health Insurance through you, and you pay at least 6% of their monthly wage into a labour pension account. Pay at least the minimum wage, which rises to NT$30,900 a month or NT$205 an hour on 1 January 2027."
+shortAnswer: "Register your company as an insured unit with the Bureau of Labor Insurance, then enrol the new hire on their first day of work, probation included. Even one employee must have employment insurance and occupational accident insurance, plus National Health Insurance through you, and you pay at least 6% of their monthly wage into a labour pension account. Pay at least the minimum wage, which is set to rise to NT$30,900 a month or NT$205 an hour on 1 January 2027, pending Executive Yuan approval."
 category: company
 published: 2026-12-09
 lastVerified: 2026-12-09
@@ -57,14 +57,14 @@ Your first hire turns your company into an employer with insurance, pension and 
 | Labour insurance | Optional with one worker | Must enrol once you have five or more workers [2] |
 | National Health Insurance | Yes | The employee is enrolled from their first day of employment [5] |
 | Labour pension | Yes, if covered by the new system | Employer pays at least 6% of monthly salary into the employee's account [6] |
-| Minimum wage | Yes | NT$30,900 a month or NT$205 an hour from 1 January 2027, up from NT$29,500 and NT$196 [1] |
+| Minimum wage | Yes | NT$29,500 a month or NT$196 an hour now; NT$30,900 or NT$205 proposed from 1 January 2027, pending Executive Yuan approval [1] |
 
 ## Step by step
 
 1. **Get your company's MOEA business certificate (工商憑證) card.** Small employers register online with the BLI using this IC card and the responsible person's citizen digital certificate [4].
 2. **Register as an insured unit with the BLI.** Units with four employees or fewer can apply through the BLI e-service system [4].
 3. **Agree the wage.** Check it is at or above the minimum wage for the dates you will pay [1].
-4. **Enrol the employee on their first working day.** This applies whatever the length of the job and whether or not you agree a probation period [2]. Coverage starts from the date of employment [4].
+4. **Enrol the employee on their first working day.** This applies to part-time workers too, and whether or not you agree a probation period [2]. Coverage starts from the date of employment [4].
 5. **Enrol them in NHI from the same day.** An employed foreign resident must be enrolled from the first day of employment [5].
 6. **Start pension contributions.** Pay at least 6% of monthly salary into the employee's individual account at the BLI [6]. The employee can add up to 6% of their own, which is deductible from their income tax [6].
 7. **File the withdrawal on their last day.** When the job ends, you must withdraw the employee from insurance that same day [2].
@@ -84,7 +84,7 @@ Hiring yourself is a separate question. Read [Can I start a business on a Taiwan
 
 - **Waiting until probation ends.** Probation doesn't delay enrolment [2][3].
 - **Assuming one employee is too few.** Even one worker must have employment and occupational accident insurance [2][3]. Not enrolling them can cost NT$20,000 to NT$100,000, and the violation is made public [3].
-- **Budgeting with the 2026 minimum wage.** It rises to NT$30,900 a month on 1 January 2027 [1].
+- **Budgeting with the 2026 minimum wage.** It is set to rise to NT$30,900 a month on 1 January 2027, once the Executive Yuan approves it [1].
 - **Leaving a foreign professional out of the pension.** Since 2026 they are in the new system without permanent residency [7].
 
 ## What we could not confirm
