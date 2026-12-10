@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../site';
+---
+<Base title="Contact" description={`Ask ${SITE.name} a question, or tell us about an error on a page.`}>
+  <div class="spread">
+    <aside class="rail sticky">
+      <div><span class="k">Before you write</span><a href="/search">Search the answers</a></div>
+      <div><a href="/about#corrections">How corrections work</a></div>
+    </aside>
+
+    <article>
+      <h1>Contact us</h1>
+      <p class="standfirst">Ask a question about living, working or doing business in Taiwan, or tell us about an error. We read every message, reply by email, and turn common questions into new answers.</p>
+
+      <p class="notice ok" id="sent" hidden>Thank you. Your message has reached us. We will reply to the email address you gave.</p>
+      <p class="notice err" id="error" hidden></p>
+
+      <form class="contact" method="post" action="/api/contact">
+        <label for="c-kind">What is this about?</label>
+        <select id="c-kind" name="kind">
+          <option value="question">I have a question</option>
+          <option value="correction">Something on a page is wrong or out of date</option>
+          <option value="other">Something else</option>
+        </select>
+
+        <label for="c-page">Page (if it's about a specific page)</label>
+        <input id="c-page" name="page" type="text" maxlength="300" placeholder="/answers/…" />
+
+        <label for="c-message">Your message</label>
+        <textarea id="c-message" name="message" rows="7" minlength="10" maxlength="5000" required placeholder="For a correction, please include the official source if you have it."></textarea>
+
+        <label for="c-name">Your name (optional)</label>
+        <input id="c-name" name="name" type="text" maxlength="100" autocomplete="name" />
+
+        <label for="c-email">Your email, so we can reply</label>
+        <input id="c-email" name="email" type="email" maxlength="200" required autocomplete="email" />
+
+        <div class="hp" aria-hidden="true">
+          <label for="c-website">Leave this empty</label>
+          <input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <button type="submit">Send</button>
+        <p class="fine">We use your email only to reply to this message. We don't add it to any mailing list or share it.</p>
+      </form>
+    </article>
+  </div>
+</Base>
+
+<script is:inline>
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var kind = q.get('kind');
+    var page = q.get('page');
+    if (kind) { var k = document.getElementById('c-kind'); if (k.querySelector('option[value="' + kind + '"]')) k.value = kind; }
+    if (page) document.getElementById('c-page').value = page;
+    if (q.get('sent')) document.getElementById('sent').hidden = false;
+    var errors = {
+      email: 'Please enter a valid email address so we can reply.',
+      message: 'Please write a little more (at least 10 characters).',
+      rate: 'You have sent several messages in the last hour. Please try again later.',
+      form: 'Something went wrong sending the form. Please try again.'
+    };
+    var e = q.get('error');
+    if (e) { var el = document.getElementById('error'); el.textContent = errors[e] || errors.form; el.hidden = false; }
+  })();
+</script>

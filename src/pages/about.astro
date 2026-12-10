@@ -29,13 +29,13 @@ import { SITE } from '../site';
       <p>Taiwan Talker is run by {SITE.operator}: people who have been through these processes themselves and got tired of out-of-date forum answers. We are not lawyers, accountants or immigration agents. This site is general information, not professional advice.</p>
 
       <h2 id="corrections">Corrections</h2>
-      <p>If something here is wrong or out of date, email <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a> with the page link and, if you have it, the official source. We re-verify, fix the page and update its stamp. We do not silently edit: material corrections are noted on the page itself.</p>
+      <p>If something here is wrong or out of date, <a href={`${SITE.contactPath}?kind=correction`}>tell us through the contact form</a> with the page link and, if you have it, the official source. We re-verify, fix the page and update its stamp. We do not silently edit: material corrections are noted on the page itself.</p>
 
       <h2 id="money">Partners and money</h2>
       <p>The site currently carries no sponsorship and no referral links. If that changes, every paid link will be labelled where it appears and listed here. Partners never influence what an answer says or which sources it cites.</p>
 
       <h2 id="contact">Contact</h2>
-      <p><a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p>
+      <p>Questions, corrections and anything else: use the <a href={SITE.contactPath}>contact form</a>. We reply by email, usually within a few days.</p>
     </article>
   </div>
 </Base>
