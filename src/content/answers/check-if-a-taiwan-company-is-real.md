@@ -18,7 +18,7 @@ sources:
     note: "Official English translation, amended December 2025. Articles 3, 5 and 19 on sole proprietorships and partnerships."
   - agency: "Ministry of Economic Affairs, findbiz company registration search"
     title: "Company record, English view (sample record)"
-    url: "https://findbiz.nat.gov.tw/fts/company/29039617?fhl=en"
+    url: "https://findbiz.nat.gov.tw/fts/company/84087938?fhl=en"
     accessed: 2026-12-10
     note: "A sample record, cited only to show which fields and tabs the English view displays and the links it gives to other lookups."
   - agency: "National Taxation Bureau of Taipei, Ministry of Finance"
