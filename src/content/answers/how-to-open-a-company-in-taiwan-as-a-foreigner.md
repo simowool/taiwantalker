@@ -37,6 +37,7 @@ sources:
     accessed: 2026-12-04
     note: "Formed in 2023 from the former Investment Commission."
 related:
+  - invoice-taiwan-clients-without-a-taiwan-company
   - check-if-a-taiwan-company-is-real
   - hire-first-employee-in-taiwan
   - taiwan-company-do-i-need-a-local-partner-or-director
