@@ -29,6 +29,7 @@ sources:
     url: "https://goldcard.nat.gov.tw/en/faq/does-my-freelance-sole-proprietor-dividend-income-count-towards-the-salary-requirement-for-gold-card-application/"
     accessed: 2026-12-04
 related:
+  - invoice-taiwan-clients-without-a-taiwan-company
   - taiwan-company-do-i-need-a-local-partner-or-director
   - how-long-does-taiwan-gold-card-application-take
   - taiwan-aprc-permanent-residency-how-many-years
