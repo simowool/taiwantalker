@@ -10,7 +10,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] taiwan-company-do-i-need-a-local-partner-or-director — Do I need a Taiwanese partner or director to open a company in Taiwan? (company) — Company Act; DIR FAQ; link to the company answer
 - [x] hire-first-employee-in-taiwan — How do I hire my first employee in Taiwan? (company) — Ministry of Labor, Bureau of Labor Insurance English pages: labour insurance, labour pension 6%, minimum wage
 - [x] check-if-a-taiwan-company-is-real — How do I check that a Taiwan company is real? (company) — MOEA company registration lookup (findbiz); unified business number
-- [ ] Do I need a Taiwan company to invoice Taiwan clients? (tax) — MOF eTax: non-resident income, withholding on service fees, uniform invoices
+- [x] invoice-taiwan-clients-without-a-taiwan-company — Do I need a Taiwan company to invoice Taiwan clients? (tax) — MOF eTax: non-resident income, withholding on service fees, uniform invoices
 - [ ] Can a foreigner buy property in Taiwan? (housing) — Land Act art. 18; MOI Department of Land Administration reciprocity list
 - [ ] How much does NHI cost each month for a foreigner? (health) — NHIA premium pages; premium rate; dependants
 - [ ] How do I file my Taiwan income tax return as a foreigner? (tax) — eTax English: May filing season, online filing, documents
