@@ -32,6 +32,7 @@ sources:
     accessed: 2026-12-06
     note: "Chinese only. 8 July 2024 notice, in force 15 July 2024: landlord's duty to deliver and keep the home fit to live in."
 related:
+  - can-a-foreigner-buy-property-in-taiwan
   - how-to-open-a-bank-account-in-taiwan-as-a-foreigner
   - convert-foreign-drivers-licence-in-taiwan
   - bring-spouse-and-children-to-taiwan-can-they-work
