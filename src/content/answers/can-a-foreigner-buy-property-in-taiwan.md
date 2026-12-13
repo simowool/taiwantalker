@@ -55,7 +55,7 @@ Foreigners can own land and homes in Taiwan, but only if their own country lets 
 | --- | --- |
 | A national of a List I country, e.g. the UK, Canada, Japan, Korea, Germany, France or Malaysia | Yes, and you do not need to prove reciprocity yourself [2][4] |
 | A national of a List II country, e.g. Singapore, Hong Kong, the Philippines or Thailand | Yes, within the limits that country places on Taiwanese buyers [2] |
-| A US citizen | It depends on the state. Most US states are on List I, and a few are on List II with conditions [2] |
+| A US citizen | Check your state. Most US states are on List I, and a few are on List II with conditions [2] |
 | A national of a country on neither list | No. The Land Act only allows foreigners whose country gives Taiwanese citizens equal rights [1] |
 | A resident of mainland China | Only through a separate permit system [5][6] |
 
