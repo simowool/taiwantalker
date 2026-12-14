@@ -27,6 +27,7 @@ sources:
     accessed: 2026-12-07
     note: "Older handbook. Used only for when a foreign national must withdraw from NHI."
 related:
+  - taiwan-nhi-monthly-premium-cost-for-foreigners
   - when-can-i-join-nhi-taiwan-six-month-wait
   - taiwan-tax-resident-183-day-rule
   - how-to-apply-for-taiwan-gold-card-step-by-step
