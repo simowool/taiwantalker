@@ -17,6 +17,7 @@ sources:
     accessed: 2026-12-04
     note: "Chinese only. How employers withhold for foreigners, including withholding at resident rates from the start when documents show a stay of 183 days or more."
 related:
+  - how-to-file-taiwan-income-tax-return-as-a-foreigner
   - taiwan-tax-resident-183-day-rule
   - when-can-i-join-nhi-taiwan-six-month-wait
 ---

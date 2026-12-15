@@ -22,6 +22,7 @@ sources:
     accessed: 2026-12-03
     note: "Monthly minimum wage NT$29,500 from 1 January 2026."
 related:
+  - how-to-file-taiwan-income-tax-return-as-a-foreigner
   - can-a-foreigner-buy-property-in-taiwan
   - taiwan-nhi-leaving-taiwan-suspend-coverage
   - taiwan-18-percent-withholding-refund
