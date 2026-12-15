@@ -23,6 +23,18 @@ const related = (await Promise.all(d.related.map((slug) => getEntry('answers', s
   .filter((r): r is NonNullable<typeof r> => !!r && r.data.live);
 
 const url = new URL(`/answers/${entry.id}`, SITE.url).href;
+// Snippet for search results: the short description, or the short answer
+// trimmed at a sentence break to fit ~155 characters.
+const trimToSentence = (text: string, max = 155) => {
+  if (text.length <= max) return text;
+  let out = '';
+  for (const s of text.match(/[^.!?]+[.!?]+(\s|$)/g) ?? [text]) {
+    if ((out + s).trim().length > max) break;
+    out += s;
+  }
+  return out.trim().length >= 70 ? out.trim() : text.slice(0, max - 1).replace(/\s+\S*$/, '') + '…';
+};
+const metaDescription = d.description ?? trimToSentence(d.shortAnswer);
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -37,11 +49,12 @@ const jsonLd = {
     {
       '@type': 'Article',
       headline: d.question,
-      description: d.shortAnswer,
+      description: metaDescription,
       url,
       datePublished: d.published.toISOString(),
       dateModified: d.lastVerified.toISOString(),
       inLanguage: 'en',
+      ...(d.image ? { image: new URL(d.image.src, SITE.url).href } : {}),
       author: { '@type': 'Organization', name: SITE.operator },
       publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
       citation: d.sources.map((s) => ({ '@type': 'CreativeWork', name: s.title, url: s.url, publisher: { '@type': 'GovernmentOrganization', name: s.agency } })),
@@ -57,7 +70,7 @@ const jsonLd = {
   ],
 };
 ---
-<Base title={d.question} description={d.shortAnswer} canonical={url} jsonLd={jsonLd} noindex={!d.live}>
+<Base title={d.seoTitle ?? d.question} description={metaDescription} canonical={url} jsonLd={jsonLd} noindex={!d.live} image={d.image?.src} imageAlt={d.image?.alt}>
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href={topicUrl(d.category)}>{CATEGORIES[d.category]}</a></nav>
   <div class="spread">
     <aside class="rail sticky">

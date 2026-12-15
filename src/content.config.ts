@@ -8,6 +8,12 @@ const answers = defineCollection({
     question: z.string(),
     // 2–3 sentences. Answer first, no hedging.
     shortAnswer: z.string(),
+    // Search-result snippet (meta description): one or two sentences,
+    // 110–155 characters, answer first. Falls back to shortAnswer if missing.
+    description: z.string().max(160).optional(),
+    // Shorter title for search results when the question is over 60
+    // characters. The page H1 stays the full question.
+    seoTitle: z.string().max(65).optional(),
     // Optional sub-group inside a category (e.g. 'Gold Card', 'APRC'). Hubs split
     // into sub-groups once a category has enough answers to need them.
     topic: z.string().optional(),

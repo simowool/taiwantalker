@@ -18,6 +18,10 @@ const title = 'How much does it cost to rent in Taiwan, district by district?';
 const shortAnswer =
   'Greater Taipei is the most expensive place to rent: a studio costs a median NT$15,000 a month in Taipei and NT$14,000 in New Taipei. In Taichung and Kaohsiung the same studio is about NT$8,000; in Tainan, NT$7,500.';
 
+// Search-result snippet (110–155 characters).
+const metaDescription =
+  'Median monthly rent by district across Taiwan\'s main cities, by type of home, from official MOI data. A Taipei studio is NT$15,000; Kaohsiung, NT$8,000.';
+
 // First render (no JavaScript): Taipei, studios, highest first.
 const first = cities[0];
 const firstRows = first.rows
@@ -46,7 +50,7 @@ const jsonLd = {
   ],
 };
 ---
-<Base title="Rent by district" description={shortAnswer} canonical={url} jsonLd={jsonLd}>
+<Base title="Rent in Taiwan by district" description={metaDescription} canonical={url} jsonLd={jsonLd}>
   <div class="spread">
     <aside class="rail sticky">
       <div class="section-mark"><Glyph name="housing" /><span><span class="k">Section</span>Housing</span></div>

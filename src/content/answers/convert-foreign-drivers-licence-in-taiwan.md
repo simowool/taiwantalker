@@ -1,6 +1,8 @@
 ---
 question: "Can I convert my foreign driver's licence in Taiwan without a test?"
 shortAnswer: "Only if your licence comes from a country or region that has a reciprocity arrangement with Taiwan. If it does, you bring the licence with an official verification, a Chinese translation if it isn't in English, proof of at least 6 months' stay, a medical certificate and photos to a Motor Vehicles Office and pay NT$200, and it is processed the same day. An international driving permit can't be converted without a test, and mainland Chinese licence holders must pass a written test."
+description: "Only if your country has a reciprocity arrangement with Taiwan. What to bring to a Motor Vehicles Office, the NT$200 fee, and who must take a test."
+seoTitle: "Converting a foreign driver's licence in Taiwan without a test"
 category: life
 published: 2026-12-05
 lastVerified: 2026-12-05

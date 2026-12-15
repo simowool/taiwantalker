@@ -1,6 +1,7 @@
 ---
 question: "Do I need a Taiwan company to invoice Taiwan clients?"
 shortAnswer: "Not if you work as an individual professional. Taiwan's business tax law excludes professional services sold by a self-employed professional, so you bill with a receipt, not a uniform invoice, and your Taiwan client withholds income tax from what it pays you: 10% if you are a tax resident, 20% if you are not. If you bill from a foreign company, the Taiwan client withholds 20% on fees for services in Taiwan and normally handles the business tax itself. You need a Taiwan registration when you run a business that sells services, rather than practising a profession."
+description: "Not as a self-employed professional: you bill with a receipt and your client withholds 10% or 20%. When you do need a Taiwan registration."
 category: tax
 published: 2026-12-11
 lastVerified: 2026-12-11

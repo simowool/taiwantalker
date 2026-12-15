@@ -23,6 +23,8 @@ An English-speaking foreigner who has just moved to Taiwan, or is about to: a Go
 ---
 question: "The reader's question, as they would type it?"
 shortAnswer: "2–4 sentences. Answer first. Someone who reads only this can act."
+description: "110–155 characters. The search-result snippet: the answer first, then what the page covers."
+seoTitle: "Only if the question is over 65 characters: a version of 65 or fewer for search results."
 category: company | visa | tax | banking | health | housing | family | life
 published: YYYY-MM-DD          # today
 lastVerified: YYYY-MM-DD       # today
@@ -39,6 +41,12 @@ related:
   - existing-slug-3
 ---
 ```
+
+## Search title and snippet
+
+- `description` is what Google shows under the link. Write it fresh, don't cut the short answer: lead with the answer ("Yes.", "No.", "Five years for most…"), then say what the page covers. 110–155 characters, British spelling, no "[n]" citations, no "Learn more" or "In this article".
+- The page title is the question plus " — Taiwan Talker". If the question is over 65 characters, add `seoTitle`: the same question in 65 characters or fewer (aim for 60), with "Taiwan" and the key term (Gold Card, NHI, APRC, ARC) kept. The H1 still shows the full question.
+- `npm run check:answers` fails if either is missing or the wrong length.
 
 ## Body structure
 

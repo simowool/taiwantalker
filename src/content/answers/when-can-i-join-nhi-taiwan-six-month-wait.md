@@ -1,6 +1,8 @@
 ---
 question: "When can I join Taiwan's National Health Insurance, and do I have to wait six months?"
 shortAnswer: "If a Taiwan employer hires you, you join NHI on your first day of work, with no wait. If you are not employed, you join after six full months of living in Taiwan on a resident certificate, with one trip abroad of under 30 days allowed. Gold Card holders who run their own Taiwan company also skip the wait, and so do the spouse and children of Gold Card holders who are employed or run a company."
+description: "Employees join NHI on their first day of work. Others wait six months on a resident certificate, with one trip under 30 days allowed. Who skips it."
+seoTitle: "When can I join Taiwan's NHI? The six-month wait explained"
 category: health
 published: 2026-12-03
 lastVerified: 2026-12-03

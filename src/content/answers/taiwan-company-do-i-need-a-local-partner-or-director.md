@@ -1,6 +1,8 @@
 ---
 question: "Do I need a Taiwanese partner or director to open a company in Taiwan?"
 shortAnswer: "No. A limited company can have one foreign shareholder who is also its only director, and the Company Act sets no nationality or residence rule for directors. The one local requirement to watch is in a company limited by shares: at least one supervisor must be domiciled in Taiwan, unless the company is wholly owned by one corporate shareholder and its articles drop supervisors. If you don't live in Taiwan, plan to file through an agent, such as a lawyer or accountant, with a power of attorney."
+description: "No. A foreigner can be a limited company's only shareholder and director. The one local rule to watch, and how to file if you live abroad."
+seoTitle: "Do I need a Taiwanese director to open a Taiwan company?"
 category: company
 published: 2026-12-08
 lastVerified: 2026-12-08

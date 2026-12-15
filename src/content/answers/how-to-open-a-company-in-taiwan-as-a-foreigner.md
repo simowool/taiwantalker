@@ -1,6 +1,7 @@
 ---
 question: "How do I open a company in Taiwan as a foreigner?"
 shortAnswer: "Reserve a Chinese company name, get foreign investment approval from the Ministry of Economic Affairs' Department of Investment Review, wire in your capital, have the amount verified, then register the company. There is no minimum capital, and the process usually takes two to three months. Owning a Taiwan company does not by itself let you live or work here; you need a Gold Card, an entrepreneur visa or another residence permit for that."
+description: "Reserve a name, get foreign investment approval, wire and verify your capital, then register. No minimum capital; about two to three months."
 category: company
 published: 2026-12-04
 lastVerified: 2026-12-04

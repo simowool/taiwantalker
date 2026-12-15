@@ -32,6 +32,14 @@ for (const file of files) {
   for (const l of body.matchAll(/\]\(\/answers\/([^)#]+)\)/g)) if (!slugs.has(l[1])) errs.push(`broken link /answers/${l[1]}`);
   const banned = body.match(BANNED); if (banned) errs.push(`filler word: "${banned[0]}"`);
   for (const k of ['question:', 'shortAnswer:', 'category:', 'published:', 'lastVerified:']) if (!fm.includes(k)) errs.push(`missing ${k}`);
+  // Search-result title and snippet (see WRITING.md, "Search title and snippet").
+  const q = fm.match(/^question:\s*"?(.*?)"?$/m)?.[1] ?? '';
+  const seoTitle = fm.match(/^seoTitle:\s*"?(.*?)"?$/m)?.[1];
+  const desc = fm.match(/^description:\s*"?(.*?)"?$/m)?.[1];
+  if (!desc) errs.push('missing description: (110–155 characters, for search results)');
+  else if (desc.length < 110 || desc.length > 155) errs.push(`description is ${desc.length} characters; keep it 110–155`);
+  if (q.length > 65 && !seoTitle) errs.push(`question is ${q.length} characters; add seoTitle: (65 or fewer)`);
+  if (seoTitle && seoTitle.length > 65) errs.push(`seoTitle is ${seoTitle.length} characters; keep it 65 or fewer`);
   if (errs.length) { failed++; console.log(`✗ ${file}\n  - ${errs.join('\n  - ')}`); }
   else console.log(`✓ ${file}`);
 }

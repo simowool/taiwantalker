@@ -1,6 +1,7 @@
 ---
 question: "How much does NHI cost each month for a foreigner in Taiwan?"
 shortAnswer: "If a Taiwan employer enrols you, you pay 30% of the premium: from NT$458 a month on the lowest insured amount of NT$29,500 up to NT$4,855 at the top, and your employer pays 60%. If you run your own business, you pay 100%, from NT$1,877 a month. If you enrol through a district office, you pay a flat NT$826 a month per person. Each dependant adds the same amount again, but you never pay for more than three."
+description: "Employees pay 30% of the premium, from NT$458 a month; the self-employed pay 100%, from NT$1,877; district office members pay NT$826 flat."
 category: health
 published: 2026-12-13
 lastVerified: 2026-12-13

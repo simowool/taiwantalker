@@ -1,6 +1,8 @@
 ---
 question: "Why was 18% taken from my Taiwan salary, and how do I get the extra back?"
 shortAnswer: "Your employer withheld 18% because, until you reach 183 days in Taiwan in the calendar year, you count as a non-resident. If you finish the year with 183 days or more, you file a resident return between 1 and 31 May the following year, your tax is recalculated at resident rates, and anything withheld above that is refunded. If your contract or residence permit already shows you will stay 183 days, your employer can withhold at the resident rate from your first payslip."
+description: "Until you reach 183 days in a year, salary is withheld at 18%. File a resident return in May to get the extra back, or ask for the resident rate."
+seoTitle: "Why 18% was taken from your Taiwan salary, and the refund"
 category: tax
 published: 2026-12-04
 lastVerified: 2026-12-04

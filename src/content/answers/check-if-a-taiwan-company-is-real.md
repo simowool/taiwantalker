@@ -1,6 +1,7 @@
 ---
 question: "How do I check that a Taiwan company is real?"
 shortAnswer: "Ask for the company's unified business number (統一編號) and its exact Chinese name, then look it up on the Ministry of Economic Affairs' public registration search (findbiz.nat.gov.tw), which has an English view. Check that the name, representative, address, capital and registration status match what you were told. Then check the same number on the Ministry of Finance eTax portal's public tax registration lookup. A company that is not registered may not do business in its own name."
+description: "Look up the company's unified business number on the Ministry of Economic Affairs register and the eTax lookup, then check that every detail matches."
 category: company
 published: 2026-12-10
 lastVerified: 2026-12-10

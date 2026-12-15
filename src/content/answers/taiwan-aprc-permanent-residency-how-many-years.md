@@ -1,6 +1,8 @@
 ---
 question: "How many years until I can get permanent residency (APRC) in Taiwan?"
 shortAnswer: "Most foreigners need five consecutive years of legal residence. Gold Card holders and other foreign special professionals need three years, averaging more than 183 days a year in Taiwan, and someone earning NT$6 million or more in Taiwan salary and professional income can apply after one year. You also need a clean record and enough income or assets, you must apply within two years of qualifying, and the fee is NT$10,000."
+description: "Five years for most foreigners, three for Gold Card holders, one for those earning NT$6 million or more. Day counts, income rules and the fee."
+seoTitle: "How many years until Taiwan permanent residency (APRC)?"
 category: visa
 published: 2026-12-04
 lastVerified: 2026-12-04

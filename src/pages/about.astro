@@ -2,7 +2,27 @@
 import Base from '../layouts/Base.astro';
 import { SITE } from '../site';
 ---
-<Base title="About" description={`What ${SITE.name} is, who writes it, and how every answer is verified.`}>
+<Base title="About" description={`What ${SITE.name} is, who writes it, and how every answer is checked against official Taiwan government sources before it is published.`} jsonLd={{
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'AboutPage',
+      name: `About ${SITE.name}`,
+      url: new URL('/about', SITE.url).href,
+      about: { '@id': `${SITE.url}/#organization` },
+    },
+    {
+      '@type': 'Organization',
+      '@id': `${SITE.url}/#organization`,
+      name: SITE.name,
+      alternateName: SITE.operator,
+      url: SITE.url,
+      logo: new URL('/apple-touch-icon.png', SITE.url).href,
+      slogan: SITE.tagline,
+      contactPoint: { '@type': 'ContactPoint', contactType: 'reader enquiries', url: new URL(SITE.contactPath, SITE.url).href },
+    },
+  ],
+}}>
   <div class="spread">
     <aside class="rail sticky">
       <div><span class="k">On this page</span><a href="#verify">How we verify</a></div>
