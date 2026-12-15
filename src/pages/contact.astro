@@ -2,7 +2,13 @@
 import Base from '../layouts/Base.astro';
 import { SITE } from '../site';
 ---
-<Base title="Contact" description={`Ask ${SITE.name} a question, or tell us about an error on a page.`}>
+<Base title="Contact" description={`Ask ${SITE.name} a question about living, working or doing business in Taiwan, or tell us about an error on a page. We read every message.`} jsonLd={{
+  '@context': 'https://schema.org',
+  '@type': 'ContactPage',
+  name: `Contact ${SITE.name}`,
+  url: new URL('/contact', SITE.url).href,
+  isPartOf: { '@type': 'WebSite', name: SITE.name, url: SITE.url },
+}}>
   <div class="spread">
     <aside class="rail sticky">
       <div><span class="k">Before you write</span><a href="/search">Search the answers</a></div>

@@ -1,6 +1,7 @@
 ---
 question: "How do I apply for a Taiwan Gold Card, step by step?"
 shortAnswer: "You apply online, with no employer or sponsor. Pick the one professional field you qualify in, create an account on the National Immigration Agency's Foreign Professionals Online Application Platform, upload your passport, photo and proof for that field, and pay NT$3,700 to NT$5,700 depending on the card's length. Applicants abroad then have their passport inspected at a Taiwan mission. You collect the card in person at an NIA service centre in Taiwan."
+description: "Apply online with no employer or sponsor: pick your field, upload your proof, pay NT$3,700 to NT$5,700, then collect the card at an NIA centre in Taiwan."
 category: visa
 published: 2026-12-04
 lastVerified: 2026-12-04

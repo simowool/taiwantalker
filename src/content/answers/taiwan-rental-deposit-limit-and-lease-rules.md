@@ -1,6 +1,8 @@
 ---
 question: "What is the maximum deposit a landlord in Taiwan can ask for, and what must the lease include?"
 shortAnswer: "A landlord can ask for a deposit of no more than two months' rent, and must return it when you move out, minus only what you still owe. The lease should state the address and scope of the home, the term, the rent and how you pay it, the deposit, and who pays which bills. The landlord cannot raise the rent during the term, and a clause banning you from registering your household at the address is void."
+description: "No more than two months' rent, returned when you move out. What a Taiwan lease must state, and what a landlord cannot do during the term."
+seoTitle: "Taiwan rental deposit limit and what a lease must include"
 category: housing
 published: 2026-12-06
 lastVerified: 2026-12-06

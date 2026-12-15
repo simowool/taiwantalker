@@ -1,6 +1,7 @@
 ---
 question: "Can a foreigner buy property in Taiwan?"
 shortAnswer: "Yes, if your country gives Taiwanese citizens the same right to buy land there. Taiwan calls this reciprocity, and it keeps a list of qualifying countries. You can buy a home or business premises through the local land office, and the city or county government must decide within 14 days. You cannot buy forest, fishery, hunting, salt, mining, water-source or military and border land, and people from mainland China follow a separate, stricter permit system."
+description: "Yes, if your country lets Taiwanese citizens buy land there. How reciprocity works, which land foreigners cannot buy, and the 14-day approval."
 category: housing
 published: 2026-12-12
 lastVerified: 2026-12-12

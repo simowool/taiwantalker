@@ -1,6 +1,7 @@
 ---
 question: "Can I start a business or work for myself on a Taiwan Gold Card?"
 shortAnswer: "Yes. The Gold Card includes an open work permit, so you can work for one or several employers, set up your own Taiwan company, or be self-employed in Taiwan or abroad, without applying for a separate work permit. If you run a company or are self-employed, you and your family can join NHI without the six-month wait. The Gold Card tax break is narrower: it covers only salary above NT$3 million a year, and you must claim it with each year's tax return."
+description: "Yes. The Gold Card's open work permit lets you set up a company or be self-employed with no separate permit, and skip the six-month NHI wait."
 category: company
 published: 2026-12-04
 lastVerified: 2026-12-04

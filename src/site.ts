@@ -32,10 +32,10 @@ export const CATEGORY_INTROS: Record<string, string> = {
   company: 'Setting up and running a business in Taiwan: company registration, foreign investment approval, hiring and invoicing.',
   visa: 'Residence and work rights: the Gold Card, ARCs, permanent residency (APRC) and bringing your family.',
   tax: 'Who counts as a Taiwan tax resident, what is withheld from your salary, and how to file and get refunds.',
-  banking: 'Bank accounts, transfers and investing in Taiwan as a foreigner.',
+  banking: 'Bank accounts, transfers and investing in Taiwan as a foreigner, starting with the ID you need to open an account, with or without an ARC.',
   health: 'National Health Insurance: when you can join, what it costs and what happens when you leave.',
   housing: 'Renting and buying: deposits, contracts and what landlords can and cannot ask for.',
-  family: 'Spouses, children, school and family residence.',
+  family: 'Bringing your spouse and children to Taiwan: family residence permits, dependants’ work rights, school and health insurance.',
   life: 'Phones, driving licences and the everyday paperwork of living in Taiwan.',
 };
 

@@ -1,6 +1,8 @@
 ---
 question: "When do I become a Taiwan tax resident, and how does the 183-day rule work?"
 shortAnswer: "You are a Taiwan tax resident for a calendar year if you spend 183 days or more in Taiwan between 1 January and 31 December. Your visa, residence card and employer do not decide this; only the days count. Below 183 days you are a non-resident, and Taiwan salary is withheld at a flat 18%, or 6% if your monthly salary is NT$44,250 or less in 2026."
+description: "You are a Taiwan tax resident if you spend 183 days or more there in a calendar year; only the days count. Withholding rates below 183 days."
+seoTitle: "Taiwan tax residency: how the 183-day rule works"
 category: tax
 published: 2026-12-03
 lastVerified: 2026-12-03

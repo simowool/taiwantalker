@@ -1,6 +1,7 @@
 ---
 question: "Can I bring my spouse and children to Taiwan, and can they work?"
 shortAnswer: "Yes. If you work in Taiwan legally, on a Gold Card or an employer's work permit, your spouse, your children under 18, and adult children who cannot live independently because of a disability can live here as your dependents. They can arrive visa-free or on a visitor visa and apply for a resident certificate (ARC) in Taiwan. A Gold Card holder's spouse can get their own work permit from the Ministry of Labor without an employer, in any industry."
+description: "Yes. If you work legally in Taiwan, your spouse and children under 18 can live here as dependants, and a Gold Card holder's spouse can get a work permit."
 category: family
 published: 2026-12-04
 lastVerified: 2026-12-04

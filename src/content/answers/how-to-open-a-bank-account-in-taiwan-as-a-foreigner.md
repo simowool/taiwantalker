@@ -1,6 +1,8 @@
 ---
 question: "How do I open a bank account in Taiwan as a foreigner, and can I do it without an ARC?"
 shortAnswer: "With a resident certificate (an ARC, or a Gold Card, which counts as one), go to a branch with the card and a second photo ID such as your passport, NHI card or driving licence. Without an ARC, first get a free ID number from the National Immigration Agency, then bring the printed number record and your passport with its entry stamp. Each bank sets its own rules and can still say no, so allow at least half a day."
+description: "With an ARC or Gold Card, bring it and a second photo ID to a branch. Without one, get a free ID number from the NIA first. What each route needs."
+seoTitle: "Opening a Taiwan bank account as a foreigner, ARC or not"
 category: banking
 published: 2026-12-04
 lastVerified: 2026-12-04

@@ -1,6 +1,7 @@
 ---
 question: "How do I file my Taiwan income tax return as a foreigner?"
 shortAnswer: "If you spent 183 days or more in Taiwan in the calendar year, you file a resident return in May of the following year. For the 2025 tax year, the window was 1 May to 1 June 2026. You can file online with the Ministry of Finance's program at tax.nat.gov.tw, logging in with your residence card number and passport number, or file in person at the tax office for the address on your residence card. Any supporting documents had to reach the tax office by 11 June 2026."
+description: "Spent 183 days or more in Taiwan? File a resident return each May, online at tax.nat.gov.tw or at your tax office. Dates, login and documents."
 category: tax
 published: 2026-12-14
 lastVerified: 2026-12-14

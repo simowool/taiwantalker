@@ -1,6 +1,7 @@
 ---
 question: "How do I hire my first employee in Taiwan?"
 shortAnswer: "Register your company as an insured unit with the Bureau of Labor Insurance, then enrol the new hire on their first day of work, probation included. Even one employee must have employment insurance and occupational accident insurance, plus National Health Insurance through you, and you pay at least 6% of their monthly wage into a labour pension account. Pay at least the minimum wage, which is set to rise to NT$30,900 a month or NT$205 an hour on 1 January 2027, pending Executive Yuan approval."
+description: "Register with the Bureau of Labor Insurance, enrol your hire from day one, pay at least 6% into their pension and meet the minimum wage."
 category: company
 published: 2026-12-09
 lastVerified: 2026-12-09

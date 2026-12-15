@@ -1,6 +1,7 @@
 ---
 question: "How long does a Taiwan Gold Card application take?"
 shortAnswer: "Plan on about three months. The Gold Card Office says a complete application can take more than 60 business days. Its own stage-by-stage timeline adds up to roughly 6 to 14 weeks. A request for more documents adds weeks, and having worked for a mainland Chinese company or government adds at least one to two months to the final review. The '30 days' figure still on the office's About page is the optimistic end."
+description: "Plan on about three months. The Gold Card Office allows more than 60 business days for a complete application; here is what adds weeks."
 category: visa
 published: 2026-12-04
 lastVerified: 2026-12-04

@@ -1,6 +1,8 @@
 ---
 question: "If I leave Taiwan for a while, what happens to my NHI? Can I suspend it?"
 shortAnswer: "You can no longer suspend NHI. Since 23 December 2024 the National Health Insurance Administration accepts no suspension applications, and anyone holding a Taiwan resident certificate must stay enrolled and keep paying premiums for as long as they qualify, even while abroad. While you are away, NHI can refund emergency treatment and emergency childbirth abroad if you claim within six months. Ignore any older page that describes pausing your card; that option has gone."
+description: "No. NHI suspension ended on 23 December 2024: resident certificate holders stay enrolled and keep paying while abroad. What you can still claim."
+seoTitle: "Leaving Taiwan: can you suspend your NHI?"
 category: health
 published: 2026-12-07
 lastVerified: 2026-12-07
