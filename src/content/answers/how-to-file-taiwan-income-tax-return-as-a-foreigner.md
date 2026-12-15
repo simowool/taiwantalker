@@ -52,7 +52,8 @@ For the 2025 tax year, residents filed from 1 May to 31 May 2026, with the deadl
    - your residence card number plus the passport, residence or permit number shown on the card as at 31 January of the filing year;
    - an Alien Citizen Digital Certificate (外來人口自然人憑證);
    - your NHI card and password, if you have registered it for online services;
-   - a financial certificate approved by the Ministry of Finance.
+   - a financial certificate approved by the Ministry of Finance;
+   - a registered mobile natural person certificate from the Ministry of the Interior [2].
 4. **Fill in and upload** your return. Uploading completes the filing [3].
 5. **Send any supporting documents** by 11 June 2026 (for the 2025 year), in person or by post, to your National Taxation Bureau [1][3]. These include proof of dependants, itemised or special deductions, and foreign-employer pay certificates [2]. In Taipei, they go to the Foreigners Section at No. 2, Sec. 1, Zhonghua Rd, Wanhua District [2].
 6. **Pay or get your refund.** Online filers can pay by credit card if they sign up for the card service, or with a chip debit card [1][2]. For a refund, give a New Taiwan dollar account in your name, or your spouse's or a dependant's on the same return; otherwise you get a cheque [1].
