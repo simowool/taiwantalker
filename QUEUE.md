@@ -13,7 +13,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] invoice-taiwan-clients-without-a-taiwan-company — Do I need a Taiwan company to invoice Taiwan clients? (tax) — MOF eTax: non-resident income, withholding on service fees, uniform invoices
 - [x] can-a-foreigner-buy-property-in-taiwan — Can a foreigner buy property in Taiwan? (housing) — Land Act art. 18; MOI Department of Land Administration reciprocity list
 - [x] taiwan-nhi-monthly-premium-cost-for-foreigners — How much does NHI cost each month for a foreigner? (health) — NHIA premium pages; premium rate; dependants
-- [ ] How do I file my Taiwan income tax return as a foreigner? (tax) — eTax English: May filing season, online filing, documents
+- [x] how-to-file-taiwan-income-tax-return-as-a-foreigner — How do I file my Taiwan income tax return as a foreigner? (tax) — eTax English: May filing season, online filing, documents
 - [ ] What is the Gold Card tax break on income over NT$3 million? (tax) — MOF regulations (amended 2026); Gold Card FAQ on tax
 - [ ] How do I get a Taiwan credit card as a foreigner? (banking) — Gold Card Banking and Finance page; FSC pages; June 2026 one-stop pilot (official sources only)
 - [ ] How do I send money out of Taiwan, and are there limits? (banking) — Central Bank foreign exchange rules (NT$ 5 million per-transaction declaration, annual quota)
