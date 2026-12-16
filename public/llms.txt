@@ -12,9 +12,12 @@
 
 - /                : index of all answers by category
 - /answers/{slug}  : individual answers
+- /news            : policy news for foreigners in Taiwan, written by us from several Taiwanese media reports plus the official notice; each story lists its reports and official sources
+- /news/{slug}     : individual news stories (stage: in force / announced / proposed / under discussion)
 - /rent            : median rent by district for Taiwan's major cities (Ministry of the Interior data, by type of home)
 - /about           : who we are and how we verify
 - /rss.xml         : newest answers
+- /news/rss.xml    : newest news stories
 - /sitemap-index.xml
 
 ## Operator

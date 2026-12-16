@@ -8,7 +8,8 @@
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "check:answers": "node scripts/check-answers.mjs",
-    "test:worker": "node --experimental-strip-types --no-warnings scripts/test-worker-text.mjs"
+    "test:worker": "node --experimental-strip-types --no-warnings scripts/test-worker-text.mjs",
+    "check:news": "node scripts/check-news.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.11",

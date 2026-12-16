@@ -40,3 +40,12 @@ export const CATEGORY_INTROS: Record<string, string> = {
 };
 
 export const topicUrl = (key: string) => `/topics/${key}`;
+
+// News stage labels (see NEWS.md).
+export const STAGES: Record<string, string> = {
+  'in-force': 'In force',
+  announced: 'Announced',
+  proposed: 'Proposed',
+  discussion: 'Under discussion',
+};
+export const newsUrl = (id: string) => `/news/${id}`;

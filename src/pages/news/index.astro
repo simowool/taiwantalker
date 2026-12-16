@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { SITE, newsUrl } from '../../site';
+import NewsList from '../../components/NewsList.astro';
+
+const items = (await getCollection('news', (n) => n.data.live))
+  .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf() || a.data.title.localeCompare(b.data.title));
+
+const url = new URL('/news', SITE.url).href;
+const description = 'Policy news for foreigners in Taiwan: visas, work, tax, health insurance and daily-life rules, explained from Taiwan’s English and Chinese press.';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      name: `News — ${SITE.name}`,
+      description,
+      url,
+      hasPart: items.slice(0, 30).map((n) => ({ '@type': 'NewsArticle', headline: n.data.title, url: new URL(newsUrl(n.id), SITE.url).href, datePublished: n.data.published.toISOString() })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+        { '@type': 'ListItem', position: 2, name: 'News', item: url },
+      ],
+    },
+  ],
+};
+---
+<Base title="Policy news for foreigners in Taiwan" description={description} canonical={url} jsonLd={jsonLd} ogType="website">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span aria-current="page">News</span></nav>
+  <div class="spread">
+    <aside class="rail sticky">
+      <div><span class="k">What this is</span>New rules and proposals that change life for foreigners in Taiwan.</div>
+      <div><span class="k">How we write it</span>We read the Taiwanese press in English and Chinese, check the official notice, and write our own account. Every story lists the reports it draws on.</div>
+      <div><span class="k">Stages</span>In force · Announced · Proposed · Under discussion</div>
+      <div><a href="/news/rss.xml">News RSS</a></div>
+    </aside>
+
+    <section>
+      <h1>Policy news for foreigners in Taiwan</h1>
+      <p class="standfirst">What changed, who it affects and what to do about it. Combined from Taiwan’s English and Chinese newsrooms, checked against the government’s own notice.</p>
+
+      {items.length === 0
+        ? <p class="empty">The first stories are being written now.</p>
+        : <div class="contents"><h2>Latest</h2><NewsList items={items} /></div>}
+    </section>
+  </div>
+</Base>

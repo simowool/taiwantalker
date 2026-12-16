@@ -269,3 +269,21 @@ article hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
 .contact .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .notice { font-family: var(--sans); font-size: 0.92rem; padding: 0.75rem 1rem; border-left: 3px solid var(--green); background: var(--paper); }
 .notice.err { border-left-color: var(--amber); }
+
+/* ---- News ---- */
+.stage {
+  display: inline-block; font-family: var(--sans); font-size: 0.68rem; font-weight: 600; letter-spacing: 0.03em;
+  text-transform: uppercase; padding: 0.1rem 0.4rem; margin-right: 0.5rem; border: 1px solid currentColor; color: var(--green);
+}
+.stage-announced { color: var(--green); background: var(--green-tint); }
+.stage-proposed, .stage-discussion { color: var(--amber); }
+.rail .stage { margin-top: 0.3rem; }
+.newslist .when { margin: 0 0 0.35rem; }
+.contents h2 a { color: var(--ink-3); }
+.sources-k { font-family: var(--sans); font-size: 0.78rem; color: var(--ink-3); margin: 1rem 0 0.4rem; }
+.method { font-family: var(--sans); font-size: 0.82rem; color: var(--ink-2); }
+@media (max-width: 640px) {
+  .masthead { flex-wrap: wrap; row-gap: 0.4rem; }
+  .masthead nav { width: 100%; }
+  .masthead nav a { margin: 0 1.1rem 0 0; }
+}

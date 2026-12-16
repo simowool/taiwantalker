@@ -29,6 +29,7 @@ const ogImage = new URL(image ?? '/og-default.png', SITE.url).href;
 const ogImageAlt = image ? (imageAlt ?? title) : `${SITE.name}: ${SITE.tagline}`;
 const path = Astro.url.pathname;
 const current = (p: string) => (path === p ? 'page' : undefined);
+const inNews = path === '/news' || path.startsWith('/news/') || path === '/news.html' ? 'page' : undefined;
 ---
 <!doctype html>
 <html lang="en">
@@ -40,6 +41,7 @@ const current = (p: string) => (path === p ? 'page' : undefined);
     <link rel="canonical" href={canonicalUrl} />
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE.name} — News`} href="/news/rss.xml" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -72,6 +74,7 @@ const current = (p: string) => (path === p ? 'page' : undefined);
         <a class="brand" href="/"><Island class="mark" labels={false} />Taiwan<span>Talker</span></a>
         <nav aria-label="Site">
           <a href="/" aria-current={current('/')}>Answers</a>
+          <a href="/news" aria-current={inNews}>News</a>
           <a href="/rent" aria-current={current('/rent')}>Rent</a>
           <a href="/search" aria-current={current('/search')}>Search</a>
           <a href="/about" aria-current={current('/about')}>About</a>

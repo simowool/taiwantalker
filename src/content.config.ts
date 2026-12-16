@@ -42,4 +42,53 @@ const answers = defineCollection({
   }),
 });
 
-export const collections = { answers };
+// News: our own write-ups of policy news that affects foreigners in Taiwan,
+// combined from several Taiwanese media reports plus the official notice
+// where one exists. See NEWS.md for the house rules.
+const CATEGORY = z.enum(['company', 'visa', 'tax', 'banking', 'health', 'housing', 'family', 'life']);
+const news = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/news' }),
+  schema: z.object({
+    // Our own headline: plain, factual, never a source's headline.
+    title: z.string(),
+    // 2–3 sentences: what changed, for whom, from when. Shown as "In short".
+    summary: z.string(),
+    // Search-result snippet, 110–155 characters.
+    description: z.string().max(160),
+    seoTitle: z.string().max(65).optional(),
+    category: CATEGORY,
+    // Where the policy stands: in force, decided but not yet in force,
+    // proposed (draft rule or bill), or only under discussion.
+    stage: z.enum(['in-force', 'announced', 'proposed', 'discussion']),
+    // The date the rule takes (or took) effect, if known.
+    effective: z.coerce.date().optional(),
+    published: z.coerce.date(),
+    // Set when the story is corrected or followed up.
+    updated: z.coerce.date().optional(),
+    live: z.boolean().default(true),
+    // The media reports we read and combined. At least two different outlets.
+    reports: z.array(
+      z.object({
+        outlet: z.string(),
+        title: z.string(),
+        url: z.string().url(),
+        date: z.coerce.date(),
+        lang: z.enum(['en', 'zh']),
+      }),
+    ).min(2),
+    // Official notices behind the story (ministry press release, gazette, law).
+    official: z.array(
+      z.object({
+        agency: z.string(),
+        title: z.string(),
+        url: z.string().url(),
+        accessed: z.coerce.date(),
+        note: z.string().optional(),
+      }),
+    ).default([]),
+    // Slugs of existing answers a reader should read next.
+    related: z.array(z.string()).default([]),
+  }),
+});
+
+export const collections = { answers, news };

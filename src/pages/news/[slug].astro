@@ -1,0 +1,113 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, getEntry, render } from 'astro:content';
+import { SITE, CATEGORIES, STAGES, newsUrl } from '../../site';
+import Glyph from '../../components/Glyph.astro';
+
+export async function getStaticPaths() {
+  const items = await getCollection('news', (n) => n.data.live || import.meta.env.DEV);
+  return items.map((n) => ({ params: { slug: n.id }, props: { entry: n } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const d = entry.data;
+const fmt = (date: Date) => date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+
+const related = (await Promise.all(d.related.map((slug) => getEntry('answers', slug))))
+  .filter((r): r is NonNullable<typeof r> => !!r && r.data.live);
+const outlets = [...new Set(d.reports.map((r) => r.outlet))];
+
+const url = new URL(newsUrl(entry.id), SITE.url).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'NewsArticle',
+      headline: d.title,
+      description: d.description,
+      url,
+      datePublished: d.published.toISOString(),
+      dateModified: (d.updated ?? d.published).toISOString(),
+      inLanguage: 'en',
+      author: { '@type': 'Organization', name: SITE.operator },
+      publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+      citation: [
+        ...d.official.map((s) => ({ '@type': 'CreativeWork', name: s.title, url: s.url, publisher: { '@type': 'GovernmentOrganization', name: s.agency } })),
+        ...d.reports.map((r) => ({ '@type': 'NewsArticle', name: r.title, url: r.url, publisher: { '@type': 'Organization', name: r.outlet } })),
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+        { '@type': 'ListItem', position: 2, name: 'News', item: new URL('/news', SITE.url).href },
+        { '@type': 'ListItem', position: 3, name: d.title, item: url },
+      ],
+    },
+  ],
+};
+---
+<Base title={d.seoTitle ?? d.title} description={d.description} canonical={url} jsonLd={jsonLd} noindex={!d.live}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/news">News</a></nav>
+  <div class="spread">
+    <aside class="rail sticky">
+      <div class="section-mark"><Glyph name={d.category} /><span><span class="k">News · {CATEGORIES[d.category]}</span><span class={`stage stage-${d.stage}`}>{STAGES[d.stage]}</span></span></div>
+      {d.effective && <div><span class="k">{d.effective.valueOf() > Date.now() ? 'Takes effect' : 'In effect since'}</span>{fmt(d.effective)}</div>}
+      <div><span class="k">Published</span>{fmt(d.published)}</div>
+      {d.updated && <div><span class="k">Updated</span>{fmt(d.updated)}</div>}
+      <div><span class="k">Drawn from</span>{outlets.length} outlet{outlets.length === 1 ? '' : 's'}{d.official.length > 0 && ` and ${d.official.length} official source${d.official.length === 1 ? '' : 's'}`}</div>
+      <div><a href="#sources">Jump to sources</a></div>
+      {related.length > 0 && (
+        <nav class="rail-related" aria-label="Related answers" data-pagefind-ignore>
+          <span class="k">Related answers</span>
+          <ul>{related.map((r) => <li><a href={`/answers/${r.id}`}>{r.data.question}</a></li>)}</ul>
+        </nav>
+      )}
+    </aside>
+
+    <article data-pagefind-body data-pagefind-filter="section:News">
+      <h1>{d.title}</h1>
+      <p class="short">{d.summary}</p>
+
+      <Content />
+
+      <h2 id="sources">Sources</h2>
+      {d.official.length > 0 && (
+        <>
+          <p class="sources-k">Official</p>
+          <ol class="sources">
+            {d.official.map((s) => (
+              <li>
+                <span class="agency">{s.agency}</span>, <a href={s.url} rel="noopener">{s.title}</a>
+                <span class="meta">Accessed {fmt(s.accessed)}</span>
+                {s.note && <span class="note">{s.note}</span>}
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
+      <p class="sources-k">Reporting we drew on</p>
+      <ol class="sources">
+        {d.reports.map((r) => (
+          <li>
+            <span class="agency">{r.outlet}</span>, <a href={r.url} rel="noopener">{r.title}</a>
+            <span class="meta">{fmt(r.date)}{r.lang === 'zh' ? ' · in Chinese' : ''}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="method" data-pagefind-ignore>Taiwan Talker wrote this story by reading the reports above side by side and checking them against the official source. The wording is ours; read the originals for their full reporting.</p>
+
+      {related.length > 0 && (
+        <div class="related-bottom" data-pagefind-ignore>
+          <h2>Related answers</h2>
+          <ul>{related.map((r) => <li><a href={`/answers/${r.id}`}>{r.data.question}</a></li>)}</ul>
+        </div>
+      )}
+
+      <p class="correction" data-pagefind-ignore>
+        Spotted an error, or has this changed? <a href={`${SITE.contactPath}?kind=correction&page=${encodeURIComponent(newsUrl(entry.id))}`}>Tell us</a>. We check, fix the story and note the update.
+      </p>
+    </article>
+  </div>
+</Base>

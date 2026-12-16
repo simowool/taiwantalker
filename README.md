@@ -58,6 +58,10 @@ Then: Google Search Console and Bing Webmaster → add the domain → submit `ht
 4. Keep the four body sections in order: What you need · Step by step · Common mistakes · Costs and timing.
 5. `npm run build` must pass. The schema rejects missing fields and bad URLs.
 
+## News (`/news`)
+
+Policy news for foreigners in Taiwan, written by us from several Taiwanese media reports (English and Chinese) plus the official notice. House rules: `NEWS.md`. Files: `src/content/news/YYYY-MM-DD-slug.md`, schema in `src/content.config.ts`. `npm run check:news` checks them. A scheduled run researches and publishes new stories straight to `main` every two days. Feed: `/news/rss.xml`.
+
 ## Re-verifying an answer
 
 Open every source, confirm the facts, then update `lastVerified` and each source's `accessed`. If something changed, fix the text and add a line at the bottom: `**Updated YYYY-MM-DD:** what changed.`
