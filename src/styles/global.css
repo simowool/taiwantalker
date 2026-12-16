@@ -68,10 +68,16 @@ a:hover { text-decoration-color: var(--green); }
 .rail .k { color: var(--ink-3); display: block; }
 .rail a { color: var(--ink-2); }
 @media (min-width: 900px) { .rail.sticky { position: sticky; top: 1.5rem; align-self: start; } }
+.rail-related { border-top: 1px solid var(--rule); padding-top: 1rem; }
+.rail-related ul { list-style: none; margin: 0.4rem 0 0; padding: 0; }
+.rail-related li + li { margin-top: 0.55rem; }
+.rail-related a { text-decoration: none; }
+.rail-related a:hover { color: var(--green); text-decoration: underline; }
 @media (max-width: 899px) {
   .spread { grid-template-columns: 1fr; row-gap: 1.5rem; padding-top: 1.75rem; }
   .rail { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; border-bottom: 1px solid var(--rule); padding-bottom: 1rem; }
   .rail > * + * { margin-top: 0; }
+  .rail-related { display: none; } /* phones: the list at the end of the article is enough */
 }
 
 /* ---------- display type ---------- */

@@ -19,8 +19,15 @@ const fmt = (date: Date) => date.toLocaleDateString('en-GB', { day: 'numeric', m
 const monthsSince = (date: Date) => (Date.now() - date.valueOf()) / (1000 * 60 * 60 * 24 * 30.4);
 const stale = monthsSince(d.lastVerified) > SITE.staleAfterMonths;
 
-const related = (await Promise.all(d.related.map((slug) => getEntry('answers', slug))))
-  .filter((r): r is NonNullable<typeof r> => !!r && r.data.live);
+// Related questions: hand-picked `related` slugs first, then other live
+// answers in the same section (newest first), up to RELATED_MAX.
+const RELATED_MAX = 5;
+const picked = (await Promise.all(d.related.map((slug) => getEntry('answers', slug))))
+  .filter((r): r is NonNullable<typeof r> => !!r && r.data.live && r.id !== entry.id);
+const sameSection = (await getCollection('answers', (a) =>
+  a.data.live && a.data.category === d.category && a.id !== entry.id && !picked.some((p) => p.id === a.id)))
+  .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf());
+const related = [...picked, ...sameSection].slice(0, RELATED_MAX);
 
 const url = new URL(`/answers/${entry.id}`, SITE.url).href;
 // Snippet for search results: the short description, or the short answer
@@ -83,6 +90,14 @@ const jsonLd = {
         </span>
       </div>
       <div><a href="#sources">Jump to sources</a></div>
+      {related.length > 0 && (
+        <nav class="rail-related" aria-label="Related questions" data-pagefind-ignore>
+          <span class="k">Related questions</span>
+          <ul>
+            {related.map((r) => <li><a href={`/answers/${r.id}`}>{r.data.question}</a></li>)}
+          </ul>
+        </nav>
+      )}
     </aside>
 
     <article data-pagefind-body data-pagefind-filter={`section:${CATEGORIES[d.category]}`}>
@@ -117,7 +132,7 @@ const jsonLd = {
       </ol>
 
       {related.length > 0 && (
-        <div data-pagefind-ignore>
+        <div class="related-bottom" data-pagefind-ignore>
           <h2>Related questions</h2>
           <ul>
             {related.map((r) => <li><a href={`/answers/${r.id}`}>{r.data.question}</a></li>)}
