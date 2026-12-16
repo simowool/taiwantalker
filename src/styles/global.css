@@ -190,6 +190,8 @@ article hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
 .colophon input[type=email] { flex: 1; min-width: 12rem; padding: 0.55rem 0.65rem; border: 1px solid var(--ink-3); font: inherit; background: var(--paper); }
 .colophon button { padding: 0.55rem 1rem; border: 1px solid var(--green); background: var(--green); color: #fff; font: inherit; font-weight: 500; cursor: pointer; }
 .colophon p { max-width: 60ch; margin: 0.75rem 0 0; }
+.colophon .disclaimer { color: var(--ink-3); }
+.colophon .disclaimer strong { color: var(--ink-2); font-weight: 600; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
