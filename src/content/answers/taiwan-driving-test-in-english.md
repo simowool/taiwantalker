@@ -11,7 +11,7 @@ sources:
     title: "新移民輔導考照資訊 (Driving test support for new immigrants)"
     url: "https://servicestation.immigration.gov.tw/3617/3620/58579/5793/58934/"
     accessed: 2026-12-15
-    note: "Chinese only. Describes the Kaohsiung District Motor Vehicle Office's computer test with audio in nine languages, fees and documents. Body last updated 9 August 2024."
+    note: "Chinese only. Describes the Kaohsiung City Motor Vehicles Office's computer test (main office and Lingya station) with audio in nine languages, fees and documents. Body last updated 9 August 2024."
   - agency: "Highway Bureau, Ministry of Transportation and Communications"
     title: "汽車題庫／Cars"
     url: "https://www.thb.gov.tw/News_Download.aspx?n=284&sms=12823"
@@ -47,7 +47,7 @@ sources:
     url: "https://nite.taipei/cp.aspx?n=CF95C2A031CC706F"
     accessed: 2026-12-15
     note: "Languages of the question banks and the online mock test; demo machine in Shilin. Reviewed 26 July 2022."
-  - agency: "Kaohsiung District Motor Vehicle Office, Highway Bureau (on the MOTC 168 Road Safety Portal)"
+  - agency: "Kaohsiung City Motor Vehicles Office, Highway Bureau (on the MOTC 168 Road Safety Portal)"
     title: "8國文字10種語音 專人輔導到府考照 提升新住民考照及格率"
     url: "https://168.motc.gov.tw/theme/news/post/2004011126721"
     accessed: 2026-12-15
@@ -101,7 +101,7 @@ The English question bank files were updated in December 2026 [2][3], so downloa
 
 - Taipei has a demo machine for the written test next to the service counter at its Shilin station, so you can try the keyboard first [8].
 - The Kaohsiung office has a practice area with five computers and staff help [9].
-- Of 1,456 new residents who sat the motorcycle written test in Kaohsiung in 2019, 55.15% passed [9]. Study the full bank, not just the mock test.
+- In 2019 the Kaohsiung City office ran 13 support sessions for new residents; of the 1,456 who sat the motorcycle written test, 55.15% passed [9]. Study the full bank, not just the mock test.
 
 ## Common mistakes
 

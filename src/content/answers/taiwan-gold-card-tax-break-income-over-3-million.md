@@ -49,7 +49,7 @@ The Gold Card tax break only helps people earning more than NT$3 million a year 
 | Overseas income | Left out of your basic income when the alternative minimum tax is worked out [1][3][4] |
 | Changing employer | The break continues if you keep doing qualifying professional work [1] |
 
-**Example.** Say your Taiwan salary is NT$5 million. The part above NT$3 million is NT$2 million, so NT$1 million is left out of your taxable income [1]. The Gold Card Office's own worked example takes the standard salary deduction off first, then halves what is left above NT$3 million [4].
+**Example.** Say your Taiwan salary is NT$5 million. The part above NT$3 million is NT$2 million, so NT$1 million is left out of your taxable income [1]. The Gold Card Office's own worked example takes the special salary deduction off first and then halves what is left above NT$3 million, so the amount left out is a little smaller [4].
 
 ## Who qualifies
 
