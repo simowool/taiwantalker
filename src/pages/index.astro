@@ -3,7 +3,6 @@ import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { SITE, CATEGORIES, CATEGORY_INTROS, topicUrl } from '../site';
 import AnswerList from '../components/AnswerList.astro';
-import Island from '../components/Island.astro';
 import Glyph from '../components/Glyph.astro';
 
 const answers = (await getCollection('answers', (a) => a.data.live))
@@ -35,12 +34,12 @@ const jsonLd = {
     </aside>
 
     <section>
-      <div class="hero">
+      <div class="hero hero-photo">
         <div>
           <h1>Taiwan, explained. Every answer sourced.</h1>
           <p class="standfirst">Opening a company, getting the Gold Card, enrolling in health insurance, filing tax, renting a flat: the questions foreigners actually ask, answered from the official rules rather than from forum memory.</p>
         </div>
-        <Island class="island" />
+        <p class="hero-credit">Satellite image: NASA</p>
       </div>
 
       {answers.length === 0 && (
