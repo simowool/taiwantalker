@@ -23,6 +23,7 @@ sources:
     accessed: 2026-12-14
     note: "Chinese only. How foreigners file online with the electronic filing program, and the 11 June 2026 document deadline."
 related:
+  - taiwan-gold-card-tax-break-income-over-3-million
   - taiwan-18-percent-withholding-refund
   - taiwan-tax-resident-183-day-rule
   - invoice-taiwan-clients-without-a-taiwan-company
