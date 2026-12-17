@@ -12,6 +12,8 @@ figure:
 image:
   src: /images/news/2026-12-17-labour-ministry-pledges-help-for-families-hiring-migrant-carers.png
   alt: "Graphic: “1 month”, the time the labour ministry gave itself to propose help for families hiring migrant carers, beside an outline of Taiwan"
+imagePrompt: "A Southeast Asian home care worker in her thirties gently helping an elderly Taiwanese man in a wheelchair beside the window of a modest Taipei apartment, potted plants on the balcony, soft morning light, warm and respectful mood, seen slightly from behind so faces are not the focus"
+imageAlt: "AI-generated illustration: a home care worker helping an elderly man in a wheelchair by an apartment window"
 live: true
 reports:
   - outlet: "Focus Taiwan (CNA)"

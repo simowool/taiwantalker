@@ -66,7 +66,10 @@ const jsonLd = {
     <p class="story-byline">By {SITE.operator} · <time datetime={d.published.toISOString().slice(0, 10)}>{fmt(d.published)}</time>{d.updated && <> · Updated {fmt(d.updated)}</>} · {minutes} min read</p>
     {d.image && (
       <figure class="story-hero">
-        <img src={d.image.src} alt={d.image.alt} width="1200" height="630" loading="eager" />
+        <div class="story-hero-img">
+          <img src={d.image.src} alt={d.image.alt} width="1200" height="630" loading="eager" />
+          {d.image.ai && <span class="ai-badge">AI illustration</span>}
+        </div>
         <figcaption>{d.image.credit}</figcaption>
       </figure>
     )}

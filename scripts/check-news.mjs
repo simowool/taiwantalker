@@ -42,6 +42,8 @@ for (const file of files) {
   if (!img) errs.push('missing image: (run node scripts/news-image.mjs <file>)');
   else if (!existsSync(join('public', img))) errs.push(`image file not found: public${img}`);
   if (!/^image:\n(?:\s+.*\n)*?\s+alt:\s*\S/m.test(fm)) errs.push('image needs alt:');
+  if (!field(fm, 'imagePrompt')) errs.push('missing imagePrompt: (scene for the AI illustration, see NEWS.md)');
+  if (!field(fm, 'imageAlt')) errs.push('missing imageAlt:');
 
   // body
   if (/^# /m.test(body)) errs.push('body uses a level-1 heading');

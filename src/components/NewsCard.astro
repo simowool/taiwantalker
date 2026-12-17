@@ -16,6 +16,7 @@ const fmt = (x: Date) => x.toLocaleDateString('en-GB', { day: 'numeric', month: 
   {d.image && variant !== 'row' && (
     <a class="nc-img" href={href} tabindex="-1" aria-hidden="true">
       <img src={d.image.src} alt="" width="1200" height="630" loading={variant === 'lead' ? 'eager' : 'lazy'} />
+      {d.image.ai && <span class="ai-badge">AI illustration</span>}
     </a>
   )}
   <div class="nc-text">

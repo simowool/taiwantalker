@@ -48,6 +48,8 @@ figure:                         # the story's one key number or date, drawn on i
 image:
   src: /images/news/<file name without .md>.png
   alt: "Graphic: <the figure and what it means>, beside an outline of Taiwan"
+imagePrompt: "A believable everyday scene in Taiwan that shows the topic (see Hero image)"
+imageAlt: "AI-generated illustration: what the scene shows"
 live: true
 reports:                        # 2 or more, every report you read and used
   - outlet: "Focus Taiwan (CNA)"
@@ -72,7 +74,9 @@ Every story has a 1200×630 image. It is the hero on the story page, the lead im
 
 - Run `node scripts/news-image.mjs src/content/news/<file>.md`. It draws the graphic from `title`, `category`, `stage` and `figure` into `public/images/news/<file>.png`, on the section's colour. Re-run it if you change any of those fields.
 - Pick a `figure` a reader would remember: the start date, the amount, the number of people affected, the deadline. It must appear in the story. Without `figure`, the graphic shows the headline instead.
-- Never use news photos, stock photos or AI images. Sam's own photos may replace the graphic (same 1200×630 size, under 300 KB, `credit: "Photo: Taiwan Talker"`).
+- **Realistic AI illustration.** Also write `imagePrompt:` (one or two sentences describing a believable everyday scene in Taiwan that shows what the story is about) and `imageAlt:` (starting "AI-generated illustration: …"). After you push to main, the GitHub Action "News AI images" (`scripts/ai-image.mjs`, Cloudflare Workers AI) makes `public/images/news/<file>.jpg`, switches the story's `image:` to it with `ai: true`, and redeploys. Until then the graphic is shown.
+- Prompt rules: show a typical scene (a counter, a desk, a street, a home), never the news event itself as if it were a real photo; no real or identifiable people (no officials, politicians, celebrities), no named buildings presented as the place it happened, no documents, ID cards or screens with readable text, no logos, flags or brand names; nothing that could embarrass a nationality or group. The site labels every AI image "AI illustration" and captions it "AI-generated illustration, not a photo of the event".
+- Never use news agency photos or stock photos. Sam's own photos may replace either image (1200×630, under 300 KB, `credit: "Photo: Taiwan Talker"`, `ai: false`).
 
 ## Body
 
