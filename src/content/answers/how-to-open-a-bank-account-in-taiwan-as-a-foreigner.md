@@ -29,6 +29,8 @@ sources:
     accessed: 2026-12-04
     note: "Older notice (revised 2015) giving the fee, processing time and online application."
 related:
+  - send-money-out-of-taiwan-limits
+  - taiwan-credit-card-for-foreigners
   - taiwan-rental-deposit-limit-and-lease-rules
   - convert-foreign-drivers-licence-in-taiwan
   - how-to-open-a-company-in-taiwan-as-a-foreigner

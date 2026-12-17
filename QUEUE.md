@@ -16,8 +16,8 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] how-to-file-taiwan-income-tax-return-as-a-foreigner — How do I file my Taiwan income tax return as a foreigner? (tax) — eTax English: May filing season, online filing, documents
 - [x] taiwan-driving-test-in-english — Can I take the Taiwan driving test in English? (life) — Highway Bureau (公路局) written test languages: computer test with audio in English, Japanese, Indonesian, Thai, Vietnamese and others; link to convert-foreign-drivers-licence-in-taiwan
 - [x] taiwan-gold-card-tax-break-income-over-3-million — What is the Gold Card tax break on income over NT$3 million? (tax) — MOF regulations (amended 2026); Gold Card FAQ on tax
-- [ ] How do I get a Taiwan credit card as a foreigner? (banking) — Gold Card Banking and Finance page; FSC pages; June 2026 one-stop pilot (official sources only)
-- [ ] How do I send money out of Taiwan, and are there limits? (banking) — Central Bank foreign exchange rules (NT$ 5 million per-transaction declaration, annual quota)
+- [x] taiwan-credit-card-for-foreigners — How do I get a Taiwan credit card as a foreigner? (banking) — Gold Card Banking and Finance page; FSC pages; June 2026 one-stop pilot (official sources only)
+- [x] send-money-out-of-taiwan-limits — How do I send money out of Taiwan, and are there limits? (banking) — Central Bank foreign exchange rules (NT$ 5 million per-transaction declaration, annual quota)
 - [ ] Can I invest in Taiwan stocks as a foreigner? (banking) — FSC; TWSE foreign investor registration
 - [ ] Can I work part-time on a student ARC in Taiwan? (visa) — Workforce Development Agency student work permit; 20 hours/week rule
 - [ ] How does an employer get me a work permit in Taiwan? (visa) — Workforce Development Agency, Employment Service Act art. 46; salary threshold
