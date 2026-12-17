@@ -66,7 +66,7 @@ A new ARC or Gold Card valid for a year or more puts you in the resident row str
 ## Common mistakes
 
 - **Splitting a large sum to dodge the form.** Every transaction of NT$500,000 or more must be declared [1], and the US$5 million cap counts your whole year [1].
-- **A false declaration.** It is punishable under the Foreign Exchange Control Act [1], and if you are caught filing one online you must use bank counters from then on [1].
+- **A false declaration.** It is punishable under the Foreign Exchange Regulation Act [1], and if you are caught filing one online you must use bank counters from then on [1].
 - **Letting your ARC run short.** A card with stated validity under one year makes you a non-resident [1].
 - **Carrying more than NT$100,000 in notes without declaring it** [3].
 
@@ -74,6 +74,6 @@ A new ARC or Gold Card valid for a year or more puts you in the resident row str
 
 - **What "valid for at least one year" means.** The regulations say the card's stated validity must be one year or more [1]. They don't say whether that means the full term printed on the card or the time left on it. Ask your bank.
 - **Whether moving foreign currency you already hold counts.** The caps apply to buying or selling foreign currency against New Taiwan dollars [1][2]. None of these sources says how a transfer from an existing foreign currency account is treated.
-- **The fine for a false declaration.** The regulations point to the Foreign Exchange Control Act [1], but we did not open the Act, so we don't give a figure.
+- **The fine for a false declaration.** The regulations point to the Foreign Exchange Regulation Act [1], but we did not open the Act, so we don't give a figure.
 - **Non-residents over US$100,000.** The Central Bank's English page says these need its approval [2]. The regulations list specific cases, such as inheritance, insurance payouts and approved property sales, that go to the Central Bank [1]. They don't spell out what happens to other cases.
 - **Bank fees and exchange rates.** These are set by each bank, and none of these sources lists them.
