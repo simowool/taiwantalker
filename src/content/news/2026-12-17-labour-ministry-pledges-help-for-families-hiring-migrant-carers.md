@@ -1,17 +1,18 @@
 ---
 title: "Labour ministry promises help for families hiring migrant carers within a month"
-summary: "On 14 December 2026 Labour Minister Hung Sun-han said the ministry will set out, within a month, measures to cut the gap in care when a household's migrant care worker leaves, including possibly scrapping the one-month wait before a replacement can be hired. He did not respond to care workers' demands on pay and days off; both sides plan rallies at Taipei Main Station on 20 December."
-description: "Taiwan's labour ministry will propose help for families employing migrant care workers within a month. What is planned and what carers are asking for."
+summary: "Labour Minister Hung Sun-han says the ministry will put forward a legal change in mid-January 2027 to scrap the 30-day wait households face before hiring a replacement migrant care worker. He also promised more support for household employers, but made no commitment on care workers' demands for higher pay and days off; both sides plan rallies at Taipei Main Station on 20 December."
+description: "Taiwan's labour ministry plans a mid-January 2027 change to end the 30-day wait for a replacement migrant carer. What is planned and who it affects."
 seoTitle: "Taiwan to propose help for families hiring migrant carers"
 category: company
 stage: discussion
 published: 2026-12-17
+updated: 2026-12-18
 figure:
-  value: "1 month"
-  label: "until the labour ministry sets out help for families hiring carers"
+  value: "Mid-Jan"
+  label: "when the ministry plans to propose ending the 30-day wait"
 image:
   src: /images/news/2026-12-17-labour-ministry-pledges-help-for-families-hiring-migrant-carers.png
-  alt: "Graphic: “1 month”, the time the labour ministry gave itself to propose help for families hiring migrant carers, beside an outline of Taiwan"
+  alt: "Graphic: “Mid-Jan”, when the labour ministry plans to propose ending the 30-day wait for a replacement carer, beside an outline of Taiwan"
 imagePrompt: "A Southeast Asian home care worker in her thirties gently helping an elderly Taiwanese man in a wheelchair beside the window of a modest Taipei apartment, potted plants on the balcony, soft morning light, warm and respectful mood, seen slightly from behind so faces are not the focus"
 imageAlt: "AI-generated image: a home care worker helping an elderly man in a wheelchair by an apartment window"
 live: true
@@ -31,6 +32,16 @@ reports:
     url: "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869501"
     date: 2026-12-15
     lang: en
+  - outlet: "Central News Agency (中央社)"
+    title: "免除外籍看護雇主30天空窗期 洪申翰：1月中提修法"
+    url: "https://www.cna.com.tw/news/ahel/202612170235.aspx"
+    date: 2026-12-17
+    lang: zh
+  - outlet: "United Daily News (聯合報)"
+    title: "挨罵「移工部」 洪申翰：誠懇檢討、明年一月提修法免除照顧空窗期"
+    url: "https://udn.com/news/story/7269/9946473"
+    date: 2026-12-17
+    lang: zh
 official:
   - agency: "Ministry of Labor"
     title: "申請聘僱後相關問答 (FAQ for employers after hiring)"
@@ -41,23 +52,25 @@ related:
   - hire-first-employee-in-taiwan
 ---
 
-Taiwan's Ministry of Labor says it will propose, within a month, a set of changes for households that employ live-in migrant care workers. Labour Minister Hung Sun-han (洪申翰) made the pledge on 14 December 2026, six days before care workers and employers hold separate rallies outside Taipei Main Station.
+Taiwan's Ministry of Labor plans to put forward a legal change in mid-January 2027 that would let households replace a departing migrant care worker without first waiting 30 days. Labour Minister Hung Sun-han (洪申翰) first promised help for household employers on 14 December 2026 and gave the January timetable three days later, ahead of separate rallies by care workers and employers outside Taipei Main Station on 20 December.
 
 ## What was announced
 
 Hung spoke at the ministry's 2026 National Talent Development Awards. He set out three directions, according to the Liberty Times and CNA:
 
-1. **Shorter gaps in care.** When a care worker goes missing, or transfers and is not taken on by a new employer, the household now waits before it can apply for a replacement. The ministry may change the rules to remove the one-month wait.
+1. **Shorter gaps in care.** When a care worker goes missing, or transfers and is not taken on by a new employer, the household now waits before it can apply for a replacement. On 17 December Hung said the ministry would table an amendment in mid-January to remove this 30-day wait for household employers, CNA and UDN reported.
 2. **More support for household employers.** Larger subsidies, including for care workers' skills training.
 3. **Less paperwork.** Fewer administrative duties for families who employ a carer.
 
-The ministry will also work with the Ministry of Health and Welfare on substitute care for families looking after someone who is seriously ill. Hung argued that most families hire a carer because care needs cannot otherwise be met, unlike companies, which hire migrant workers to run a business.
+According to UDN, Hung also said the ministry would merge paperwork to shorten the roughly one-month wait for a replacement when a pregnant care worker's contract ends by mutual agreement.
+
+The ministry will also work with the Ministry of Health and Welfare on substitute care for families looking after someone who is seriously ill.
 
 Under the ministry's current FAQ, a household can apply for a replacement care worker one month after reporting a missing worker to the immigration agency and police, and must apply within the following six months. For a domestic helper the wait is three months.
 
 ## Who is affected
 
-Households that employ a migrant care worker at home, and the care workers themselves, who are foreign nationals living in Taiwan. Nothing changes yet: the ministry has not published a draft.
+Households that employ a migrant care worker at home, and the care workers themselves, who are foreign nationals living in Taiwan. Nothing changes yet: the ministry has not published a draft, and the 30-day wait still applies until a change is passed and takes effect.
 
 ## What each side says
 
@@ -66,10 +79,13 @@ Households that employ a migrant care worker at home, and the care workers thems
 | Main demand | Higher pay and legally guaranteed days off | Affordable, uninterrupted care |
 | Details | A fixed number of days off a month, each 24 hours long; pay reviewed regularly against living costs | Costs are rising; government long-term care is not enough; review the migrant worker and long-term care systems |
 
-SBIPT, a union of Indonesian care workers known in Chinese as 台灣照顧勞動產業工會, says the basic monthly pay for home care workers has been NT$20,000 since August 2022. Live-in carers are not covered by the Labor Standards Act, so the national minimum wage, NT$29,500 and rising to NT$30,900 on 1 January 2027, does not apply to them. CNA reported that Hung did not respond directly to the pay and days-off demands.
+SBIPT, a union of Indonesian care workers known in Chinese as 台灣照顧勞動產業工會, says the basic monthly pay for home care workers has been NT$20,000 since August 2022. Live-in carers are not covered by the Labor Standards Act, so the national minimum wage, NT$29,500 and rising to NT$30,900 on 1 January 2027, does not apply to them. Asked about pay and days off on 17 December, Hung said the ministry would weigh public opinion and assess the demands carefully, but he made no commitment, CNA reported.
 
 ## What we don't know yet
 
-- What the ministry's proposals will contain, and whether removing the one-month wait needs a change to the Employment Service Act or only to regulations.
+- Which law or regulation the mid-January amendment will change. Neither CNA nor UDN named one, and no draft has been published.
+- Whether removing the wait will cover both missing workers and transfers, or only some cases.
 - Whether pay or days off for home care workers will be part of the package.
-- When any change would take effect. We will update this story when the ministry publishes its plan.
+- When any change would take effect. We will update this story when the ministry publishes its draft.
+
+**Updated 2026-12-18:** Added the minister's 17 December timetable: an amendment in mid-January 2027 to end the 30-day wait for household employers.
