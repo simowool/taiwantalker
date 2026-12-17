@@ -289,14 +289,9 @@ article hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
 
 /* ---- News: magazine front, cards, story page ---- */
 .newsfront { padding: 1.5rem 0 4rem; }
-.news-mast { text-align: center; border-bottom: 3px double var(--ink); padding: 0.75rem 0 1.1rem; margin-bottom: 2rem; }
-.news-mast h1 {
-  max-width: none; margin: 0.2rem 0 0.35rem; font-size: clamp(2.4rem, 6vw, 4.4rem); letter-spacing: -0.03em;
-  font-variation-settings: "opsz" 144, "SOFT" 0, "WONK" 1;
-}
-.news-mast h1 span { color: var(--green); font-style: italic; font-weight: 500; }
-.news-date, .news-tag { font-family: var(--sans); font-size: 0.78rem; color: var(--ink-3); margin: 0; max-width: none; }
-.news-tag { color: var(--ink-2); }
+.news-mast { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 0.25rem 1.5rem; border-bottom: 1px solid var(--ink); padding: 0.25rem 0 0.8rem; margin-bottom: 1.75rem; }
+.news-mast h1 { margin: 0; font-size: 2rem; letter-spacing: -0.02em; max-width: none; }
+.news-tag { font-family: var(--sans); font-size: 0.8rem; color: var(--ink-3); margin: 0; max-width: none; }
 .news-sec {
   font-family: var(--sans); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
   color: var(--ink); border-top: 2px solid var(--ink); padding-top: 0.6rem; margin: 2.75rem 0 1.25rem;
