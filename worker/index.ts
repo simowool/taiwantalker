@@ -3,15 +3,19 @@
 // - POST /api/contact: stores reader messages in D1 (replaces the old email address).
 // - /review and /api/review/*: the editor's review desk, behind Cloudflare Access.
 //   Drafts are read from and written to the `drafts` branch on GitHub.
+// - GET /img/news/<id>.jpg: realistic AI picture for a news story (worker/images.ts).
 
 import { marked } from 'marked';
 import {
   CATEGORIES, SLUG_RE, taipeiDate, oneLine, splitFrontmatter, fmField, fmSources,
   setLive, heldBack, addHeldBack, removeHeldBack, addQueueTopic, openTopics,
 } from './text';
+import { newsImage, fillImages } from './images';
 
 interface Env {
   ASSETS: Fetcher;
+  AI: Ai; // Workers AI, for news pictures
+  IMG: KVNamespace; // keeps the news pictures
   DB: D1Database;
   GITHUB_REPO: string; // "simowool/taiwantalker"
   GITHUB_TOKEN: string; // secret: fine-grained token, Contents read/write on this repo only
@@ -30,6 +34,8 @@ export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
     const p = url.pathname;
+
+    if (p.startsWith('/img/news/')) return newsImage(req, env);
 
     if (p === '/api/contact') {
       if (req.method !== 'POST') return new Response('Method not allowed', { status: 405 });
@@ -52,6 +58,9 @@ export default {
 
     if (p.startsWith('/api/')) return new Response('Not found', { status: 404 });
     return env.ASSETS.fetch(req);
+  },
+  async scheduled(_event, env, ctx) {
+    ctx.waitUntil(fillImages(env));
   },
 } satisfies ExportedHandler<Env>;
 

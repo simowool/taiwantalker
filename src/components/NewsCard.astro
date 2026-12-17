@@ -4,19 +4,20 @@
 //   card — grid card: image, kicker, headline, date
 //   row  — compact text row (homepage, related lists)
 import type { CollectionEntry } from 'astro:content';
-import { STAGES, CATEGORIES, newsUrl } from '../site';
+import { STAGES, CATEGORIES, newsUrl, newsHero } from '../site';
 interface Props { item: CollectionEntry<'news'>; variant?: 'lead' | 'card' | 'row'; headingLevel?: 'h2' | 'h3'; }
 const { item, variant = 'card', headingLevel = 'h3' } = Astro.props;
 const d = item.data;
 const href = newsUrl(item.id);
 const H = headingLevel;
+const hero = newsHero(item);
 const fmt = (x: Date) => x.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 ---
 <article class={`nc nc-${variant}`}>
-  {d.image && variant !== 'row' && (
+  {hero && variant !== 'row' && (
     <a class="nc-img" href={href} tabindex="-1" aria-hidden="true">
-      <img src={d.image.src} alt="" width="1200" height="630" loading={variant === 'lead' ? 'eager' : 'lazy'} />
-      {d.image.ai && <span class="ai-badge">AI illustration</span>}
+      <img src={hero.src} alt="" width="1216" height="640" loading={variant === 'lead' ? 'eager' : 'lazy'} />
+      {hero.ai && <span class="ai-badge">AI-generated image</span>}
     </a>
   )}
   <div class="nc-text">

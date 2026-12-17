@@ -1,13 +1,14 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-import { SITE, CATEGORIES, newsUrl } from '../../site';
+import { SITE, CATEGORIES, newsUrl, newsHero } from '../../site';
 import NewsCard from '../../components/NewsCard.astro';
 
 const items = (await getCollection('news', (n) => n.data.live))
   .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf() || a.id.localeCompare(b.id));
 // The head story is the newest story that has an image.
-const lead = items.find((n) => n.data.image) ?? items[0];
+const lead = items.find((n) => newsHero(n)) ?? items[0];
+const leadHero = lead ? newsHero(lead) : undefined;
 const rest = items.filter((n) => n !== lead);
 const top = rest.slice(0, 6);
 const older = rest.slice(6);
@@ -42,7 +43,7 @@ const jsonLd = {
 };
 ---
 <Base title="Policy news for foreigners in Taiwan" description={description} canonical={url} jsonLd={jsonLd} ogType="website"
-  image={lead?.data.image?.src} imageAlt={lead?.data.image?.alt} imageSize={lead?.data.image ? [1200, 630] : undefined}>
+  image={leadHero?.src} imageAlt={leadHero?.alt} imageSize={leadHero ? (leadHero.ai ? [1216, 640] : [1200, 630]) : undefined}>
   <div class="newsfront">
     <header class="news-mast">
       {lastUpdated && <p class="news-date">Updated {lastUpdated}</p>}

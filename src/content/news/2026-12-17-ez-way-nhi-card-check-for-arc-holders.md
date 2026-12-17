@@ -13,7 +13,7 @@ image:
   src: /images/news/2026-12-17-ez-way-nhi-card-check-for-arc-holders.png
   alt: "Graphic: the date EZ WAY began NHI card checks for ARC holders, 3 December 2026, beside an outline of Taiwan"
 imagePrompt: "A foreign resident's hands at a small desk in a Taipei apartment, inserting a plain green health insurance card into a small USB smart card reader plugged into a laptop, a smartphone lying face up beside it, an opened cardboard express delivery parcel with brown packing tape in the background, evening window light"
-imageAlt: "AI-generated illustration: hands inserting a health insurance card into a card reader next to a laptop, phone and an opened parcel"
+imageAlt: "AI-generated image: hands inserting a health insurance card into a card reader next to a laptop, phone and an opened parcel"
 live: true
 reports:
   - outlet: "Liberty Times (自由時報)"

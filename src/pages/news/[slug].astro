@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection, getEntry, render } from 'astro:content';
-import { SITE, CATEGORIES, STAGES, newsUrl } from '../../site';
+import { SITE, CATEGORIES, STAGES, newsUrl, newsHero } from '../../site';
 import Glyph from '../../components/Glyph.astro';
 import NewsCard from '../../components/NewsCard.astro';
 
@@ -23,7 +23,8 @@ const minutes = Math.max(1, Math.round(body.split(/\s+/).filter(Boolean).length 
 const more = (await getCollection('news', (n) => n.data.live && n.id !== entry.id))
   .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf())
   .slice(0, 3);
-const imageUrl = d.image ? new URL(d.image.src, SITE.url).href : undefined;
+const hero = newsHero(entry);
+const imageUrl = hero ? new URL(hero.src, SITE.url).href : undefined;
 
 const url = new URL(newsUrl(entry.id), SITE.url).href;
 const jsonLd = {
@@ -57,20 +58,20 @@ const jsonLd = {
 };
 ---
 <Base title={d.seoTitle ?? d.title} description={d.description} canonical={url} jsonLd={jsonLd} noindex={!d.live}
-  image={d.image?.src} imageAlt={d.image?.alt} imageSize={d.image ? [1200, 630] : undefined}>
+  image={hero?.src} imageAlt={hero?.alt} imageSize={hero ? (hero.ai ? [1216, 640] : [1200, 630]) : undefined}>
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/news">News</a> › <span>{CATEGORIES[d.category]}</span></nav>
   <header class="story-head" data-pagefind-ignore>
     <div class="nc-kicker"><span class={`stage stage-${d.stage}`}>{STAGES[d.stage]}</span>{CATEGORIES[d.category]}</div>
     <h1>{d.title}</h1>
     <p class="story-dek">{d.summary}</p>
     <p class="story-byline">By {SITE.operator} · <time datetime={d.published.toISOString().slice(0, 10)}>{fmt(d.published)}</time>{d.updated && <> · Updated {fmt(d.updated)}</>} · {minutes} min read</p>
-    {d.image && (
+    {hero && (
       <figure class="story-hero">
         <div class="story-hero-img">
-          <img src={d.image.src} alt={d.image.alt} width="1200" height="630" loading="eager" />
-          {d.image.ai && <span class="ai-badge">AI illustration</span>}
+          <img src={hero.src} alt={hero.alt} width="1216" height="640" loading="eager" />
+          {hero.ai && <span class="ai-badge">AI-generated image</span>}
         </div>
-        <figcaption>{d.image.credit}</figcaption>
+        <figcaption>{hero.credit}</figcaption>
       </figure>
     )}
   </header>

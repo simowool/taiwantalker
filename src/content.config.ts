@@ -67,12 +67,10 @@ const news = defineCollection({
     figure: z.object({ value: z.string().max(12), label: z.string().max(80) }).optional(),
     // Hero image, also the share image (og:image). 1200×630. Default: the
     // graphic made by scripts/news-image.mjs. Your own photo may replace it.
-    image: z.object({
-      src: z.string(), alt: z.string(), credit: z.string().default('Graphic: Taiwan Talker'),
-      // true for a realistic AI illustration (scripts/ai-image.mjs); shown with an "AI illustration" label.
-      ai: z.boolean().default(false),
-    }).optional(),
-    // Scene for the realistic AI illustration, and its alt text (see NEWS.md).
+    image: z.object({ src: z.string(), alt: z.string(), credit: z.string().default('Graphic: Taiwan Talker') }).optional(),
+    // Scene for the realistic AI picture made by the Worker (worker/images.ts) and its alt
+    // text. When set, the picture at /img/news/<id>.jpg replaces `image` as hero and og:image;
+    // `image` (the graphic) stays as its fallback. See NEWS.md.
     imagePrompt: z.string().optional(),
     imageAlt: z.string().optional(),
     // Set when the story is corrected or followed up.

@@ -62,7 +62,7 @@ Then: Google Search Console and Bing Webmaster → add the domain → submit `ht
 
 Policy news for foreigners in Taiwan, written by us from several Taiwanese media reports (English and Chinese) plus the official notice. House rules: `NEWS.md`. Files: `src/content/news/YYYY-MM-DD-slug.md`, schema in `src/content.config.ts`. `npm run check:news` checks them. A scheduled run researches and publishes new stories straight to `main` every two days. Feed: `/news/rss.xml`.
 
-News images: every story gets a 1200×630 graphic (`node scripts/news-image.mjs <file>`), then a realistic AI illustration from its `imagePrompt` via the GitHub Action "News AI images" (`scripts/ai-image.mjs`, Cloudflare Workers AI). The Action needs repo variable `CF_ACCOUNT_ID` (4707cc4ff6c8ed60b674ff0c9fd3d894) and secret `CF_AI_TOKEN` (Cloudflare API token, permission Account › Workers AI › Read). Without them it skips and the graphic stays.
+News images: every story gets a 1200×630 graphic (`node scripts/news-image.mjs <file>`) as a fallback. Its hero and share picture is a realistic AI picture made by the Worker from `imagePrompt` (`worker/images.ts`: Workers AI binding `AI`, kept in KV binding `IMG`, served at `/img/news/<id>.jpg`, cron fills missing ones), the same set-up as Canada Study Today. No tokens needed.
 
 ## Re-verifying an answer
 

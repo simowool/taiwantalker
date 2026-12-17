@@ -49,3 +49,12 @@ export const STAGES: Record<string, string> = {
   discussion: 'Under discussion',
 };
 export const newsUrl = (id: string) => `/news/${id}`;
+
+// Hero / share picture of a news story: the realistic AI picture when the story has an
+// imagePrompt (served by the Worker, falls back to the graphic), else its own image.
+export function newsHero(n: { id: string; data: { image?: { src: string; alt: string; credit: string }; imagePrompt?: string; imageAlt?: string } }) {
+  const d = n.data;
+  if (d.imagePrompt) return { src: `/img/news/${n.id}.jpg`, alt: d.imageAlt ?? d.image?.alt ?? '', credit: 'AI-generated image, not a photo of the event', ai: true };
+  if (d.image) return { ...d.image, ai: false };
+  return undefined;
+}

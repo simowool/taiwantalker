@@ -15,13 +15,19 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*", "/review", "/review/*"]
+    "run_worker_first": ["/api/*", "/review", "/review/*", "/img/news/*"]
   },
 
   // Reader messages and review decisions. Tables are created by the Worker on first use.
   "d1_databases": [
     { "binding": "DB", "database_name": "taiwantalker", "database_id": "615eb3d6-f46a-46e4-ab11-a134cc419c86" }
   ],
+
+  // News pictures (worker/images.ts): made with Workers AI, kept in KV. Wrangler creates
+  // the KV namespace on the first deploy (no id needed). The cron makes missing pictures.
+  "ai": { "binding": "AI" },
+  "kv_namespaces": [{ "binding": "IMG" }],
+  "triggers": { "crons": ["*/15 * * * *"] },
 
   "vars": {
     "GITHUB_REPO": "simowool/taiwantalker",
