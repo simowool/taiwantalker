@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import { getCollection, getEntry, render } from 'astro:content';
 import { SITE, CATEGORIES, STAGES, newsUrl } from '../../site';
 import Glyph from '../../components/Glyph.astro';
+import NewsCard from '../../components/NewsCard.astro';
 
 export async function getStaticPaths() {
   const items = await getCollection('news', (n) => n.data.live || import.meta.env.DEV);
@@ -17,6 +18,12 @@ const fmt = (date: Date) => date.toLocaleDateString('en-GB', { day: 'numeric', m
 const related = (await Promise.all(d.related.map((slug) => getEntry('answers', slug))))
   .filter((r): r is NonNullable<typeof r> => !!r && r.data.live);
 const outlets = [...new Set(d.reports.map((r) => r.outlet))];
+const body = entry.body ?? '';
+const minutes = Math.max(1, Math.round(body.split(/\s+/).filter(Boolean).length / 220));
+const more = (await getCollection('news', (n) => n.data.live && n.id !== entry.id))
+  .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf())
+  .slice(0, 3);
+const imageUrl = d.image ? new URL(d.image.src, SITE.url).href : undefined;
 
 const url = new URL(newsUrl(entry.id), SITE.url).href;
 const jsonLd = {
@@ -30,6 +37,7 @@ const jsonLd = {
       datePublished: d.published.toISOString(),
       dateModified: (d.updated ?? d.published).toISOString(),
       inLanguage: 'en',
+      ...(imageUrl ? { image: [imageUrl] } : {}),
       author: { '@type': 'Organization', name: SITE.operator },
       publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
       citation: [
@@ -48,9 +56,22 @@ const jsonLd = {
   ],
 };
 ---
-<Base title={d.seoTitle ?? d.title} description={d.description} canonical={url} jsonLd={jsonLd} noindex={!d.live}>
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/news">News</a></nav>
-  <div class="spread">
+<Base title={d.seoTitle ?? d.title} description={d.description} canonical={url} jsonLd={jsonLd} noindex={!d.live}
+  image={d.image?.src} imageAlt={d.image?.alt} imageSize={d.image ? [1200, 630] : undefined}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/news">News</a> › <span>{CATEGORIES[d.category]}</span></nav>
+  <header class="story-head" data-pagefind-ignore>
+    <div class="nc-kicker"><span class={`stage stage-${d.stage}`}>{STAGES[d.stage]}</span>{CATEGORIES[d.category]}</div>
+    <h1>{d.title}</h1>
+    <p class="story-dek">{d.summary}</p>
+    <p class="story-byline">By {SITE.operator} · <time datetime={d.published.toISOString().slice(0, 10)}>{fmt(d.published)}</time>{d.updated && <> · Updated {fmt(d.updated)}</>} · {minutes} min read</p>
+    {d.image && (
+      <figure class="story-hero">
+        <img src={d.image.src} alt={d.image.alt} width="1200" height="630" loading="eager" />
+        <figcaption>{d.image.credit}</figcaption>
+      </figure>
+    )}
+  </header>
+  <div class="spread story-body">
     <aside class="rail sticky">
       <div class="section-mark"><Glyph name={d.category} /><span><span class="k">News · {CATEGORIES[d.category]}</span><span class={`stage stage-${d.stage}`}>{STAGES[d.stage]}</span></span></div>
       {d.effective && <div><span class="k">{d.effective.valueOf() > Date.now() ? 'Takes effect' : 'In effect since'}</span>{fmt(d.effective)}</div>}
@@ -67,8 +88,7 @@ const jsonLd = {
     </aside>
 
     <article data-pagefind-body data-pagefind-filter="section:News">
-      <h1>{d.title}</h1>
-      <p class="short">{d.summary}</p>
+      <p class="visually-hidden">{d.title}. {d.summary}</p>
 
       <Content />
 
@@ -103,6 +123,13 @@ const jsonLd = {
           <h2>Related answers</h2>
           <ul>{related.map((r) => <li><a href={`/answers/${r.id}`}>{r.data.question}</a></li>)}</ul>
         </div>
+      )}
+
+      {more.length > 0 && (
+        <section class="story-more" data-pagefind-ignore aria-labelledby="more-h">
+          <h2 id="more-h">More news</h2>
+          <div class="news-grid">{more.map((n) => <NewsCard item={n} variant="card" />)}</div>
+        </section>
       )}
 
       <p class="correction" data-pagefind-ignore>

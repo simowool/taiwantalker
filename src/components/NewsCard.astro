@@ -1,0 +1,27 @@
+---
+// One news story in a list. Variants:
+//   lead — the head story: big image beside a big headline and summary
+//   card — grid card: image, kicker, headline, date
+//   row  — compact text row (homepage, related lists)
+import type { CollectionEntry } from 'astro:content';
+import { STAGES, CATEGORIES, newsUrl } from '../site';
+interface Props { item: CollectionEntry<'news'>; variant?: 'lead' | 'card' | 'row'; headingLevel?: 'h2' | 'h3'; }
+const { item, variant = 'card', headingLevel = 'h3' } = Astro.props;
+const d = item.data;
+const href = newsUrl(item.id);
+const H = headingLevel;
+const fmt = (x: Date) => x.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+---
+<article class={`nc nc-${variant}`}>
+  {d.image && variant !== 'row' && (
+    <a class="nc-img" href={href} tabindex="-1" aria-hidden="true">
+      <img src={d.image.src} alt="" width="1200" height="630" loading={variant === 'lead' ? 'eager' : 'lazy'} />
+    </a>
+  )}
+  <div class="nc-text">
+    <div class="nc-kicker"><span class={`stage stage-${d.stage}`}>{STAGES[d.stage]}</span>{CATEGORIES[d.category]}</div>
+    <H class="nc-title"><a href={href}>{d.title}</a></H>
+    {variant !== 'card' && <p class="nc-summary">{d.summary}</p>}
+    <div class="nc-date"><time datetime={d.published.toISOString().slice(0, 10)}>{fmt(d.published)}</time>{d.updated && ` · updated ${fmt(d.updated)}`}</div>
+  </div>
+</article>

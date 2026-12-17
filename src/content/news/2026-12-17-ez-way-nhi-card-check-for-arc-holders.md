@@ -6,6 +6,12 @@ category: life
 stage: in-force
 effective: 2026-12-03
 published: 2026-12-17
+figure:
+  value: "3 Dec"
+  label: "EZ WAY starts NHI card checks for ARC holders"
+image:
+  src: /images/news/2026-12-17-ez-way-nhi-card-check-for-arc-holders.png
+  alt: "Graphic: the date EZ WAY began NHI card checks for ARC holders, 3 December 2026, beside an outline of Taiwan"
 live: true
 reports:
   - outlet: "Liberty Times (自由時報)"

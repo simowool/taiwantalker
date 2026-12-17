@@ -4,7 +4,7 @@ import { getCollection } from 'astro:content';
 import { SITE, CATEGORIES, CATEGORY_INTROS, topicUrl } from '../site';
 import AnswerList from '../components/AnswerList.astro';
 import Glyph from '../components/Glyph.astro';
-import NewsList from '../components/NewsList.astro';
+import NewsCard from '../components/NewsCard.astro';
 
 const answers = (await getCollection('answers', (a) => a.data.live))
   .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf());
@@ -71,7 +71,10 @@ const jsonLd = {
       {latestNews.length > 0 && (
         <div class="contents">
           <h2>Policy news · <a href="/news">all news</a></h2>
-          <NewsList items={latestNews} />
+          <div class="home-news">
+            <NewsCard item={latestNews[0]} variant="lead" />
+            {latestNews.slice(1).map((n) => <NewsCard item={n} variant="row" />)}
+          </div>
         </div>
       )}
 

@@ -1,11 +1,23 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-import { SITE, newsUrl } from '../../site';
-import NewsList from '../../components/NewsList.astro';
+import { SITE, CATEGORIES, newsUrl } from '../../site';
+import NewsCard from '../../components/NewsCard.astro';
 
 const items = (await getCollection('news', (n) => n.data.live))
-  .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf() || a.data.title.localeCompare(b.data.title));
+  .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf() || a.id.localeCompare(b.id));
+// The head story is the newest story that has an image.
+const lead = items.find((n) => n.data.image) ?? items[0];
+const rest = items.filter((n) => n !== lead);
+const top = rest.slice(0, 6);
+const older = rest.slice(6);
+
+const answers = (await getCollection('answers', (a) => a.data.live))
+  .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf())
+  .slice(0, 4);
+
+const lastUpdated = items[0]?.data.published.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 
 const url = new URL('/news', SITE.url).href;
 const description = 'Policy news for foreigners in Taiwan: visas, work, tax, health insurance and daily-life rules, explained from Taiwan’s English and Chinese press.';
@@ -29,23 +41,54 @@ const jsonLd = {
   ],
 };
 ---
-<Base title="Policy news for foreigners in Taiwan" description={description} canonical={url} jsonLd={jsonLd} ogType="website">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span aria-current="page">News</span></nav>
-  <div class="spread">
-    <aside class="rail sticky">
-      <div><span class="k">What this is</span>New rules and proposals that change life for foreigners in Taiwan.</div>
-      <div><span class="k">How we write it</span>We read the Taiwanese press in English and Chinese, check the official notice, and write our own account. Every story lists the reports it draws on.</div>
-      <div><span class="k">Stages</span>In force · Announced · Proposed · Under discussion</div>
-      <div><a href="/news/rss.xml">News RSS</a></div>
-    </aside>
+<Base title="Policy news for foreigners in Taiwan" description={description} canonical={url} jsonLd={jsonLd} ogType="website"
+  image={lead?.data.image?.src} imageAlt={lead?.data.image?.alt} imageSize={lead?.data.image ? [1200, 630] : undefined}>
+  <div class="newsfront">
+    <header class="news-mast">
+      {lastUpdated && <p class="news-date">Updated {lastUpdated}</p>}
+      <h1>Taiwan Talker <span>News</span></h1>
+      <p class="news-tag">Policy news for foreigners in Taiwan · from Taiwan’s English and Chinese press, checked against the official notice</p>
+    </header>
 
-    <section>
-      <h1>Policy news for foreigners in Taiwan</h1>
-      <p class="standfirst">What changed, who it affects and what to do about it. Combined from Taiwan’s English and Chinese newsrooms, checked against the government’s own notice.</p>
+    {!lead && <p class="empty">The first stories are being written now.</p>}
 
-      {items.length === 0
-        ? <p class="empty">The first stories are being written now.</p>
-        : <div class="contents"><h2>Latest</h2><NewsList items={items} /></div>}
-    </section>
+    {lead && (
+      <section class="news-lead" aria-label="Top story">
+        <NewsCard item={lead} variant="lead" headingLevel="h2" />
+      </section>
+    )}
+
+    {top.length > 0 && (
+      <section aria-labelledby="latest-h">
+        <h2 class="news-sec" id="latest-h">Latest</h2>
+        <div class="news-grid">
+          {top.map((n) => <NewsCard item={n} variant="card" />)}
+        </div>
+      </section>
+    )}
+
+    {older.length > 0 && (
+      <section aria-labelledby="earlier-h">
+        <h2 class="news-sec" id="earlier-h">Earlier</h2>
+        <div class="news-rows">
+          {older.map((n) => <NewsCard item={n} variant="row" />)}
+        </div>
+      </section>
+    )}
+
+    <div class="news-foot">
+      <section aria-labelledby="explain-h">
+        <h2 class="news-sec" id="explain-h">Explainers · <a href="/">all answers</a></h2>
+        <ol class="news-explainers">
+          {answers.map((a) => (
+            <li><a href={`/answers/${a.id}`}>{a.data.question}</a><span>{CATEGORIES[a.data.category]} · verified {fmt(a.data.lastVerified)}</span></li>
+          ))}
+        </ol>
+      </section>
+      <aside class="news-how">
+        <h2 class="news-sec">How we report</h2>
+        <p>We read at least two reports from Taiwan’s main newsrooms, in English and Chinese, and the government’s own notice where there is one. Then we write our own account. Every story is labelled <em>in force</em>, <em>announced</em>, <em>proposed</em> or <em>under discussion</em>, and lists everything it draws on. <a href="/about#news">More</a> · <a href="/news/rss.xml">RSS</a></p>
+      </aside>
+    </div>
   </div>
 </Base>

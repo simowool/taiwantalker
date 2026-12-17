@@ -42,6 +42,12 @@ category: company | visa | tax | banking | health | housing | family | life
 stage: in-force | announced | proposed | discussion
 effective: YYYY-MM-DD          # optional: when the rule applies
 published: YYYY-MM-DD          # today, Asia/Taipei
+figure:                         # the story's one key number or date, drawn on its graphic
+  value: "3 Dec"                # 12 characters or fewer: "3 Dec", "NT$30,900", "1 month", "183 days"
+  label: "EZ WAY starts NHI card checks for ARC holders"   # what the figure means, under ~60 characters
+image:
+  src: /images/news/<file name without .md>.png
+  alt: "Graphic: <the figure and what it means>, beside an outline of Taiwan"
 live: true
 reports:                        # 2 or more, every report you read and used
   - outlet: "Focus Taiwan (CNA)"
@@ -59,6 +65,14 @@ related:                        # 0–3 existing answer slugs
   - existing-answer-slug
 ---
 ```
+
+## Hero image (also the share image)
+
+Every story has a 1200×630 image. It is the hero on the story page, the lead image on `/news` when the story is the newest, and the `og:image` for social media and search.
+
+- Run `node scripts/news-image.mjs src/content/news/<file>.md`. It draws the graphic from `title`, `category`, `stage` and `figure` into `public/images/news/<file>.png`, on the section's colour. Re-run it if you change any of those fields.
+- Pick a `figure` a reader would remember: the start date, the amount, the number of people affected, the deadline. It must appear in the story. Without `figure`, the graphic shows the headline instead.
+- Never use news photos, stock photos or AI images. Sam's own photos may replace the graphic (same 1200×630 size, under 300 KB, `credit: "Photo: Taiwan Talker"`).
 
 ## Body
 
@@ -79,4 +93,4 @@ If a story moves on (a proposal is adopted, a date is set), update the existing 
 
 ## After writing
 
-`npm run check:news` and `npm run build` must pass. Remove `dist` and `.astro` before committing.
+Make the image, then `npm run check:news` and `npm run build` must pass. Remove `dist` and `.astro` before committing.

@@ -37,6 +37,12 @@ for (const file of files) {
   if (new Set(outlets).size < 2) errs.push('reports must come from at least 2 different outlets');
   for (const u of fm.matchAll(/^\s+url:\s*"?([^"\n]+)"?/gm)) if (!/^https?:\/\//.test(u[1])) errs.push(`bad url: ${u[1]}`);
 
+  // hero / share image
+  const img = fm.match(/^image:\n\s+src:\s*"?([^"\n]+)"?/m)?.[1];
+  if (!img) errs.push('missing image: (run node scripts/news-image.mjs <file>)');
+  else if (!existsSync(join('public', img))) errs.push(`image file not found: public${img}`);
+  if (!/^image:\n(?:\s+.*\n)*?\s+alt:\s*\S/m.test(fm)) errs.push('image needs alt:');
+
   // body
   if (/^# /m.test(body)) errs.push('body uses a level-1 heading');
   if (!/^## What we don't know yet/m.test(body)) errs.push('missing "## What we don\'t know yet"');

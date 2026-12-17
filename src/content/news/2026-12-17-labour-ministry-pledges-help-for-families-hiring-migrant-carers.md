@@ -6,6 +6,12 @@ seoTitle: "Taiwan to propose help for families hiring migrant carers"
 category: company
 stage: discussion
 published: 2026-12-17
+figure:
+  value: "1 month"
+  label: "until the labour ministry sets out help for families hiring carers"
+image:
+  src: /images/news/2026-12-17-labour-ministry-pledges-help-for-families-hiring-migrant-carers.png
+  alt: "Graphic: “1 month”, the time the labour ministry gave itself to propose help for families hiring migrant carers, beside an outline of Taiwan"
 live: true
 reports:
   - outlet: "Focus Taiwan (CNA)"

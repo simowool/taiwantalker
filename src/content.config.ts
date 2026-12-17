@@ -63,6 +63,11 @@ const news = defineCollection({
     // The date the rule takes (or took) effect, if known.
     effective: z.coerce.date().optional(),
     published: z.coerce.date(),
+    // The story's one key number or date, drawn on its graphic (scripts/news-image.mjs).
+    figure: z.object({ value: z.string().max(12), label: z.string().max(80) }).optional(),
+    // Hero image, also the share image (og:image). 1200×630. Default: the
+    // graphic made by scripts/news-image.mjs. Your own photo may replace it.
+    image: z.object({ src: z.string(), alt: z.string(), credit: z.string().default('Graphic: Taiwan Talker') }).optional(),
     // Set when the story is corrected or followed up.
     updated: z.coerce.date().optional(),
     live: z.boolean().default(true),
