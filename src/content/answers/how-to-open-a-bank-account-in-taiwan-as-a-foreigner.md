@@ -29,6 +29,7 @@ sources:
     accessed: 2026-12-04
     note: "Older notice (revised 2015) giving the fee, processing time and online application."
 related:
+  - can-foreigners-invest-in-taiwan-stocks
   - send-money-out-of-taiwan-limits
   - taiwan-credit-card-for-foreigners
   - taiwan-rental-deposit-limit-and-lease-rules

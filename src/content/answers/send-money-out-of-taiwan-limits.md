@@ -24,6 +24,7 @@ sources:
     accessed: 2026-12-16
     note: "How much cash you can carry out of Taiwan. Marked as an older version but updated 11 December 2026."
 related:
+  - can-foreigners-invest-in-taiwan-stocks
   - how-to-open-a-bank-account-in-taiwan-as-a-foreigner
   - taiwan-credit-card-for-foreigners
   - taiwan-tax-resident-183-day-rule
