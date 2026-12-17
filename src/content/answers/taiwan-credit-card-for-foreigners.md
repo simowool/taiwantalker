@@ -28,6 +28,7 @@ sources:
     accessed: 2026-12-16
     note: "Chinese only. Letter of 7 January 2008 on the rule that unsecured debt, including credit cards, should not exceed 22 times average monthly income."
 related:
+  - send-money-out-of-taiwan-limits
   - how-to-open-a-bank-account-in-taiwan-as-a-foreigner
   - how-to-apply-for-taiwan-gold-card-step-by-step
   - taiwan-tax-resident-183-day-rule
