@@ -1,6 +1,6 @@
 ---
 question: "Can I invest in Taiwan stocks as a foreigner?"
-shortAnswer: "Yes. If you live in Taiwan on an ARC or Gold Card, a securities broker registers you with the Taiwan Stock Exchange using your residence certificate, then opens your trading account. There is no cap on how much you invest, though converting NT dollars is limited to US$5 million a year. Sellers pay 0.3% securities transaction tax, gains on shares are not taxed, and non-residents have 21% withheld from dividends."
+shortAnswer: "Yes. If you live in Taiwan on an ARC or Gold Card, a securities broker registers you with the Taiwan Stock Exchange using your residence certificate, then opens your trading account. The Central Bank puts no cap on how much a registered foreign investor invests, and treats registered investment flows separately from ordinary personal currency conversion. Sellers pay 0.3% securities transaction tax, gains on shares are not taxed, and non-residents have 21% withheld from dividends."
 description: "Yes. Residents register through a Taiwan broker with their ARC; non-residents go through an agent and custodian. Steps, limits and the tax you pay."
 category: banking
 published: 2026-12-17
@@ -21,7 +21,7 @@ sources:
     title: "Foreign Exchange Regulations"
     url: "https://www.cbc.gov.tw/en/cp-481-857-B2E75-2.html"
     accessed: 2026-12-17
-    note: "No cap on foreign individual investors' total investment; US$5 million and US$100,000 conversion limits."
+    note: "No cap on foreign individual investors' total investment; registered portfolio flows liberalised. Its general annual figure for individuals still showed the pre-2024 US$5 million when checked on 17 December 2026."
   - agency: "Ministry of Finance"
     title: "證券交易稅條例 (Securities Transaction Tax Act)"
     url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340078"
@@ -37,6 +37,16 @@ sources:
     url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340028"
     accessed: 2026-12-17
     note: "Chinese only. Article 3: 21% withholding on dividends paid to non-resident individuals. Last amended 30 June 2021."
+  - agency: "Central Bank of the Republic of China (Taiwan)"
+    title: "外匯收支或交易申報辦法 (Regulations Governing the Declaration of Foreign Exchange Receipts and Disbursements or Transactions)"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0450009"
+    accessed: 2026-12-17
+    note: "Chinese only. Article 5(3): remittances for approved securities investment need supporting documents checked by the bank. Article 4(3): the annual amount for individuals."
+  - agency: "Central Bank of the Republic of China (Taiwan)"
+    title: "台央外伍字第1130040947號令 (Order adjusting the annual amounts in the declaration regulations)"
+    url: "https://www.law.cbc.gov.tw/SOrder/SOrder/10504?soid=0"
+    accessed: 2026-12-17
+    note: "Chinese only. In force 1 November 2024: annual amount for individuals raised from US$5 million to US$10 million."
 related:
   - send-money-out-of-taiwan-limits
   - how-to-open-a-bank-account-in-taiwan-as-a-foreigner
@@ -65,7 +75,14 @@ Onshore investors can buy any domestic securities unless another law says otherw
 
 ## Moving money in
 
-Converting foreign currency into NT dollars to invest counts towards the Central Bank's limits. A natural person can convert up to US$5 million a year through a bank; above that needs Central Bank approval [3]. A non-resident is limited to US$100,000 per remittance without approval [3]. Details in [sending money out of Taiwan](/answers/send-money-out-of-taiwan-limits).
+Two different sets of rules apply, and it matters which one your money falls under.
+
+| Money for | Rule |
+| --- | --- |
+| Investing through your TWSE registration | Once you are registered, the Central Bank calls foreign portfolio flows "completely liberalized" and sets no limit on the total you invest [3]. Remittances for approved securities investment are declared with supporting documents that the bank checks [7]. |
+| Anything else you convert as an individual | Up to US$10 million a year through a bank; above that needs Central Bank approval [8]. A non-resident is limited to US$100,000 per remittance without approval [3]. |
+
+The US$10 million figure took effect on 1 November 2024, replacing US$5 million [8]. The consolidated regulation and the Central Bank's English page still show US$5 million [3][7]. Details in [sending money out of Taiwan](/answers/send-money-out-of-taiwan-limits).
 
 ## What tax you pay
 
@@ -87,7 +104,7 @@ You cannot register through a broker on your own. You must appoint a Taiwan agen
 
 - **Going to the bank first.** Registration runs through a securities broker [1], and the broker needs the Certificate of Registration Completion before opening your account [1].
 - **Assuming capital gains are taxed.** They are not, but every sale pays 0.3% [4][5].
-- **Forgetting the conversion cap.** Converting over US$5 million in a year needs Central Bank approval, even though the investment itself has no cap [3].
+- **Applying the personal conversion threshold to registered investment.** The US$10 million a year figure is for ordinary personal conversion [8]; registered portfolio flows are liberalised and declared with supporting documents [3][7].
 - **Ignoring the day-trading deadline.** The 0.15% rate ends on 31 December 2027 unless extended [4].
 
 ## What we could not confirm
@@ -95,5 +112,6 @@ You cannot register through a broker on your own. You must appoint a Taiwan agen
 - **Gold Card holders.** TWSE asks for a residence certificate [1] and does not mention the Gold Card. Our [bank account answer](/answers/how-to-open-a-bank-account-in-taiwan-as-a-foreigner) covers how banks treat it; we found no TWSE statement.
 - **Whether you can register without an ARC as a short-term resident.** TWSE lists a passport among recognised IDs [1], but the regulations define onshore investors as people living in Taiwan with an ARC or overseas Chinese ID [2]. We could not confirm how brokers treat someone in between.
 - **Mainland Chinese nationals.** These regulations contain no specific rule for them [2], and we did not find the rules that apply.
+- **Whether registered investment flows also count towards your personal US$10 million a year.** The regulations list securities-investment remittances separately [7], and the Central Bank calls them liberalised [3], but neither says outright whether they are left out of the annual count. Ask your broker or bank.
 - **Broker fees and minimums.** Each broker sets these, and none of these sources lists them.
 - **How long registration takes.** TWSE says it reviews online filings immediately [1] but gives no time for the whole process.
