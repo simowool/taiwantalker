@@ -19,7 +19,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] taiwan-credit-card-for-foreigners — How do I get a Taiwan credit card as a foreigner? (banking) — Gold Card Banking and Finance page; FSC pages; June 2026 one-stop pilot (official sources only)
 - [x] send-money-out-of-taiwan-limits — How do I send money out of Taiwan, and are there limits? (banking) — Central Bank foreign exchange rules (NT$ 5 million per-transaction declaration, annual quota)
 - [x] can-foreigners-invest-in-taiwan-stocks — Can I invest in Taiwan stocks as a foreigner? (banking) — FSC; TWSE foreign investor registration
-- [ ] Can I work part-time on a student ARC in Taiwan? (visa) — Workforce Development Agency student work permit; 20 hours/week rule
+- [x] taiwan-student-arc-part-time-work-permit — Can I work part-time on a student ARC in Taiwan? (visa) — Workforce Development Agency student work permit; 20 hours/week rule
 - [ ] How does an employer get me a work permit in Taiwan? (visa) — Workforce Development Agency, Employment Service Act art. 46; salary threshold
 - [ ] Do I have to tell immigration when I move house in Taiwan? (visa) — NIA address change rules; Gold Card FAQ on updating address
 - [ ] Can my child go to a public school in Taiwan? (family) — Ministry of Education; local education bureau enrolment rules for foreign children
