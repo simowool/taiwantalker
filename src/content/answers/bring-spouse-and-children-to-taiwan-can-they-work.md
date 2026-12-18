@@ -27,6 +27,7 @@ sources:
     url: "https://goldcard.nat.gov.tw/cms-uploads/nhi-eligibility.pdf"
     accessed: 2026-12-04
 related:
+  - taiwan-student-arc-part-time-work-permit
   - taiwan-driving-test-in-english
   - convert-foreign-drivers-licence-in-taiwan
   - taiwan-aprc-permanent-residency-how-many-years
