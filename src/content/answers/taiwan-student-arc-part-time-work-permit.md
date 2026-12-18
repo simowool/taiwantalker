@@ -73,7 +73,7 @@ Students from mainland China cannot work in Taiwan, and an employer who hires on
 2. **Get your school's confirmation.** The regulation makes the school's finding part of eligibility [2]. Your international office handles this.
 3. **Apply online** on the Workforce Development Agency's work permit site. Register, enter your details, upload your documents and pay the review fee [5]. The regulation lists an application form, the fee receipt and other documents the ministry requires [2].
 4. **Pay NT$100** [3].
-5. **Wait for the permit before you work.** The WDA says permits are issued by semester, twice a year [4].
+5. **Wait for the permit before you work.** The WDA's 2020 release said permits were issued by semester, twice a year [4].
 6. **Show it to your employer.** Employers must check the original permit against your passport or residence permit [5].
 7. **Reapply when it expires.** A permit lasts up to one year [2], and you need a new one after it ends [5].
 
