@@ -42,6 +42,7 @@ sources:
     accessed: 2026-12-17
     note: "Chinese only. Updated 1 September 2025. Question 10: permit lasts up to one year, 20 hours a week outside vacations, and when a permit ends early."
 related:
+  - taiwan-work-permit-how-employer-applies
   - bring-spouse-and-children-to-taiwan-can-they-work
   - hire-first-employee-in-taiwan
   - when-can-i-join-nhi-taiwan-six-month-wait
