@@ -32,6 +32,7 @@ sources:
     url: "https://goldcard.nat.gov.tw/en/apply/step-2/profession-documents/"
     accessed: 2026-12-04
 related:
+  - taiwan-arc-change-of-address-notify-immigration
   - how-long-does-taiwan-gold-card-application-take
   - can-i-start-a-business-on-a-taiwan-gold-card
   - bring-spouse-and-children-to-taiwan-can-they-work
