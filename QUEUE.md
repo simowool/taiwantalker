@@ -29,3 +29,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 ## When the queue is empty
 
 Find one new question that real people ask repeatedly (Reddit r/taiwan, r/TaiwanGoldCard, Google autocomplete on "taiwan foreigner …"). It must have at least one official English or Chinese source and must not duplicate an existing answer. Add it here as `[x]` with its slug, then write it.
+
+## Held back
+
+- taiwan-work-permit-how-employer-applies: source [3] (careers.talent.nat.gov.tw/en/for-employers) could not be opened to verify; it is the only citation for the company thresholds, start-up exemptions, Category 2 NT$160,000 floor, employer-tied permit and the Gold Card/APRC/graduate exemptions. The qualification standards themselves are on law.moj.gov.tw (pcode N0090031) and can replace it. (2026-12-18)

@@ -5,7 +5,7 @@ description: "Your employer applies to the Ministry of Labor. What you and the c
 category: visa
 published: 2026-12-18
 lastVerified: 2026-12-18
-live: true
+live: false
 sources:
   - agency: "Ministry of Labor (law text published by the Ministry of Justice)"
     title: "就業服務法 (Employment Service Act)"
