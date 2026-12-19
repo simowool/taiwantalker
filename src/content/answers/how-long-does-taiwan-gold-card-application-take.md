@@ -4,7 +4,7 @@ shortAnswer: "Plan on about three months. The Gold Card Office says a complete a
 description: "Plan on about three months. The Gold Card Office allows more than 60 business days for a complete application; here is what adds weeks."
 category: visa
 published: 2026-12-04
-lastVerified: 2026-12-04
+lastVerified: 2026-12-18
 live: true
 sources:
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
@@ -25,7 +25,7 @@ sources:
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "FAQ: Validity & Extension"
     url: "https://goldcard.nat.gov.tw/en/tags/validity-extension"
-    accessed: 2026-12-04
+    accessed: 2026-12-18
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "Step 2: New Applicant"
     url: "https://goldcard.nat.gov.tw/en/apply/step-2/new-applicant/"
@@ -69,7 +69,7 @@ You can apply while in Taiwan visa-free or on a visitor visa, with the passport 
 
 ## Extensions take time too
 
-Apply to extend within the four months before your card expires. The office recommends doing it a full four months ahead, and the NIA emails you around that time [4]. If the new card isn't approved before your current one expires, you can get a job-seeking resident certificate while you wait. Your Gold Card time then continues without a gap [4]. If you miss the deadline altogether, you can't extend and have to apply again from the start. The gap can also reset your progress towards permanent residency [4].
+Apply to extend within the four months before your card expires. The office recommends doing it a full four months ahead, and the NIA emails you around that time [4]. The online system blocks extensions in the final month, so apply at least one month before expiry [4]. If you are not employed in Taiwan, the alternative is a job-seeking ARC, applied for within three months before the card expires and lasting up to 6 + 6 months, but you may not work on it [4]. If you miss the deadline altogether, you can't extend and have to apply again from the start. The gap can also reset your progress towards permanent residency [4].
 
 ## Common mistakes
 
@@ -81,4 +81,5 @@ Apply to extend within the four months before your card expires. The office reco
 ## What we could not confirm
 
 - **Which figure is current.** The office's three pages give different timelines [1][2][3]. We have used the longest one.
+- **What happens if an extension is still pending when the card expires.** The office's extension FAQs no longer say whether your Gold Card time continues without a gap in that case [4].
 - **Typical waits by field.** The office gives no breakdown by field, and the qualification check is the stage that varies most [1].

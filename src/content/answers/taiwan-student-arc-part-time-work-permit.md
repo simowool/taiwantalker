@@ -31,12 +31,18 @@ sources:
     title: "開學季！僑外學生受僱 工作許可不能少 (Start of term: students hired need a work permit)"
     url: "https://www.mol.gov.tw/1607/1632/1640/11931/"
     accessed: 2026-12-17
-    note: "Chinese only. News release of 18 March 2019: apply online before starting work; employer checks; states a six-month permit."
+    note: "Chinese only. News release of 18 March 2019: apply online before starting work; employer checks. Its six-month permit length is out of date."
   - agency: "Workforce Development Agency, Ministry of Labor (EZ Work Taiwan)"
     title: "Foreign Students Enrolled in Taiwanese College or University Taking Part-time Jobs"
     url: "https://ezworktaiwan.wda.gov.tw/en/cp.aspx?n=826B2B8EDB213BC4"
     accessed: 2026-12-17
+  - agency: "Workforce Development Agency, Ministry of Labor (EZ Work Taiwan)"
+    title: "僑外學生申請工作許可全面網路線上申辦問答集 (FAQ: online work permit applications for foreign and overseas Chinese students)"
+    url: "https://ezworktaiwan.wda.gov.tw/News_Content.aspx?n=77054B15FD1F5128&s=5C73DC0C790B04D9&sms=2E02279676D3E77B"
+    accessed: 2026-12-17
+    note: "Chinese only. Updated 1 September 2025. Question 10: permit lasts up to one year, 20 hours a week outside vacations, and when a permit ends early."
 related:
+  - taiwan-work-permit-how-employer-applies
   - bring-spouse-and-children-to-taiwan-can-they-work
   - hire-first-employee-in-taiwan
   - when-can-i-join-nhi-taiwan-six-month-wait
@@ -50,9 +56,9 @@ A student ARC does not let you work by itself. You need a separate work permit, 
 | --- | --- |
 | Permit needed? | Yes. Anyone working in Taiwan needs an employment permit [1], and students must get theirs before they start work [5]. |
 | Who applies | You, the student. The application is made by the student worker, not the employer [2]. |
-| Hours in term | No more than 20 hours a week [1][2]. |
-| Hours in winter and summer vacations | The 20-hour cap does not apply [1][2]. Labor Standards Act working-hour limits still do [4]. |
-| Permit length | Up to one year [2]. |
+| Hours in term | No more than 20 hours a week [1][2][7]. |
+| Hours in winter and summer vacations | The 20-hour cap does not apply [1][2][7]. Labor Standards Act working-hour limits still do [4]. |
+| Permit length | Up to one year [2][7]. |
 | Fee | NT$100 per application [3]. |
 | What jobs | Students covered by Article 50 are not limited to the job types listed for other foreign workers [1]. |
 
@@ -75,7 +81,7 @@ Students from mainland China cannot work in Taiwan, and an employer who hires on
 4. **Pay NT$100** [3].
 5. **Wait for the permit before you work.** The WDA's 2020 release said permits were issued by semester, twice a year [4].
 6. **Show it to your employer.** Employers must check the original permit against your passport or residence permit [5].
-7. **Reapply when it expires.** A permit lasts up to one year [2], and you need a new one after it ends [5].
+7. **Reapply when it expires.** A permit lasts up to one year [2][7], and you need a new one after it ends [5]. The WDA says it normally ends on 30 September of the following year, unless you show you are enrolled for the next term. It also ends when you withdraw, suspend your studies, graduate, or finish a language or training course, unless you move straight on to a degree programme [7].
 
 ## If you are caught working without a permit
 
@@ -88,11 +94,10 @@ Students from mainland China cannot work in Taiwan, and an employer who hires on
 - **Going over 20 hours in term because the boss asks.** The weekly cap is in the Act itself [1].
 - **Assuming vacation means no limits.** The 20-hour cap lifts, but normal working-hour law still applies [4].
 - **Letting the permit lapse.** The Act bans employing you after your permit expires [1].
-- **Relying on old six-month advice.** The current regulation allows a permit of up to one year [2].
+- **Relying on old six-month advice.** The current regulation and the WDA both say a permit lasts up to one year [2][7].
 
 ## What we could not confirm
 
-- **Six months or one year.** The Ministry of Labor's 2019 release says a permit lasts at most six months [5]; the current regulation says one year [2]. We follow the regulation, but we could not find a current ministry page confirming the change.
 - **Whether degree students also need six months of study.** The regulation's wording can be read as applying the six months to language courses only, or to both [2]. Ask your international office.
 - **How schools apply the financial-need condition** in practice. The regulation sets it [2]; we found no official guidance on what evidence schools accept.
 - **Processing time.** No official page we opened gives one.

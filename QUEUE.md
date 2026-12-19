@@ -20,8 +20,8 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] send-money-out-of-taiwan-limits — How do I send money out of Taiwan, and are there limits? (banking) — Central Bank foreign exchange rules (NT$ 5 million per-transaction declaration, annual quota)
 - [x] can-foreigners-invest-in-taiwan-stocks — Can I invest in Taiwan stocks as a foreigner? (banking) — FSC; TWSE foreign investor registration
 - [x] taiwan-student-arc-part-time-work-permit — Can I work part-time on a student ARC in Taiwan? (visa) — Workforce Development Agency student work permit; 20 hours/week rule
-- [ ] How does an employer get me a work permit in Taiwan? (visa) — Workforce Development Agency, Employment Service Act art. 46; salary threshold
-- [ ] Do I have to tell immigration when I move house in Taiwan? (visa) — NIA address change rules; Gold Card FAQ on updating address
+- [x] taiwan-work-permit-how-employer-applies — How does an employer get me a work permit in Taiwan? (visa) — Workforce Development Agency, Employment Service Act art. 46; salary threshold
+- [x] taiwan-arc-change-of-address-notify-immigration — Do I have to tell immigration when I move house in Taiwan? (visa) — NIA address change rules; Gold Card FAQ on updating address
 - [ ] Can my child go to a public school in Taiwan? (family) — Ministry of Education; local education bureau enrolment rules for foreign children
 - [ ] How do I get a mobile phone number in Taiwan as a foreigner? (life) — NCC rules on SIM registration and ID requirements
 - [ ] Do foreigners get a labour pension in Taiwan, and can I take it with me? (company) — Bureau of Labor Insurance: Labor Pension Act, foreign spouses/APRC holders, lump-sum withdrawal on leaving
@@ -29,3 +29,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 ## When the queue is empty
 
 Find one new question that real people ask repeatedly (Reddit r/taiwan, r/TaiwanGoldCard, Google autocomplete on "taiwan foreigner …"). It must have at least one official English or Chinese source and must not duplicate an existing answer. Add it here as `[x]` with its slug, then write it.
+
+## Held back
+
+- taiwan-work-permit-how-employer-applies: source [3] (careers.talent.nat.gov.tw/en/for-employers) could not be opened to verify; it is the only citation for the company thresholds, start-up exemptions, Category 2 NT$160,000 floor, employer-tied permit and the Gold Card/APRC/graduate exemptions. The qualification standards themselves are on law.moj.gov.tw (pcode N0090031) and can replace it. (2026-12-18)
