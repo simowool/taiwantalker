@@ -22,7 +22,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] taiwan-student-arc-part-time-work-permit — Can I work part-time on a student ARC in Taiwan? (visa) — Workforce Development Agency student work permit; 20 hours/week rule
 - [x] taiwan-work-permit-how-employer-applies — How does an employer get me a work permit in Taiwan? (visa) — Workforce Development Agency, Employment Service Act art. 46; salary threshold
 - [x] taiwan-arc-change-of-address-notify-immigration — Do I have to tell immigration when I move house in Taiwan? (visa) — NIA address change rules; Gold Card FAQ on updating address
-- [ ] Can my child go to a public school in Taiwan? (family) — Ministry of Education; local education bureau enrolment rules for foreign children
+- [x] can-my-child-go-to-public-school-in-taiwan — Can my child go to a public school in Taiwan? (family) — Ministry of Education; local education bureau enrolment rules for foreign children
 - [ ] How do I get a mobile phone number in Taiwan as a foreigner? (life) — NCC rules on SIM registration and ID requirements
 - [ ] Do foreigners get a labour pension in Taiwan, and can I take it with me? (company) — Bureau of Labor Insurance: Labor Pension Act, foreign spouses/APRC holders, lump-sum withdrawal on leaving
 
