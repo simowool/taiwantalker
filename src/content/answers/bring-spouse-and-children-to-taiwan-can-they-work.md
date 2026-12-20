@@ -4,7 +4,7 @@ shortAnswer: "Yes. If you work in Taiwan legally, on a Gold Card or an employer'
 description: "Yes. If you work legally in Taiwan, your spouse and children under 18 can live here as dependants, and a Gold Card holder's spouse can get a work permit."
 category: family
 published: 2026-12-04
-lastVerified: 2026-12-04
+lastVerified: 2026-12-20
 live: true
 sources:
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
