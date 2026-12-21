@@ -1,12 +1,12 @@
 ---
 title: "Labour ministry promises help for families hiring migrant carers within a month"
-summary: "Labour Minister Hung Sun-han says the ministry will put forward a legal change in mid-January 2027 to scrap the 30-day wait households face before hiring a replacement migrant care worker. He also promised more support for household employers, but made no commitment on care workers' demands for higher pay and days off; both sides plan rallies at Taipei Main Station on 20 December."
+summary: "Labour Minister Hung Sun-han says the ministry will put forward a legal change in mid-January 2027 to scrap the 30-day wait households face before hiring a replacement migrant care worker. He also promised more support for household employers, but made no commitment on care workers' demands for higher pay and days off, including after both sides held rallies at Taipei Main Station on 20 December."
 description: "Taiwan's labour ministry plans a mid-January 2027 change to end the 30-day wait for a replacement migrant carer. What is planned and who it affects."
 seoTitle: "Taiwan to propose help for families hiring migrant carers"
 category: company
 stage: discussion
 published: 2026-12-17
-updated: 2026-12-18
+updated: 2026-12-22
 figure:
   value: "Mid-Jan"
   label: "when the ministry plans to propose ending the 30-day wait"
@@ -42,6 +42,16 @@ reports:
     url: "https://udn.com/news/story/7269/9946473"
     date: 2026-12-17
     lang: zh
+  - outlet: "Focus Taiwan (CNA)"
+    title: "Migrant care workers, employers stage separate protests over pay, leave"
+    url: "https://focustaiwan.tw/society/202612200008"
+    date: 2026-12-20
+    lang: en
+  - outlet: "PTS News (公視新聞網)"
+    title: "移工上街籲定期調薪、納勞基法 勞動部預計明年1月提修正案"
+    url: "https://news.pts.org.tw/article/840784"
+    date: 2026-12-20
+    lang: zh
 official:
   - agency: "Ministry of Labor"
     title: "申請聘僱後相關問答 (FAQ for employers after hiring)"
@@ -52,7 +62,7 @@ related:
   - hire-first-employee-in-taiwan
 ---
 
-Taiwan's Ministry of Labor plans to put forward a legal change in mid-January 2027 that would let households replace a departing migrant care worker without first waiting 30 days. Labour Minister Hung Sun-han (洪申翰) first promised help for household employers on 14 December 2026 and gave the January timetable three days later, ahead of separate rallies by care workers and employers outside Taipei Main Station on 20 December.
+Taiwan's Ministry of Labor plans to put forward a legal change in mid-January 2027 that would let households replace a departing migrant care worker without first waiting 30 days. Labour Minister Hung Sun-han (洪申翰) first promised help for household employers on 14 December 2026 and gave the January timetable three days later, ahead of separate rallies by care workers and employers at Taipei Main Station on 20 December.
 
 ## What was announced
 
@@ -70,7 +80,7 @@ Under the ministry's current FAQ, a household can apply for a replacement care w
 
 ## Who is affected
 
-Households that employ a migrant care worker at home, and the care workers themselves, who are foreign nationals living in Taiwan. Nothing changes yet: the ministry has not published a draft, and the 30-day wait still applies until a change is passed and takes effect.
+Households that employ a migrant care worker at home, and the care workers themselves, who are foreign nationals living in Taiwan. CNA, citing ministry data, counts 216,193 live-in care workers and 8,717 domestic helpers at the end of October. Nothing changes yet: the ministry has not published a draft, and the 30-day wait still applies until a change is passed and takes effect.
 
 ## What each side says
 
@@ -81,6 +91,10 @@ Households that employ a migrant care worker at home, and the care workers thems
 
 SBIPT, a union of Indonesian care workers known in Chinese as 台灣照顧勞動產業工會, says the basic monthly pay for home care workers has been NT$20,000 since August 2022. Live-in carers are not covered by the Labor Standards Act, so the national minimum wage, NT$29,500 and rising to NT$30,900 on 1 January 2027, does not apply to them. Asked about pay and days off on 17 December, Hung said the ministry would weigh public opinion and assess the demands carefully, but he made no commitment, CNA reported.
 
+## The 20 December rallies
+
+The two groups met on opposite sides of Taipei Main Station on Sunday 20 December, each 100 to 200 strong, CNA reported. Care workers added calls for a standing pay-review platform; employers opposed across-the-board rises and petitioned the Executive Yuan, PTS reported. Both asked for substitute carers when a worker takes time off. The ministry repeated its January plan and made no new promise on pay or days off.
+
 ## What we don't know yet
 
 - Which law or regulation the mid-January amendment will change. Neither CNA nor UDN named one, and no draft has been published.
@@ -89,3 +103,5 @@ SBIPT, a union of Indonesian care workers known in Chinese as 台灣照顧勞動
 - When any change would take effect. We will update this story when the ministry publishes its draft.
 
 **Updated 2026-12-18:** Added the minister's 17 December timetable: an amendment in mid-January 2027 to end the 30-day wait for household employers.
+
+**Updated 2026-12-22:** Added the 20 December rallies and the ministry's response.
