@@ -5,7 +5,7 @@ description: "Only if your country has a reciprocity arrangement with Taiwan. Wh
 seoTitle: "Converting a foreign driver's licence in Taiwan without a test"
 category: life
 published: 2026-12-05
-lastVerified: 2026-12-05
+lastVerified: 2026-12-20
 live: true
 sources:
   - agency: "Highway Bureau, Ministry of Transportation and Communications"
@@ -63,7 +63,13 @@ sources:
     url: "https://www.thb.gov.tw/en/News.aspx?n=878&sms=12831"
     accessed: 2026-12-05
     note: "English versions of the regional tables. All six files are dated 19 May 2023, older than the Chinese files."
+  - agency: "Highway Bureau, Ministry of Transportation and Communications"
+    title: "換領本國駕照 (Exchanging for a Taiwan driving licence)"
+    url: "https://www.thb.gov.tw/cp.aspx?n=241"
+    accessed: 2026-12-20
+    note: "Chinese only. National page, body updated 29 October 2025: asks for three one-inch photos, more than the English page."
 related:
+  - get-a-mobile-phone-number-in-taiwan-as-a-foreigner
   - taiwan-driving-test-in-english
   - taiwan-rental-deposit-limit-and-lease-rules
   - how-to-open-a-bank-account-in-taiwan-as-a-foreigner
@@ -116,7 +122,7 @@ Many rows add conditions such as a minimum age, a licence class or a set time si
 - A verification of the licence from a Republic of China embassy or representative office abroad, or from a foreign mission in Taiwan authorised to do it [1][5].
 - A certified Chinese translation if the licence isn't in English [1][5].
 - The application form with a medical certificate dated within the last year [1][2].
-- Two recent photos taken within the past 2 years. The Highway Bureau says one-inch [1]; the Taipei English page says 3 cm x 2.5 cm [3].
+- Recent photos taken within the past 2 years. The Taipei office asks for two one-inch photos [2], but the Highway Bureau's Chinese page, updated October 2025, asks for three [12]. Bring three. The Highway Bureau's English page says one-inch [1]; the Taipei English page says 3 cm x 2.5 cm [3].
 
 ## Step by step
 
