@@ -74,7 +74,7 @@ At Chunghwa Telecom, foreigners can sign up for postpaid plans only in its own s
 
 ## If you want more than one number
 
-A non-national who applies for more than one number must state a purpose and provide proof. The guideline says these cases may be reviewed more leniently [1]. If a number of yours was restricted for fraud, you can hold only one number or service with that operator for 3 years [4].
+A non-national who applies for more than one number must state a purpose and provide proof. The operator checks the stated purpose and can then allow more than one [1]. If a number of yours was restricted for fraud, you can hold only one number or service with that operator for 3 years [4].
 
 ## If you are on a prepaid SIM
 
