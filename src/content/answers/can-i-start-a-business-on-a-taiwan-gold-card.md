@@ -4,7 +4,7 @@ shortAnswer: "Yes. The Gold Card includes an open work permit, so you can work f
 description: "Yes. The Gold Card's open work permit lets you set up a company or be self-employed with no separate permit, and skip the six-month NHI wait."
 category: company
 published: 2026-12-04
-lastVerified: 2026-12-04
+lastVerified: 2026-12-21
 live: true
 sources:
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
