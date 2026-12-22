@@ -10,7 +10,7 @@ live: true
 sources:
   - agency: "Ministry of Labor"
     title: "外國專業人才延攬及僱用法自115年1月1日施行後，外國專業人才之退休金制度？ (Q&A on foreign professionals and the Labor Pension Act)"
-    url: "https://www.mol.gov.tw/1607/28690/2282/2302/2316/86977/"
+    url: "https://www.mol.gov.tw/1607/28690/2282/2302/2316/86977/post"
     accessed: 2026-12-21
     note: "Chinese only. Published 12 December 2025, updated 22 May 2026. Who counts as a foreign professional, the 1 January 2026 switch, the 30 June 2026 opt-out and filing documents."
   - agency: "Bureau of Labor Insurance, Ministry of Labor"
@@ -69,7 +69,7 @@ Your employer must pay at least 6% of your monthly wage into the account. You ca
 1. **Check your employer has enrolled you.** For foreign professionals, the employer files with the BLI using a copy of your ARC and proof of professional work, such as your work permit or Gold Card [1].
 2. **Keep working and contributing.** Seniority counts the months in which contributions were actually paid. Gaps don't reset it: periods before and after a break are added together [3].
 3. **Leave Taiwan when you need to.** The account stays at the BLI. There is no time limit on claiming, and the fund keeps earning returns until you claim [4].
-4. **Claim at 60.** You can claim at 60 whether or not you are still working [4]. With under 15 years of contributions you get a lump sum. With 15 years or more you choose a monthly pension or a lump sum [3][4].
+4. **Claim at 60.** You can claim at 60 whether or not you are still working [4]. With under 15 years of contributions you get a lump sum [4]. With 15 years or more you choose a monthly pension or a lump sum [3].
 5. **If you chose the monthly pension,** you can switch to a lump sum once, within 30 days of the first monthly payment [6].
 
 ## If you have left Taiwan

@@ -89,7 +89,7 @@ If your extension is still under review when the card expires, you, your spouse 
 
 ## If the card has already expired
 
-You cannot extend an expired card. You apply again as a new applicant, and the new card does not continue from the old expiry date [2][4]. That break matters for permanent residency: Gold Card holders can apply after three years of continuous residence, averaging 183 days or more a year [5], but after a gap the Gold Card Office says you would need five consecutive years instead [2]. See [how many years until APRC](/answers/taiwan-aprc-permanent-residency-how-many-years).
+You cannot extend an expired card. You apply again as a new applicant, and the new card does not continue from the old expiry date [2]. That break matters for permanent residency: Gold Card holders can apply after three years of continuous residence, averaging 183 days or more a year [5], but after a gap the Gold Card Office says you would need five consecutive years instead [2]. See [how many years until APRC](/answers/taiwan-aprc-permanent-residency-how-many-years).
 
 ## Common mistakes
 
