@@ -5,7 +5,7 @@ description: "Five years for most foreigners, three for Gold Card holders, one f
 seoTitle: "How many years until Taiwan permanent residency (APRC)?"
 category: visa
 published: 2026-12-04
-lastVerified: 2026-12-04
+lastVerified: 2026-12-21
 live: true
 sources:
   - agency: "National Immigration Agency, Ministry of the Interior"
@@ -27,6 +27,11 @@ sources:
     url: "https://english.mol.gov.tw/6386/6394/6402/23308/"
     accessed: 2026-12-04
     note: "Monthly minimum wage NT$29,500 from 1 January 2026."
+  - agency: "Ministry of Labor"
+    title: "最低工資連11漲！審議會決定自116年1月1日起，每月最低工資調升至30,900元 (Minimum wage rises for the 11th year)"
+    url: "https://www.mol.gov.tw/1607/1632/1633/99195/"
+    accessed: 2026-12-21
+    note: "Chinese-only press release, 24 September 2026. Monthly minimum wage NT$29,500 rises to NT$30,900 from 1 January 2027, subject to Executive Yuan approval."
 related:
   - renew-taiwan-gold-card-before-it-expires
   - bring-spouse-and-children-to-taiwan-can-they-work
@@ -53,7 +58,7 @@ The Gold Card is a resident visa, work permit, ARC and re-entry permit in one ca
 
 You must be 18 or older, have no criminal record, and be able to support yourself [1]. One of these shows you can support yourself [1]:
 
-- **Income:** average monthly income over the past year above twice the minimum wage. The 2026 minimum wage is NT$29,500 a month [4], so you need more than NT$59,000 a month.
+- **Income:** average monthly income over the past year above twice the minimum wage. The 2026 minimum wage is NT$29,500 a month [4], so you need more than NT$59,000 a month. From 1 January 2027 it rises to NT$30,900 [5], so the bar becomes more than NT$61,800 a month.
 - **Assets:** property or savings in Taiwan worth more than NT$5 million, held for over a year. A deposit certificate also needs an explanation of where the money came from.
 - **Skills:** a professional certificate at higher-education level, or a skills certificate at Grade B or above.
 
