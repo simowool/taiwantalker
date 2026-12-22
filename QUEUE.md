@@ -27,6 +27,8 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] taiwan-labour-pension-for-foreigners-take-it-when-leaving — Do foreigners get a labour pension in Taiwan, and can I take it with me? (company) — Bureau of Labor Insurance: Labor Pension Act, foreign spouses/APRC holders, lump-sum withdrawal on leaving
 - [x] renew-taiwan-gold-card-before-it-expires — How do I renew my Taiwan Gold Card, and when should I apply? (visa) — added by writer (queue empty): Gold Card Office renewal page; Act for the Recruitment and Employment of Foreign Professionals art. 8
 
+- [x] taiwan-e-gate-registration-for-foreigners — Can foreigners use the e-Gate at Taiwan airports, and how do I register? (visa) — added by writer (queue empty): NIA automated immigration clearance (e-Gate) pages
+
 ## When the queue is empty
 
 Find one new question that real people ask repeatedly (Reddit r/taiwan, r/TaiwanGoldCard, Google autocomplete on "taiwan foreigner …"). It must have at least one official English or Chinese source and must not duplicate an existing answer. Add it here as `[x]` with its slug, then write it.
