@@ -4,7 +4,7 @@ shortAnswer: "Yes, but only after you get your own work permit from the Ministry
 description: "Yes, with your own Ministry of Labor work permit: 20 hours a week in term, no 20-hour cap in vacations. Who qualifies, the NT$100 fee and the fines."
 category: visa
 published: 2026-12-17
-lastVerified: 2026-12-17
+lastVerified: 2026-12-22
 live: true
 sources:
   - agency: "Ministry of Justice (Laws & Regulations Database)"
