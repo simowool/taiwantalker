@@ -28,6 +28,7 @@ sources:
     accessed: 2026-12-04
     note: "Monthly minimum wage NT$29,500 from 1 January 2026."
 related:
+  - renew-taiwan-gold-card-before-it-expires
   - bring-spouse-and-children-to-taiwan-can-they-work
   - can-i-start-a-business-on-a-taiwan-gold-card
   - taiwan-tax-resident-183-day-rule
