@@ -80,7 +80,7 @@ Your enrolment lasts as long as your residence document [1][2]. You must enrol a
 
 ## Who cannot use it
 
-The NIA excludes people barred from entering or leaving Taiwan, people who cannot use the gate on their own because of a disability, and partner-country passport holders who already hold a resident visa [1][2].
+The NIA excludes people barred from entering or leaving Taiwan, people who cannot use the gate on their own because of a disability, people who had to file an online arrival card but did not, and partner-country passport holders who already hold a resident visa [1][2].
 
 ## Common mistakes
 

@@ -60,7 +60,7 @@ A country counts as rabies-free if it is on Taiwan's list when your pet is loade
 2. **Vaccinate against rabies** at least 30 days and at most one year before arrival, once the pet is over 90 days old [1].
 3. **From a rabies area, do the antibody test.** Blood must be taken 90 days to one year before import, and the result must be at least 0.5 IU/ml [1]. The Gold Card Office says results take 3 to 4 weeks [4].
 4. **Apply for the import permit** at least 20 days before entry, online through APHIA's pet e-permit system or on the paper form [1][4]. You can change the entry date or port once, at least 10 days before the new date [1].
-5. **Get the export health certificate.** It must show species, sex, age, microchip number, vaccination details and, from a rabies area, the test details [1].
+5. **Get the vaccination and export health certificates.** In Chinese or English, they must show species, sex, age, microchip number and vaccination details; the export certificate also names the exporter and states the pet shows no signs of rabies [1].
 6. **Book the flight and, if needed, a quarantine place.** The Gold Card Office advises booking by phone so the airline confirms your pet can fly, and emailing your local APHIA branch to reserve a quarantine spot [4].
 7. **Declare your pet on arrival.** Show the export certificate, the permit and your air waybill or customs declaration [3][4]. Not declaring animals can cost NT$10,000 to NT$1,000,000 [3].
 
