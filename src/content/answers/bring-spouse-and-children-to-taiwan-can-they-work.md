@@ -27,6 +27,7 @@ sources:
     url: "https://goldcard.nat.gov.tw/cms-uploads/nhi-eligibility.pdf"
     accessed: 2026-12-04
 related:
+  - bring-dog-or-cat-to-taiwan-quarantine-rules
   - can-my-child-go-to-public-school-in-taiwan
   - taiwan-student-arc-part-time-work-permit
   - taiwan-driving-test-in-english

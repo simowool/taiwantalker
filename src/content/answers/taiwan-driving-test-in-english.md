@@ -4,7 +4,7 @@ shortAnswer: "Yes, for the written test. The Highway Bureau publishes the offici
 description: "Yes, the written test comes in English, with official English question banks and a practice simulator. What to bring, fees, and what stays unconfirmed."
 category: life
 published: 2026-12-15
-lastVerified: 2026-12-15
+lastVerified: 2026-12-22
 live: true
 sources:
   - agency: "Kaohsiung Second Service Station, National Immigration Agency, Ministry of the Interior"
@@ -52,6 +52,16 @@ sources:
     url: "https://168.motc.gov.tw/theme/news/post/2004011126721"
     accessed: 2026-12-15
     note: "Chinese only. 6 April 2020 release on multilingual banks, voice mock tests and the 2019 pass rate for new residents."
+  - agency: "Ministry of Transportation and Communications"
+    title: "115年1月實施駕照管理4項改革措施 (Four driving licence reforms from January 2026)"
+    url: "https://www.motc.gov.tw/ch/app/data/view?id=14&module=news&serno=458293bf-095b-44ea-b1bb-978f920dd790"
+    accessed: 2026-12-22
+    note: "Chinese only. 2 January 2026 release: motorcycle written test becomes 50 multiple-choice questions from 30 January 2026."
+  - agency: "Highway Bureau, Ministry of Transportation and Communications"
+    title: "6月30日起實施2項駕照管理措施變革！ (Two licensing changes from 30 June)"
+    url: "https://www.thb.gov.tw/News_Content_table.aspx?n=12181&amp=&s=300189"
+    accessed: 2026-12-22
+    note: "Chinese only. Car written test becomes 50 multiple-choice questions for tests on or after 30 June 2026."
 related:
   - convert-foreign-drivers-licence-in-taiwan
   - bring-spouse-and-children-to-taiwan-can-they-work
@@ -75,8 +85,8 @@ The Kaohsiung office's voice system offers nine languages: Mandarin, Taiwanese, 
 
 ## What the written test looks like
 
-- **Car:** 40 questions worth 2.5 marks each, in 30 minutes [5].
-- **Motorcycle:** 50 questions in 30 minutes [5].
+- **Car:** 50 multiple-choice questions for tests on or after 30 June 2026, including 5 hazard-perception video questions. There are no more true/false questions [11]. Taipei's English page still shows the old 40-question test, with 30 minutes allowed [5].
+- **Motorcycle:** 50 multiple-choice questions for tests on or after 30 January 2026, 15 of them hazard-perception scenario or video questions [10]. Taipei's page gives 30 minutes [5].
 
 The English question bank files were updated in December 2026 [2][3], so download the current version rather than an old copy or an app.
 
@@ -105,7 +115,7 @@ The English question bank files were updated in December 2026 [2][3], so downloa
 
 ## Common mistakes
 
-- Studying from an outdated bank. The current English files are dated December 2026 [2][3].
+- Studying from an outdated bank or an old-format mock test. The current English files are dated December 2026 [2][3], and both written tests dropped true/false questions in 2026 [10][11].
 - Turning up with a residence permit that runs out too soon [4][7].
 - Booking a car test without 3 months on a learner's permit [4].
 - Rebooking the written test for the next day after a fail. You must wait 7 days [6].
@@ -116,5 +126,5 @@ The English question bank files were updated in December 2026 [2][3], so downloa
 - **The language of the road test.** None of the pages we read says whether examiners give instructions in English.
 - **The language of the motorcycle safety lecture** [6].
 - **The pass mark.** The pages give marks per question [5] but not the score you need.
-- **The current motorcycle question split.** Taipei's page, dated 2024, lists 20 true/false and 30 multiple-choice questions [5]. The bank was updated in 2026 [3], and we could not find an official page describing any new format.
+- **The time limit under the 2026 formats.** The 30-minute figures come from Taipei's 2024 page [5], which still describes the old formats. The 2026 announcements don't give a time limit [10][11].
 - **Gold Card holders.** The national page asks for a staying permit or alien residence permit [4]. It doesn't mention the Gold Card. Bring your passport and Gold Card, and ask.
