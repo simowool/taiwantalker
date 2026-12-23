@@ -5,7 +5,7 @@ description: "Employees join NHI on their first day of work. Others wait six mon
 seoTitle: "When can I join Taiwan's NHI? The six-month wait explained"
 category: health
 published: 2026-12-03
-lastVerified: 2026-12-03
+lastVerified: 2026-12-23
 live: true
 sources:
   - agency: "National Health Insurance Administration, Ministry of Health and Welfare"
