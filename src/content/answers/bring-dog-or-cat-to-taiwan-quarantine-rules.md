@@ -34,6 +34,7 @@ sources:
     accessed: 2026-12-22
     note: "Notice of the February 2024 revision allowing some pets from rabies areas to skip quarantine."
 related:
+  - bring-prescription-medicine-into-taiwan
   - bring-spouse-and-children-to-taiwan-can-they-work
   - taiwan-rental-deposit-limit-and-lease-rules
   - taiwan-e-gate-registration-for-foreigners
