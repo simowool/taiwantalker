@@ -28,6 +28,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] renew-taiwan-gold-card-before-it-expires — How do I renew my Taiwan Gold Card, and when should I apply? (visa) — added by writer (queue empty): Gold Card Office renewal page; Act for the Recruitment and Employment of Foreign Professionals art. 8
 - [x] taiwan-e-gate-registration-for-foreigners — Can foreigners use the e-Gate at Taiwan airports, and how do I register? (visa) — added by writer (queue empty): NIA automated immigration clearance (e-Gate) pages
 - [x] bring-dog-or-cat-to-taiwan-quarantine-rules — How do I bring my dog or cat to Taiwan, and how long is quarantine? (life) — added by writer (queue empty): Animal and Plant Health Inspection Agency (APHIA) import requirements for dogs and cats
+- [x] bring-prescription-medicine-into-taiwan — Can I bring my prescription medicine into Taiwan, and how much? (health) — added by writer (queue empty): TFDA rules on medicines carried by travellers; Customs Administration baggage rules
 
 ## When the queue is empty
 
