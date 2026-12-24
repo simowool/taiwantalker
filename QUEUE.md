@@ -29,6 +29,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] taiwan-e-gate-registration-for-foreigners — Can foreigners use the e-Gate at Taiwan airports, and how do I register? (visa) — added by writer (queue empty): NIA automated immigration clearance (e-Gate) pages
 - [x] bring-dog-or-cat-to-taiwan-quarantine-rules — How do I bring my dog or cat to Taiwan, and how long is quarantine? (life) — added by writer (queue empty): Animal and Plant Health Inspection Agency (APHIA) import requirements for dogs and cats
 - [x] bring-prescription-medicine-into-taiwan — Can I bring my prescription medicine into Taiwan, and how much? (health) — added by writer (queue empty): TFDA rules on medicines carried by travellers; Customs Administration baggage rules
+- [x] taiwan-visa-free-stay-how-long-can-i-extend — How long can I stay in Taiwan visa-free, and can I extend it? (visa) — added by writer (queue empty): BOCA visa-exempt entry page; NIA visitor visa extension and residency guidelines
 
 ## When the queue is empty
 
