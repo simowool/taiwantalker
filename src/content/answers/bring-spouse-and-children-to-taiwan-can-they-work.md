@@ -4,7 +4,7 @@ shortAnswer: "Yes. If you work in Taiwan legally, on a Gold Card or an employer'
 description: "Yes. If you work legally in Taiwan, your spouse and children under 18 can live here as dependants, and a Gold Card holder's spouse can get a work permit."
 category: family
 published: 2026-12-04
-lastVerified: 2026-12-20
+lastVerified: 2026-12-24
 live: true
 sources:
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
@@ -26,6 +26,11 @@ sources:
     title: "Eligibility of Employment Gold Card Holders and Their Dependents to Enroll in NHI"
     url: "https://goldcard.nat.gov.tw/cms-uploads/nhi-eligibility.pdf"
     accessed: 2026-12-04
+  - agency: "National Health Insurance Administration, Ministry of Health and Welfare"
+    title: "The NHIA Reminds Foreign Nationals to Renew their ARCs to Ensure their National Health Insurance Rights"
+    url: "https://www.nhi.gov.tw/en/cp-1169-2d460-8-2.html"
+    accessed: 2026-12-24
+    note: "Dated 7 December 2022. Foreign newborns with resident documents are enrolled in NHI from the date of birth."
 related:
   - baby-born-in-taiwan-to-foreign-parents-arc-nhi
   - bring-dog-or-cat-to-taiwan-quarantine-rules
@@ -64,7 +69,7 @@ For their residence to count, you must be working in Taiwan under the Employment
 - **From you:** a copy of your own ARC or Gold Card.
 - **Translations:** documents not in Chinese may need a verified Chinese translation.
 
-Dependants don't need a police certificate, except a spouse you married after you arrived in Taiwan [2]. The application asks for your address in Taiwan but doesn't ask you to prove it, so a hotel booking or planned home is fine [1].
+Dependants don't need a police certificate, except a spouse you married after you arrived in Taiwan [2]. The ARC application needs proof of your current address in Taiwan, such as a lease or property deed [1][2]. The "no proof of address, a hotel booking is fine" advice on the Gold Card Office site applies to resident visa applications made abroad, not to the ARC [1].
 
 ## Can your spouse work?
 
@@ -76,7 +81,7 @@ Dependants don't need a police certificate, except a spouse you married after yo
 
 - **School:** the Gold Card Office points families to a Ministry of Education resource site for expat children, which also gives a phone and email contact for questions [1].
 - **Studying here on their own:** a child with a dependent ARC can switch to a student residence permit [1].
-- **A baby born in Taiwan:** if a parent has an ARC or APRC and is not a Taiwan citizen, apply for the baby's ARC within 30 days of birth. The baby can join NHI once it has an ARC [1].
+- **A baby born in Taiwan:** if a parent has an ARC or APRC and is not a Taiwan citizen, apply for the baby's ARC within 30 days of birth. The Gold Card Office says the baby can apply for NHI once it has an ARC [1]; the NHIA says foreign newborns with resident documents are covered from the date of birth [5]. See [a baby born in Taiwan to foreign parents](/answers/baby-born-in-taiwan-to-foreign-parents-arc-nhi).
 - **Working:** adult children can apply to the Ministry of Labor for their own work permit, without an employer, once you have permanent residency [1].
 
 ## Health insurance
