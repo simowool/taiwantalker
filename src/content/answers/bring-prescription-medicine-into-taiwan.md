@@ -1,6 +1,6 @@
 ---
 question: "Can I bring my prescription medicine into Taiwan, and how much?"
-shortAnswer: "Yes, for your own use. Without a prescription you can bring up to two months' supply of a prescription medicine; with a doctor's prescription or medical certificate you can bring the amount it covers, up to six months' supply. Controlled drugs such as sleeping pills or strong painkillers always need the prescription or certificate, also capped at six months, and must stay in your hand luggage. Over-the-counter medicines are limited to 12 boxes or bottles of each product and 36 in total."
+shortAnswer: "Yes, for your own use. Without a prescription you can bring up to two months' supply of a prescription medicine; with a doctor's prescription or medical certificate you can bring the amount it covers, up to six months' supply. Controlled drugs such as sleeping pills or strong painkillers always need the prescription or certificate, also capped at six months, and must stay with you at all times, so pack them in your hand luggage. Over-the-counter medicines are limited to 12 boxes or bottles of each product and 36 in total."
 description: "Yes: two months' supply without a prescription, up to six months with one. Limits for controlled drugs, OTC and Chinese medicine, and what to carry."
 seoTitle: "Bringing prescription medicine into Taiwan: how much is allowed?"
 category: health

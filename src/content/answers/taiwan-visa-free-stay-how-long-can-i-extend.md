@@ -1,6 +1,6 @@
 ---
 question: "How long can I stay in Taiwan visa-free, and can I extend it?"
-shortAnswer: "It depends on your passport: 90 days for the US, UK, Canada, Australia, most of Europe, Japan, South Korea and New Zealand; 30 days for Singapore and Malaysia; 14 days for Thailand, the Philippines, Brunei and Oman. The days start the day after you arrive. A visa-free stay cannot be extended, except that British and Canadian passport holders can extend to 180 days. If you cannot leave because of illness or disaster, or you get a work permit, you can switch status without leaving."
+shortAnswer: "Your passport sets the length: 90 days for the US, UK, Canada, Australia, most of Europe, Japan, South Korea and New Zealand; 30 days for Singapore and Malaysia; 14 days for Thailand, the Philippines, Brunei and Oman. The days start the day after you arrive. A visa-free stay cannot be extended, except that British and Canadian passport holders can extend to 180 days. If you cannot leave because of illness or disaster, or you get a work permit, you can switch status without leaving."
 description: "90, 30 or 14 days depending on your passport, and no extensions except for UK and Canadian citizens (up to 180 days). Entry rules and how to switch status."
 category: visa
 published: 2026-12-23
