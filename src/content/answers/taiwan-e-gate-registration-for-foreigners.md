@@ -39,6 +39,7 @@ sources:
     accessed: 2026-12-22
     note: "Gold Card holders can set up the e-Gate on arrival; residents normally get no passport stamp."
 related:
+  - taiwan-visa-free-stay-how-long-can-i-extend
   - renew-taiwan-gold-card-before-it-expires
   - taiwan-arc-change-of-address-notify-immigration
   - taiwan-aprc-permanent-residency-how-many-years

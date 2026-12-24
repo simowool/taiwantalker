@@ -4,32 +4,37 @@ shortAnswer: "Plan on about three months. The Gold Card Office says a complete a
 description: "Plan on about three months. The Gold Card Office allows more than 60 business days for a complete application; here is what adds weeks."
 category: visa
 published: 2026-12-04
-lastVerified: 2026-12-18
+lastVerified: 2026-12-23
 live: true
 sources:
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "FAQ: How long does the application take?"
     url: "https://goldcard.nat.gov.tw/en/faq/how-long-does-the-application-take"
-    accessed: 2026-12-04
+    accessed: 2026-12-23
     note: "The four review stages and how long each takes."
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "Application Information"
     url: "https://goldcard.nat.gov.tw/en/application"
-    accessed: 2026-12-04
+    accessed: 2026-12-23
     note: "Overall timeline, fees, passport inspection, deadlines for extra documents, and collecting the card."
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "About the Gold Card"
     url: "https://goldcard.nat.gov.tw/en/about/"
-    accessed: 2026-12-04
+    accessed: 2026-12-23
     note: "Gives a shorter estimate: 30 days, or 50 to 60 days if more documents are requested."
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "FAQ: Validity & Extension"
     url: "https://goldcard.nat.gov.tw/en/tags/validity-extension"
-    accessed: 2026-12-18
+    accessed: 2026-12-23
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "Step 2: New Applicant"
     url: "https://goldcard.nat.gov.tw/en/apply/step-2/new-applicant/"
-    accessed: 2026-12-04
+    accessed: 2026-12-23
+  - agency: "Taiwan Employment Gold Card Office, National Development Council"
+    title: "FAQ: If I do not apply for an extension within my Gold Card's validity period, will that affect my APRC eligibility?"
+    url: "https://goldcard.nat.gov.tw/en/tags/aprc/"
+    accessed: 2026-12-23
+    note: "Missing the extension window interrupts your stay, which may affect permanent residency eligibility."
 related:
   - renew-taiwan-gold-card-before-it-expires
   - how-to-apply-for-taiwan-gold-card-step-by-step
@@ -70,7 +75,7 @@ You can apply while in Taiwan visa-free or on a visitor visa, with the passport 
 
 ## Extensions take time too
 
-Apply to extend within the four months before your card expires. The office recommends doing it a full four months ahead, and the NIA emails you around that time [4]. The online system blocks extensions in the final month, so apply at least one month before expiry [4]. If you are not employed in Taiwan, the alternative is a job-seeking ARC, applied for within three months before the card expires and lasting up to 6 + 6 months, but you may not work on it [4]. If you miss the deadline altogether, you can't extend and have to apply again from the start. The gap can also reset your progress towards permanent residency [4].
+Apply to extend within the four months before your card expires. The office recommends doing it a full four months ahead, and the NIA emails you around that time [4]. The online system blocks extensions in the final month, so apply at least one month before expiry [4]. If you are not employed in Taiwan, the alternative is a job-seeking ARC, applied for within three months before the card expires and lasting up to 6 + 6 months, but you may not work on it [4]. If you miss the deadline altogether, you can't extend and have to apply again from the start. The office says your stay in Taiwan is then interrupted, which may affect your eligibility for permanent residency [6].
 
 ## Common mistakes
 
