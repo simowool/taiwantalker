@@ -69,7 +69,7 @@ The lower prizes match the last digits of the first-prize numbers [3]. Cloud inv
 2. **Check the numbers** on the Ministry of Finance draw page once they are published [3].
 3. **Note your deadline.** You have three months from the 6th day of the month after the draw [1]. For September–October 2026 receipts, that is 6 December 2026 to 5 March 2027 [3]. Late claims are refused [1][3].
 4. **Bring ID.** Foreigners use a foreign passport or a residence permit (ARC) [2][4].
-5. **Go to the right place.** Fifth and sixth prizes can be paid at designated non-bank outlets between 09:00 and 23:00, in cash, goods or stored value [2]. Larger prizes are paid in cash at designated financial institutions during business hours [2].
+5. **Go to the right place.** Fifth and sixth prizes can be paid at designated non-bank outlets from 09:00 until closing (23:00 at the latest), in cash, goods or stored value [2]. Larger prizes are paid in cash at designated financial institutions during business hours [2].
 6. **Sign for the payment** [1]. If you are unsure where to go, call the prize hotline on 4128282, or 02-4128282 from a mobile [3].
 
 ## If you have an ARC: get paid automatically
