@@ -29,6 +29,7 @@ sources:
     accessed: 2026-12-04
     note: "Older notice (revised 2015) giving the fee, processing time and online application."
 related:
+  - taiwan-receipt-lottery-can-foreigners-claim-prize
   - get-a-mobile-phone-number-in-taiwan-as-a-foreigner
   - can-foreigners-invest-in-taiwan-stocks
   - send-money-out-of-taiwan-limits
