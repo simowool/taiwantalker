@@ -32,6 +32,8 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] taiwan-receipt-lottery-can-foreigners-claim-prize — Can foreigners win and claim the Taiwan receipt lottery (uniform invoice) prize? (life) — added by writer (queue empty): MOF e-invoice platform prize-claim rules; Uniform Invoice Prize Regulations; tax withholding on prizes
 - [x] taiwan-visa-free-stay-how-long-can-i-extend — How long can I stay in Taiwan visa-free, and can I extend it? (visa) — added by writer (queue empty): BOCA visa-exempt entry page; NIA visitor visa extension and residency guidelines
 - [x] baby-born-in-taiwan-to-foreign-parents-arc-nhi — My baby was born in Taiwan and we are both foreigners: what do I need to do? (family) — added by writer (queue empty): NIA newborn ARC page (30 days); NHIA foreign newborns enrolled from birth; Gold Card FAQ
+- [x] taiwan-citizen-digital-certificate-for-foreigners — How do I get a Taiwan Citizen Digital Certificate (natural person certificate) as a foreigner? (life) — added by writer (queue empty): MOICA alien resident certificate pages and FAQs; MOF eTax aliens e-filing login options
+- [x] taiwan-annual-leave-how-many-days — How many days of annual leave do I get in Taiwan? (company) — added by writer (queue empty): Labor Standards Act art. 38; MOL annual leave pages; public holiday rules
 
 ## When the queue is empty
 

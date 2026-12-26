@@ -4,7 +4,7 @@ shortAnswer: "Reserve a Chinese company name, get foreign investment approval fr
 description: "Reserve a name, get foreign investment approval, wire and verify your capital, then register. No minimum capital; about two to three months."
 category: company
 published: 2026-12-04
-lastVerified: 2026-12-04
+lastVerified: 2026-12-25
 live: true
 sources:
   - agency: "Department of Investment Review, Ministry of Economic Affairs (經濟部投資審議司)"

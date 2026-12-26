@@ -44,6 +44,7 @@ sources:
     accessed: 2026-12-21
     note: "Gold Card holders are covered; employer and voluntary contribution rates."
 related:
+  - taiwan-annual-leave-how-many-days
   - hire-first-employee-in-taiwan
   - taiwan-work-permit-how-employer-applies
   - taiwan-aprc-permanent-residency-how-many-years

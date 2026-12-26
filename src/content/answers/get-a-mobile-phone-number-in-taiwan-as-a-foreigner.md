@@ -34,6 +34,7 @@ sources:
     accessed: 2026-12-20
     note: "Chinese only. Arts. 4 and 8: passport or ARC checked against immigration records; monthly checks on non-national prepaid users. Issued 19 November 2024."
 related:
+  - taiwan-citizen-digital-certificate-for-foreigners
   - taiwan-receipt-lottery-can-foreigners-claim-prize
   - how-to-open-a-bank-account-in-taiwan-as-a-foreigner
   - taiwan-arc-change-of-address-notify-immigration

@@ -5,7 +5,7 @@ description: "Only if your country has a reciprocity arrangement with Taiwan. Wh
 seoTitle: "Converting a foreign driver's licence in Taiwan without a test"
 category: life
 published: 2026-12-05
-lastVerified: 2026-12-20
+lastVerified: 2026-12-25
 live: true
 sources:
   - agency: "Highway Bureau, Ministry of Transportation and Communications"
@@ -36,8 +36,8 @@ sources:
   - agency: "Highway Bureau, Ministry of Transportation and Communications"
     title: "主要國家駕照互惠情形一覽表 (Driving licence reciprocity tables for major countries)"
     url: "https://www.thb.gov.tw/News_Download.aspx?n=561&sms=12823"
-    accessed: 2026-12-05
-    note: "Chinese only. Download page for the six regional tables, last updated 5 December 2026; files updated between January and October 2026."
+    accessed: 2026-12-25
+    note: "Chinese only. Download page for the six regional tables. On 25 December 2026 it showed the North America file updated 24 December 2026 and the Australia and Oceania file updated 22 December 2026; the others between January and October 2026."
   - agency: "Ministry of Foreign Affairs (published by the Highway Bureau)"
     title: "主要國家（地區）對我國國際、國內駕駛執照態度一覽表: 亞洲 (Asia)"
     url: "https://ws.thb.gov.tw/001/Upload/436/relfile/12823/162050/fe2c5641-844c-4c30-ac80-a9a7abf6798e.pdf"
@@ -152,7 +152,7 @@ An IDP from a reciprocal country lets you drive for up to 30 days without extra 
 
 ## What we could not confirm
 
-- **How current each row is.** The download page shows all six files were updated in 2026 [6]. The Oceania file is marked as revised on 27 October 2026 [10], but the other headers carry dates from 2015 to 2023, with individual rows amended later [7][8][9].
+- **How current each row is.** The download page shows all six files were updated in 2026, the North America file on 24 December and the Australia and Oceania file on 22 December [6]. We could not open those two latest versions, so the North America and Australia rows above reflect the files as we read them earlier in December 2026 [8][10]. The other headers carry dates from 2015 to 2023, with individual rows amended later [7][9].
 - **Taiwan's side of every row.** For many rows, including the UK, most US states and the Canadian provinces, the table states the conditions on which Taiwan swaps the licence [8][9]. Other rows only say how that country treats Taiwanese licences. Taiwan's own pages say reciprocity decides [1][5], but don't confirm that Taiwan mirrors every such row.
 - **What the new Australian arrangements require.** The table gives only the start dates [10]. It doesn't list documents or conditions.
 - **Whether you keep your foreign licence.** The Taipei office warns it may be taken back, punched or have its corner cut [2]. The table says Taiwan keeps Ontario, British Columbia, Alberta and Saskatchewan licences [8], and sends UK licences back to the UK [9]. For several US states, including New Jersey and Georgia, it says the licence is given back to you after checking [8]. For other countries, ask the office.
