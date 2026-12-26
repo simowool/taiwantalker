@@ -34,6 +34,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] baby-born-in-taiwan-to-foreign-parents-arc-nhi — My baby was born in Taiwan and we are both foreigners: what do I need to do? (family) — added by writer (queue empty): NIA newborn ARC page (30 days); NHIA foreign newborns enrolled from birth; Gold Card FAQ
 - [x] taiwan-citizen-digital-certificate-for-foreigners — How do I get a Taiwan Citizen Digital Certificate (natural person certificate) as a foreigner? (life) — added by writer (queue empty): MOICA alien resident certificate pages and FAQs; MOF eTax aliens e-filing login options
 - [x] taiwan-annual-leave-how-many-days — How many days of annual leave do I get in Taiwan? (company) — added by writer (queue empty): Labor Standards Act art. 38; MOL annual leave pages; public holiday rules
+- [x] lost-arc-taiwan-how-to-replace — I lost my ARC in Taiwan: how do I replace it? (visa) — added by writer (queue empty): NIA replacement (補發) pages and fee; police loss report; Gold Card Office FAQ on lost cards
 
 ## When the queue is empty
 
