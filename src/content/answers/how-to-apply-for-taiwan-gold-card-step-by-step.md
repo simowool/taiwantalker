@@ -4,37 +4,37 @@ shortAnswer: "You apply online, with no employer or sponsor. Pick the one profes
 description: "Apply online with no employer or sponsor: pick your field, upload your proof, pay NT$3,700 to NT$5,700, then collect the card at an NIA centre in Taiwan."
 category: visa
 published: 2026-12-04
-lastVerified: 2026-12-18
+lastVerified: 2026-12-26
 live: true
 sources:
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "Application Information"
     url: "https://goldcard.nat.gov.tw/en/application"
-    accessed: 2026-12-18
+    accessed: 2026-12-26
     note: "Steps, documents, fees, passport inspection and card collection."
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "Step 2: New Applicant"
     url: "https://goldcard.nat.gov.tw/en/apply/step-2/new-applicant/"
-    accessed: 2026-12-18
+    accessed: 2026-12-26
     note: "Which visas cannot be switched to a Gold Card, choosing your visa status, and the application checklist."
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "FAQ: Application"
     url: "https://goldcard.nat.gov.tw/en/tags/application"
-    accessed: 2026-12-18
+    accessed: 2026-12-26
     note: "Choosing the field you apply under; the NT$160,000 salary route is limited to certain fields."
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "FAQ: Application qualification"
     url: "https://goldcard.nat.gov.tw/en/subtags/application-qualification/"
-    accessed: 2026-12-18
+    accessed: 2026-12-26
     note: "How the NT$160,000 monthly salary criterion is counted."
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "Step 2: Payment and E-Mail Confirmation"
     url: "https://goldcard.nat.gov.tw/en/apply/step-2/profession-documents/"
-    accessed: 2026-12-18
+    accessed: 2026-12-26
   - agency: "National Immigration Agency, Ministry of the Interior"
     title: "外國特定專業人才申請就業金卡許可辦法修正總說明及條文對照表 (Amendment to the Regulations on Gold Card applications: explanation and comparison table)"
     url: "https://www.immigration.gov.tw/media/116899/外國特定專業人才申請就業金卡許可辦法修正總說明及條文對照表.pdf"
-    accessed: 2026-12-18
+    accessed: 2026-12-26
     note: "Chinese only. In force 1 January 2026. Art. 6: applicants approved from abroad must also submit proof of residence in Taiwan when they collect the card."
 related:
   - taiwan-arc-change-of-address-notify-immigration
@@ -72,7 +72,7 @@ A monthly salary of NT$160,000 is one route, but only in certain fields and subf
 5. **Pay.** You get a confirmation email with a 12-digit application number [1]. A virtual-account or convenience-store payment takes two to three working days to confirm [1].
 6. **Answer any request for more documents** within 30 days, or six months if the documents can only be obtained abroad [1].
 7. **Have your passport inspected** if asked. Applicants abroad go to a Taiwan overseas mission, and the passport comes back in about seven working days. Applicants in Taiwan without an ARC go to a Bureau of Consular Affairs office [1].
-8. **Collect the card** at the NIA service centre you chose, with your payment receipt and passport. If you applied from abroad, print the approval certificate, enter Taiwan and collect the card within 30 days of arriving [1]. Since 1 January 2026 you must also submit proof of residence in Taiwan when you collect it [6]; the Gold Card Office page does not yet mention this [1].
+8. **Collect the card** at the NIA service centre you chose, with your payment receipt and passport. If you applied from abroad, print the approval certificate, enter Taiwan and collect the card within 30 days of arriving [1]. Since 1 January 2026 you must also submit proof of residence in Taiwan when you collect it [6]. The Gold Card Office gives a hotel booking confirmation as an example of proof [1].
 
 You can check progress on the platform under "Application Progress Inquiry" [1]. For how long each stage takes, see [how long a Gold Card application takes](/answers/how-long-does-taiwan-gold-card-application-take).
 
