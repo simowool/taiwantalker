@@ -61,7 +61,7 @@ Taiwan's statutory annual leave is set by Article 38 of the Labor Standards Act,
 | 5 years to under 10 years | 15 days [2] |
 | 10 years and over | 15 days plus 1 day for each year beyond 10, up to 30 days [2] |
 
-There is no statutory annual leave in your first six months [2]. The 3 days earned at six months are for use until your first anniversary; the 7 days earned at one year are for use until your second [3].
+There is no statutory annual leave in your first six months [2]. The Ministry of Labor adds the first two bands together: 3 days after six months, then 7 more after one year, 10 days in total [3].
 
 ## Step by step
 
@@ -74,7 +74,7 @@ There is no statutory annual leave in your first six months [2]. The 3 days earn
 
 ## How unused leave is paid
 
-For a full-time monthly-paid worker, one day's pay is your normal-hours monthly wage for the month before the year ends or the contract ends, divided by 30 [5]. Your employer cannot fold this into a year-end bonus: the Ministry of Labor says that breaks the Act [5].
+For a full-time monthly-paid worker, one day's pay is your normal-hours wage for the most recent month before the year or the contract ends, divided by 30 [5]. Your employer cannot fold this into a year-end bonus: the Ministry of Labor says that breaks the Act [5].
 
 ## National holidays come on top
 

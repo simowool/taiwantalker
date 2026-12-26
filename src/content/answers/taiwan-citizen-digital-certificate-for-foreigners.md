@@ -79,7 +79,7 @@ Online income tax filing for foreigners accepts the Aliens Citizen Digital Certi
 ## If your situation changes
 
 - **Your residence card number changes:** the certificate is revoked automatically and you must apply again [5].
-- **You lose the card:** revoke it, then re-apply at any service station with your original residence card. The new card costs NT$278 [5].
+- **You lose or damage the card:** apply again by the same process as a first application, at any service station with your original residence card. The new card costs NT$278 [5].
 - **You naturalise and get household registration:** your foreign-resident certificate is revoked automatically. Apply for a citizen certificate at a household registration office within 3 working days, bringing your ID card and NT$250 [4][6].
 
 ## Common mistakes
