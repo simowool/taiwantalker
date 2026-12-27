@@ -62,7 +62,7 @@ The declaration of loss is a short bilingual NIA form. You give your name, natio
 ## Step by step: ARC holders in Taiwan
 
 1. **Fill in the declaration of loss**, or get a police report instead. The NIA accepts either [1][4].
-2. **Choose online or in person.** You can apply through the NIA online application system, or you or a representative can apply at a counter [1].
+2. **Choose online or in person.** You can apply through the NIA online application system, or you or a representative can apply at a counter [1]. The NIA's English document instructions mention representatives only for extensions and address changes [2], so if you plan to send someone, check with the NIA first.
 3. **Online:** upload scans of your passport and the declaration or police report. If someone files from their account for you, add a power of attorney and their ID [1].
 4. **In person:** bring your passport, the declaration or police report, the photo and proof of address [1][2]. A representative also brings an original power of attorney and their own ID [1]. Counters open Monday to Friday, 08:00 to 17:00 [1].
 5. **Pay NT$500** [2][3]. If you need it faster, the fee rules allow a rush surcharge of NT$300 a day for each working day saved [3].
@@ -96,7 +96,7 @@ If you are 14 or older, you must carry your passport, ARC or APRC in Taiwan [6].
 
 ## What we could not confirm
 
-- **What happens if you find the old card.** No NIA page we opened says whether you must hand in or destroy the old card once replaced [1][2][4].
+- **What happens if you find the old card.** The NIA FAQ says the old card is handed back when you collect a new one [1], but no page we opened says what to do if you find a lost card after it has been replaced [1][2][4].
 - **Whether the online system is open to every ARC holder.** The NIA FAQ describes online replacement [1], but we did not confirm which categories of residents can use it.
 - **Re-entry for ordinary ARC holders who lose the card abroad.** The NIA FAQ covers applying from overseas [1]; we found no page saying what document such residents use to board a flight before the new card is issued.
 - **Whether a police report must come from Taiwan.** The NIA lists a police report as an option [1][2] but does not say whether a foreign police report is accepted for a card lost abroad, beyond overseas-office verification for in-person filing [1].

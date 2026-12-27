@@ -66,8 +66,8 @@ Taiwan's ordinary income tax only reaches income from Taiwan. Overseas income co
 4. **If basic income is NT$7.5 million or less, stop.** You do not need to fill in the basic tax return [3][5].
 5. **Work out basic tax:** (basic income − NT$7.5 million) × 20% [3][5].
 6. **Compare it with your regular tax** (ordinary income tax minus any investment tax credits). If regular tax is equal or higher, you pay regular tax only. If it is lower, you pay the difference on top [3].
-7. **Claim foreign tax already paid.** Tax paid abroad on that overseas income can be credited, but only up to the extra basic tax the overseas income caused [2][3][5]. You need the foreign tax authority's tax receipt for the same year and documents proving payment [3][5].
-8. **File it with your May return.** The basic tax return is attached to your ordinary individual income tax return [3]. See [how to file](/answers/how-to-file-taiwan-income-tax-return-as-a-foreigner).
+7. **Claim foreign tax already paid.** Tax paid abroad on that overseas income can be credited, but only up to the extra basic tax the overseas income caused [2][3][5]. You need the foreign tax authority's tax receipt for the same year, verified by a Taiwan overseas office, and documents proving payment [2][3][5].
+8. **File it with your annual return.** The basic tax return is attached to your ordinary individual income tax return [3]. See [how to file](/answers/how-to-file-taiwan-income-tax-return-as-a-foreigner).
 
 **Example.** Your household's net taxable income is NT$4 million and your overseas investment income is NT$5 million. Basic income is NT$9 million. Basic tax is (NT$9 million − NT$7.5 million) × 20% = NT$300,000 [3][5]. You pay extra only if your regular tax is below NT$300,000, and foreign tax already paid on the NT$5 million can reduce that extra [3].
 
