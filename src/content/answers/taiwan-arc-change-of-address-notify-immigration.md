@@ -5,7 +5,7 @@ description: "Yes. ARC and Gold Card holders must register a new address with th
 seoTitle: "Do I have to tell Taiwan immigration when I move house?"
 category: visa
 published: 2026-12-18
-lastVerified: 2026-12-18
+lastVerified: 2026-12-27
 live: true
 sources:
   - agency: "Ministry of Justice (law database); National Immigration Agency, Ministry of the Interior"
