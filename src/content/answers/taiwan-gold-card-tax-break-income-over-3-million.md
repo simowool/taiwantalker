@@ -33,6 +33,7 @@ sources:
     accessed: 2026-12-15
     note: "Working outside your Gold Card field means no tax break."
 related:
+  - taiwan-tax-on-overseas-income-for-foreigners
   - can-i-start-a-business-on-a-taiwan-gold-card
   - taiwan-tax-resident-183-day-rule
   - how-to-file-taiwan-income-tax-return-as-a-foreigner

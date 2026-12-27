@@ -47,6 +47,7 @@ sources:
     accessed: 2026-12-21
     note: "Chinese-only PDF. Documents, fees, 30-working-day processing time, residence for holder and family if the card expires during review."
 related:
+  - lost-arc-taiwan-how-to-replace
   - taiwan-e-gate-registration-for-foreigners
   - taiwan-aprc-permanent-residency-how-many-years
   - how-long-does-taiwan-gold-card-application-take

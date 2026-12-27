@@ -39,6 +39,7 @@ sources:
     accessed: 2026-12-18
     note: "Chinese only. Online form for mainland Chinese, Hong Kong and Macau residents and stateless people; proof of address by fax."
 related:
+  - lost-arc-taiwan-how-to-replace
   - taiwan-e-gate-registration-for-foreigners
   - taiwan-rental-deposit-limit-and-lease-rules
   - how-to-apply-for-taiwan-gold-card-step-by-step

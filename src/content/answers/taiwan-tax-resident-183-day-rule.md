@@ -5,7 +5,7 @@ description: "You are a Taiwan tax resident if you spend 183 days or more there 
 seoTitle: "Taiwan tax residency: how the 183-day rule works"
 category: tax
 published: 2026-12-03
-lastVerified: 2026-12-03
+lastVerified: 2026-12-26
 live: true
 sources:
   - agency: "Ministry of Finance, Taxation Administration (eTax portal)"
@@ -24,6 +24,7 @@ sources:
     accessed: 2026-12-03
     note: "Monthly minimum wage NT$29,500 from 1 January 2026."
 related:
+  - taiwan-tax-on-overseas-income-for-foreigners
   - how-to-file-taiwan-income-tax-return-as-a-foreigner
   - can-a-foreigner-buy-property-in-taiwan
   - taiwan-nhi-leaving-taiwan-suspend-coverage
