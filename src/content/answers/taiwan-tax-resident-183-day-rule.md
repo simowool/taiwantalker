@@ -5,7 +5,7 @@ description: "You are a Taiwan tax resident if you spend 183 days or more there 
 seoTitle: "Taiwan tax residency: how the 183-day rule works"
 category: tax
 published: 2026-12-03
-lastVerified: 2026-12-03
+lastVerified: 2026-12-26
 live: true
 sources:
   - agency: "Ministry of Finance, Taxation Administration (eTax portal)"
