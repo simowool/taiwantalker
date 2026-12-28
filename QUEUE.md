@@ -38,6 +38,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] taiwan-tax-on-overseas-income-for-foreigners — Does Taiwan tax my overseas (foreign) income? (tax) — added by writer (queue empty): Income Tax Act art. 2 and 8 (territorial basis); Income Basic Tax Act art. 12 and 13 (NT$1 million overseas income, basic exemption); MOF eTax AMT pages
 - [x] taiwan-naturalisation-keep-original-nationality — Can a foreigner become a Taiwan citizen without giving up their nationality? (visa) — added by writer (queue empty): Nationality Act art. 3 and 9 (high-level professional exception); MOI Department of Household Registration naturalisation pages; Gold Card Office FAQ
 - [x] taiwan-minimum-wage-2027-does-it-apply-to-foreigners — What is Taiwan's minimum wage in 2027, and does it apply to foreign workers? (company) — added by writer (queue empty): Minimum Wage Act; MOL 2027 minimum wage announcement; LSA coverage of household workers
+- [x] taiwan-maternity-paternity-leave-how-many-weeks — How much maternity and paternity leave do I get in Taiwan, and is it paid? (family) — added by writer (queue empty): Labor Standards Act art. 50; Act of Gender Equality in Employment art. 15; MOL pages
 
 ## When the queue is empty
 
