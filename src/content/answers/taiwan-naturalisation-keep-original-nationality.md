@@ -15,14 +15,14 @@ sources:
     note: "Articles 3–6 (residence and conditions), 9 (proof of loss of original nationality within one year, and exemptions), 19 (revocation). Latest amendment 24 May 2024."
   - agency: "Department of Household Registration, Ministry of the Interior"
     title: "Enforcement Rules of the Nationality Act (English translation)"
-    url: "https://www.ris.gov.tw/documents/data/en/2/Enforcement-Rules-of-the-Nationality-Act.pdf"
+    url: "https://www.ris.gov.tw/documents/data/2/1/29eadba1-6499-435a-9057-0ed59f5e1988.pdf"
     accessed: 2026-12-27
     note: "Article 5 (residence that does not count), Article 6 (183-day count, short overstays), Article 11 (extension of the one-year deadline)."
   - agency: "Department of Household Registration, Ministry of the Interior"
-    title: "Naturalization: High-level professional (application requirements)"
-    url: "https://www.ris.gov.tw/documents/data/en/2/High-level-professional.pdf"
-    accessed: 2026-12-27
-    note: "Where to apply, fee, document list, self-reliance and language proof, Plum Blossom Card holders, military service."
+    title: "國籍變更申請案件提憑證件一覽表：歸化國籍（高級專業人才） (Documents required: naturalisation as a high-level professional)"
+    url: "https://www.ris.gov.tw/documents/data/2/4/31fcb618-3b09-4592-a9cb-33ad5c232460.pdf"
+    accessed: 2026-12-28
+    note: "Chinese only, revised November 2025. Where to apply, NT$1,200 fee, document list, self-reliance and language proof, Plum Blossom Card holders, military service."
   - agency: "Department of Household Registration, Ministry of the Interior"
     title: "Flowchart for Naturalization for High-Level Professionals"
     url: "https://www.ris.gov.tw/documents/html/en/5/763-application-process.html"
