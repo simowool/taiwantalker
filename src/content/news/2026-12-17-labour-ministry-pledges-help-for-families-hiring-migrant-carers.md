@@ -1,12 +1,12 @@
 ---
 title: "Labour ministry promises help for families hiring migrant carers within a month"
-summary: "Labour Minister Hung Sun-han says the ministry will put forward a legal change in mid-January 2027 to scrap the 30-day wait households face before hiring a replacement migrant care worker. He also promised more support for household employers, but made no commitment on care workers' demands for higher pay and days off, including after both sides held rallies at Taipei Main Station on 20 December."
+summary: "Labour Minister Hung Sun-han says the ministry will put forward a change to Article 58 of the Employment Service Act in January 2027 to scrap the one-month wait households face before hiring a replacement migrant care worker. The labour and health ministries are also discussing letting more households with a seriously ill relative hire a second carer. He made no commitment on care workers' demands for higher pay and days off."
 description: "Taiwan's labour ministry plans a mid-January 2027 change to end the 30-day wait for a replacement migrant carer. What is planned and who it affects."
 seoTitle: "Taiwan to propose help for families hiring migrant carers"
 category: company
 stage: discussion
 published: 2026-12-17
-updated: 2026-12-22
+updated: 2026-12-28
 figure:
   value: "Mid-Jan"
   label: "when the ministry plans to propose ending the 30-day wait"
@@ -52,56 +52,72 @@ reports:
     url: "https://news.pts.org.tw/article/840784"
     date: 2026-12-20
     lang: zh
+  - outlet: "PTS News (公視新聞網)"
+    title: "勞動部擬修法 開放重症家庭增聘第2外籍看護"
+    url: "https://news.pts.org.tw/article/841521"
+    date: 2026-12-24
+    lang: zh
+  - outlet: "TVBS News"
+    title: "重症家庭擬放寬聘2名外籍看護！家屬憂每月近10萬負擔"
+    url: "https://news.tvbs.com.tw/life/4069969"
+    date: 2026-12-24
+    lang: zh
+  - outlet: "Central News Agency (中央社)"
+    title: "聘外籍看護家庭 衛福部擬放寬長照給付項目及額度"
+    url: "https://www.cna.com.tw/news/aipl/202612240320.aspx"
+    date: 2026-12-24
+    lang: zh
+  - outlet: "Commercial Times (工商時報)"
+    title: "外籍看護失蹤 遞補等待期擬取消"
+    url: "https://www.ctee.com.tw/news/20261224700106-430104"
+    date: 2026-12-24
+    lang: zh
 official:
   - agency: "Ministry of Labor"
     title: "申請聘僱後相關問答 (FAQ for employers after hiring)"
     url: "https://www.mol.gov.tw/media/3nwaeh4v/%E8%81%98%E5%83%B1%E5%BE%8C%E7%9B%B8%E9%97%9C%E5%95%8F%E7%AD%94.pdf?mediaDL=true"
     accessed: 2026-12-17
     note: "Chinese only. The ministry's FAQ for household employers, including the current waiting periods before a replacement care worker can be requested."
+  - agency: "Ministry of Labor"
+    title: "就服法第58條修正今生效 大幅縮短移工失聯遞補等待期"
+    url: "https://www.mol.gov.tw/1607/1632/1633/59917/"
+    accessed: 2026-12-28
+    note: "Chinese only. 2023 notice explaining Article 58 of the Employment Service Act, which sets the one-month wait before a household can ask for a replacement carer."
 related:
   - hire-first-employee-in-taiwan
 ---
 
-Taiwan's Ministry of Labor plans to put forward a legal change in mid-January 2027 that would let households replace a departing migrant care worker without first waiting 30 days. Labour Minister Hung Sun-han (洪申翰) first promised help for household employers on 14 December 2026 and gave the January timetable three days later, ahead of separate rallies by care workers and employers at Taipei Main Station on 20 December.
+Taiwan's Ministry of Labor plans to put forward a change to the Employment Service Act in January 2027 that would let households replace a departing migrant care worker without first waiting a month. Labour Minister Hung Sun-han (洪申翰) first promised help for household employers on 14 December 2026, gave the January timetable three days later, and named the article to be changed on 23 December.
 
 ## What was announced
 
-Hung spoke at the ministry's 2026 National Talent Development Awards. He set out three directions, according to the Liberty Times and CNA:
-
-1. **Shorter gaps in care.** When a care worker goes missing, or transfers and is not taken on by a new employer, the household now waits before it can apply for a replacement. On 17 December Hung said the ministry would table an amendment in mid-January to remove this 30-day wait for household employers, CNA and UDN reported.
-2. **More support for household employers.** Larger subsidies, including for care workers' skills training.
-3. **Less paperwork.** Fewer administrative duties for families who employ a carer.
-
-According to UDN, Hung also said the ministry would merge paperwork to shorten the roughly one-month wait for a replacement when a pregnant care worker's contract ends by mutual agreement.
-
-The ministry will also work with the Ministry of Health and Welfare on substitute care for families looking after someone who is seriously ill.
-
-Under the ministry's current FAQ, a household can apply for a replacement care worker one month after reporting a missing worker to the immigration agency and police, and must apply within the following six months. For a domestic helper the wait is three months.
+1. **No wait for a replacement.** Under Article 58 of the Employment Service Act, a household whose carer goes missing, or moves to another employer by agreement, must wait one month before applying for a replacement, according to the ministry. Hung said the draft amendment would remove this wait and go forward in January, CNA, the Commercial Times and PTS reported.
+2. **More support and less paperwork.** Larger subsidies, including for carers' skills training, and fewer administrative duties for household employers, according to the Liberty Times and CNA. UDN reported the ministry would also merge paperwork to shorten the wait when a pregnant carer's contract ends by agreement.
+3. **A second carer for more households.** Today a household may employ two live-in carers only if the person cared for is in a vegetative state, or has a Barthel Index score of zero that is not expected to improve within six months, TVBS reported. The labour and health ministries are discussing extending this to other households with very heavy care needs; PTS and TVBS said a change could come as early as mid-January.
+4. **More long-term care help.** On 24 December Health Minister Shih Chung-liang said households with a migrant carer could get more home-care services and higher amounts from the long-term care system, CNA reported. The two ministries plan to announce details together.
 
 ## Who is affected
 
-Households that employ a migrant care worker at home, and the care workers themselves, who are foreign nationals living in Taiwan. CNA, citing ministry data, counts 216,193 live-in care workers and 8,717 domestic helpers at the end of October. Nothing changes yet: the ministry has not published a draft, and the 30-day wait still applies until a change is passed and takes effect.
+Households that employ a migrant care worker at home, and the care workers themselves, who are foreign nationals living in Taiwan. CNA, citing ministry data, counts 216,193 live-in care workers and 8,717 domestic helpers at the end of October. Nothing changes yet: no draft has been published, and the one-month wait still applies until a change is passed and takes effect.
 
 ## What each side says
 
 | | Care workers: SBIPT union | Employers: International Association of Family and Employers with Disabilities |
 | --- | --- | --- |
 | Main demand | Higher pay and legally guaranteed days off | Affordable, uninterrupted care |
-| Details | A fixed number of days off a month, each 24 hours long; pay reviewed regularly against living costs | Costs are rising; government long-term care is not enough; review the migrant worker and long-term care systems |
+| Details | A fixed number of 24-hour days off a month; pay reviewed regularly against living costs | Costs are rising; government long-term care is not enough |
 
-SBIPT, a union of Indonesian care workers known in Chinese as 台灣照顧勞動產業工會, says the basic monthly pay for home care workers has been NT$20,000 since August 2022. Live-in carers are not covered by the Labor Standards Act, so the national minimum wage, NT$29,500 and rising to NT$30,900 on 1 January 2027, does not apply to them. Asked about pay and days off on 17 December, Hung said the ministry would weigh public opinion and assess the demands carefully, but he made no commitment, CNA reported.
-
-## The 20 December rallies
-
-The two groups met on opposite sides of Taipei Main Station on Sunday 20 December, each 100 to 200 strong, CNA reported. Care workers added calls for a standing pay-review platform; employers opposed across-the-board rises and petitioned the Executive Yuan, PTS reported. Both asked for substitute carers when a worker takes time off. The ministry repeated its January plan and made no new promise on pay or days off.
+Basic monthly pay for home care workers has been NT$20,000 since August 2022. Live-in carers are not covered by the Labor Standards Act, so the minimum wage, rising to NT$30,900 on 1 January 2027, does not apply to them. Both groups held rallies at Taipei Main Station on 20 December, each 100 to 200 strong, CNA reported. Hung said the ministry would assess the pay and leave demands carefully but made no commitment, and on 24 December he said bringing carers under the Labor Standards Act was difficult for now, PTS reported.
 
 ## What we don't know yet
 
-- Which law or regulation the mid-January amendment will change. Neither CNA nor UDN named one, and no draft has been published.
-- Whether removing the wait will cover both missing workers and transfers, or only some cases.
-- Whether pay or days off for home care workers will be part of the package.
-- When any change would take effect. We will update this story when the ministry publishes its draft.
+- The text of the Article 58 amendment. No draft has been published, and it would still need to pass the Legislative Yuan.
+- Whether the change covers every case, such as missing workers, transfers and contracts ended by agreement.
+- Which households would qualify for a second carer, and from when.
+- When any change would take effect. We will update this story when the ministries publish details.
 
 **Updated 2026-12-18:** Added the minister's 17 December timetable: an amendment in mid-January 2027 to end the 30-day wait for household employers.
 
 **Updated 2026-12-22:** Added the 20 December rallies and the ministry's response.
+
+**Updated 2026-12-28:** Added that the change will amend Article 58 of the Employment Service Act, and the ministries' talks on a second carer and more long-term care help.
