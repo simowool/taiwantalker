@@ -32,6 +32,7 @@ sources:
     accessed: 2026-12-24
     note: "Dated 7 December 2022. Foreign newborns with resident documents are enrolled in NHI from the date of birth."
 related:
+  - taiwan-naturalisation-keep-original-nationality
   - baby-born-in-taiwan-to-foreign-parents-arc-nhi
   - bring-dog-or-cat-to-taiwan-quarantine-rules
   - can-my-child-go-to-public-school-in-taiwan

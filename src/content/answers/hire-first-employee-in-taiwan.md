@@ -42,6 +42,7 @@ sources:
     accessed: 2026-12-09
     note: "Chinese only. Published 12 December 2025, updated 22 May 2026. Foreign professionals join the new pension system from 1 January 2026."
 related:
+  - taiwan-minimum-wage-2027-does-it-apply-to-foreigners
   - taiwan-annual-leave-how-many-days
   - taiwan-labour-pension-for-foreigners-take-it-when-leaving
   - taiwan-work-permit-how-employer-applies

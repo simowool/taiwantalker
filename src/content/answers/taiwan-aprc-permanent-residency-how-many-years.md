@@ -33,6 +33,7 @@ sources:
     accessed: 2026-12-21
     note: "Chinese-only press release, 24 September 2026. Monthly minimum wage NT$29,500 rises to NT$30,900 from 1 January 2027, subject to Executive Yuan approval."
 related:
+  - taiwan-naturalisation-keep-original-nationality
   - renew-taiwan-gold-card-before-it-expires
   - bring-spouse-and-children-to-taiwan-can-they-work
   - can-i-start-a-business-on-a-taiwan-gold-card

@@ -5,7 +5,7 @@ description: "No. A foreigner can be a limited company's only shareholder and di
 seoTitle: "Do I need a Taiwanese director to open a Taiwan company?"
 category: company
 published: 2026-12-08
-lastVerified: 2026-12-08
+lastVerified: 2026-12-27
 live: true
 sources:
   - agency: "Ministry of Economic Affairs (law database)"
