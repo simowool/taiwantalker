@@ -43,6 +43,7 @@ sources:
     accessed: 2026-12-25
     note: "Chinese only. Press release of 18 December 2026: Constitution Day 2026 and Founding Day 2027 are paid holidays; double pay if worked."
 related:
+  - taiwan-minimum-wage-2027-does-it-apply-to-foreigners
   - hire-first-employee-in-taiwan
   - taiwan-labour-pension-for-foreigners-take-it-when-leaving
   - taiwan-work-permit-how-employer-applies
