@@ -1,10 +1,10 @@
 ---
 question: "How do I hire my first employee in Taiwan?"
-shortAnswer: "Register your company as an insured unit with the Bureau of Labor Insurance, then enrol the new hire on their first day of work, probation included. Even one employee must have employment insurance and occupational accident insurance, plus National Health Insurance through you, and you pay at least 6% of their monthly wage into a labour pension account. Pay at least the minimum wage, which is set to rise to NT$30,900 a month or NT$205 an hour on 1 January 2027, pending Executive Yuan approval."
+shortAnswer: "Register your company as an insured unit with the Bureau of Labor Insurance, then enrol the new hire on their first day of work, probation included. Even one employee must have employment insurance and occupational accident insurance, plus National Health Insurance through you, and you pay at least 6% of their monthly wage into a labour pension account. Pay at least the minimum wage, which rises to NT$30,900 a month or NT$205 an hour on 1 January 2027, as approved by the Executive Yuan."
 description: "Register with the Bureau of Labor Insurance, enrol your hire from day one, pay at least 6% into their pension and meet the minimum wage."
 category: company
 published: 2026-12-09
-lastVerified: 2026-12-09
+lastVerified: 2026-12-29
 live: true
 sources:
   - agency: "Ministry of Labor"
@@ -41,6 +41,11 @@ sources:
     url: "https://www.mol.gov.tw/1607/28690/2282/2302/2316/86977/"
     accessed: 2026-12-09
     note: "Chinese only. Published 12 December 2025, updated 22 May 2026. Foreign professionals join the new pension system from 1 January 2026."
+  - agency: "Executive Yuan"
+    title: "最低工資，連11年調升 (Minimum wage rises for the 11th year)"
+    url: "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/f64a5c43-ba27-48fe-8827-150818b8b1b7"
+    accessed: 2026-12-29
+    note: "Chinese only. Policy page of 14 October 2026: the Executive Yuan approved NT$30,900 a month and NT$205 an hour from 1 January 2027."
 related:
   - taiwan-minimum-wage-2027-does-it-apply-to-foreigners
   - taiwan-annual-leave-how-many-days
@@ -63,7 +68,7 @@ Your first hire turns your company into an employer with insurance, pension and 
 | Labour insurance | Optional with one worker | Must enrol once you have five or more workers [2] |
 | National Health Insurance | Yes | The employee is enrolled from their first day of employment [5] |
 | Labour pension | Yes, if covered by the new system | Employer pays at least 6% of monthly salary into the employee's account [6] |
-| Minimum wage | Yes | NT$29,500 a month or NT$196 an hour now; NT$30,900 or NT$205 proposed from 1 January 2027, pending Executive Yuan approval [1] |
+| Minimum wage | Yes | NT$29,500 a month or NT$196 an hour until 31 December 2026; NT$30,900 or NT$205 from 1 January 2027, approved by the Executive Yuan [1][8] |
 
 ## Step by step
 
@@ -90,12 +95,12 @@ Hiring yourself is a separate question. Read [Can I start a business on a Taiwan
 
 - **Waiting until probation ends.** Probation doesn't delay enrolment [2][3].
 - **Assuming one employee is too few.** Even one worker must have employment and occupational accident insurance [2][3]. Not enrolling them can cost NT$20,000 to NT$100,000, and the violation is made public [3].
-- **Budgeting with the 2026 minimum wage.** It is set to rise to NT$30,900 a month on 1 January 2027, once the Executive Yuan approves it [1].
+- **Budgeting with the 2026 minimum wage.** It rises to NT$30,900 a month on 1 January 2027; the Executive Yuan has approved it [1][8].
 - **Leaving a foreign professional out of the pension.** Since 2026 they are in the new system without permanent residency [7].
 
 ## What we could not confirm
 
-- **Final approval of the 2027 minimum wage.** The Ministry of Labor's press release says the committee's decision goes to the Executive Yuan for approval [1]. We could not open an official page confirming that approval.
+- **The formal 2027 minimum wage announcement.** The Ministry of Labor's September press release still says the decision goes to the Executive Yuan for approval [1]; the Executive Yuan's own page confirms it was approved [8]. We did not find the Ministry's formal announcement with its document number.
 - **Employers with two to four workers.** The BLI page sets out the rules for one worker and for five or more [2]. It doesn't state separately whether labour insurance is optional for two to four.
 - **Premium amounts.** None of these sources gives the insurance premium rates or how the cost is split between you and your employee. Ask the BLI and NHIA, or an accountant who runs payroll, before you set a salary.
 - **Work permits for foreign hires,** including salary thresholds. These are outside this answer.
