@@ -25,7 +25,7 @@ sources:
     note: "Chinese only. Published 12 November 2026, updated 4 December 2026. Start date 1 January 2027, transition rules, weeks 1–8 compulsory, wages and subsidies, miscarriage leave, self-employed not covered."
   - agency: "Ministry of Labor"
     title: "立法院三讀通過《性別工作平等法》部分條文修正案，以營造更為友善育兒環境"
-    url: "https://www.mol.gov.tw/1607/1632/1633/47903/"
+    url: "https://www.mol.gov.tw/1607/1632/1640/47903/"
     accessed: 2026-12-28
     note: "Chinese only. Press release of 28 December 2021: prenatal checkup leave raised to 7 days; wages paid by the employer, days beyond 5 reimbursed by the government."
   - agency: "Ministry of Labor"
