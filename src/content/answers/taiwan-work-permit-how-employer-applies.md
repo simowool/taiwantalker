@@ -33,6 +33,7 @@ sources:
     accessed: 2026-12-18
     note: "Chinese only. Press release of 13 June 2019: pay the review fee first, 30-day deadline to fix missing documents, document verification for 25 countries."
 related:
+  - lost-job-in-taiwan-how-long-can-i-stay-on-arc
   - taiwan-visa-free-stay-how-long-can-i-extend
   - hire-first-employee-in-taiwan
   - how-to-apply-for-taiwan-gold-card-step-by-step
