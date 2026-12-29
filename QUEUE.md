@@ -40,8 +40,8 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] taiwan-minimum-wage-2027-does-it-apply-to-foreigners — What is Taiwan's minimum wage in 2027, and does it apply to foreign workers? (company) — added by writer (queue empty): Minimum Wage Act; MOL 2027 minimum wage announcement; LSA coverage of household workers
 - [x] taiwan-maternity-paternity-leave-how-many-weeks — How much maternity and paternity leave do I get in Taiwan, and is it paid? (family) — added by writer (queue empty): Labor Standards Act art. 50; Act of Gender Equality in Employment art. 15; MOL pages
 - [x] lost-job-in-taiwan-how-long-can-i-stay-on-arc — I lost my job in Taiwan: how long can I stay on my ARC, and can I look for a new one? (visa) — added by writer (queue empty): Act for the Recruitment and Employment of Foreign Professionals (job-seeking extension); NIA pages on ARC after employment ends; Employment Service Act
-
 - [x] taiwan-severance-pay-how-much-if-laid-off — How much severance pay do I get if I am laid off in Taiwan, and does it apply to foreigners? (company) — added by writer (queue empty): Labor Standards Act art. 11, 16, 17, 18; Labor Pension Act art. 12; MOL pages
+
 ## When the queue is empty
 
 Find one new question that real people ask repeatedly (Reddit r/taiwan, r/TaiwanGoldCard, Google autocomplete on "taiwan foreigner …"). It must have at least one official English or Chinese source and must not duplicate an existing answer. Add it here as `[x]` with its slug, then write it.

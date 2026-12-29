@@ -39,6 +39,7 @@ sources:
     accessed: 2026-12-28
     note: "Gold Card holders: apply within 3 months before expiry, 6 + 6 months, NT$1,000 fee, online or at an NIA service centre."
 related:
+  - taiwan-severance-pay-how-much-if-laid-off
   - taiwan-work-permit-how-employer-applies
   - renew-taiwan-gold-card-before-it-expires
   - taiwan-arc-change-of-address-notify-immigration
