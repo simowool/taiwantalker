@@ -4,7 +4,7 @@ shortAnswer: "Your employer applies to the Ministry of Labor for you; you can't 
 description: "Your employer applies to the Ministry of Labor. What you and the company must qualify for, the NT$47,971 salary floor, timing and who is exempt."
 category: visa
 published: 2026-12-18
-lastVerified: 2026-12-18
+lastVerified: 2026-12-28
 live: false
 sources:
   - agency: "Ministry of Labor (law text published by the Ministry of Justice)"
