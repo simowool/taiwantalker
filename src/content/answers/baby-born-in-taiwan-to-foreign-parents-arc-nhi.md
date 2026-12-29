@@ -39,6 +39,7 @@ sources:
     accessed: 2026-12-24
     note: "Article 6: a child born in Taiwan applies through a parent or guardian. Article 8: extensions within 30 days before expiry."
 related:
+  - taiwan-maternity-paternity-leave-how-many-weeks
   - bring-spouse-and-children-to-taiwan-can-they-work
   - when-can-i-join-nhi-taiwan-six-month-wait
   - can-my-child-go-to-public-school-in-taiwan

@@ -4,14 +4,14 @@ shortAnswer: "Yes. A foreign child with a valid ARC or other resident permit can
 description: "Yes. With an ARC or other resident permit, apply directly to a public school near home. Documents, grade placement, fees and bilingual programmes."
 category: family
 published: 2026-12-20
-lastVerified: 2026-12-20
+lastVerified: 2026-12-28
 live: true
 sources:
   - agency: "Ministry of Education"
     title: "Regulations Regarding International Students Undertaking Studies in Taiwan"
     url: "https://edu.law.moe.gov.tw/EngLawContent.aspx?lan=E&id=20484"
     accessed: 2026-12-20
-    note: "Article 20 (children with resident status), Article 11 (when you can start) and Article 21 (fees). Latest amendment listed: 19 September 2024."
+    note: "Article 20 (children with resident status), Article 11 (when you can start) and Article 21 (fees). Last amended 19 September 2025 (the English page header shows this date; its amendment history lists only up to 19 September 2024)."
   - agency: "Taiwan Employment Gold Card Office, National Development Council"
     title: "Guide to Taiwan: Education"
     url: "https://goldcard.nat.gov.tw/en/guide-to-taiwan/education/"

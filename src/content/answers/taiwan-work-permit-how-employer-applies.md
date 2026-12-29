@@ -4,7 +4,7 @@ shortAnswer: "Your employer applies to the Ministry of Labor for you; you can't 
 description: "Your employer applies to the Ministry of Labor. What you and the company must qualify for, the NT$47,971 salary floor, timing and who is exempt."
 category: visa
 published: 2026-12-18
-lastVerified: 2026-12-18
+lastVerified: 2026-12-28
 live: false
 sources:
   - agency: "Ministry of Labor (law text published by the Ministry of Justice)"
@@ -33,6 +33,7 @@ sources:
     accessed: 2026-12-18
     note: "Chinese only. Press release of 13 June 2019: pay the review fee first, 30-day deadline to fix missing documents, document verification for 25 countries."
 related:
+  - lost-job-in-taiwan-how-long-can-i-stay-on-arc
   - taiwan-visa-free-stay-how-long-can-i-extend
   - hire-first-employee-in-taiwan
   - how-to-apply-for-taiwan-gold-card-step-by-step
