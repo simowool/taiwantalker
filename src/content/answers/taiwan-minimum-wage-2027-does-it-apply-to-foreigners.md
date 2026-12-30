@@ -39,6 +39,7 @@ sources:
     accessed: 2026-12-27
     note: "Chinese only. 2027 rates, labour insurance lowest grade NT$30,900, and higher minimum fines for large employers."
 related:
+  - taiwan-overtime-pay-rates-and-limits
   - hire-first-employee-in-taiwan
   - taiwan-annual-leave-how-many-days
   - taiwan-student-arc-part-time-work-permit
