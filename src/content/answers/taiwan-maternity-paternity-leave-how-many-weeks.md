@@ -34,6 +34,7 @@ sources:
     accessed: 2026-12-28
     note: "Chinese only. Updated 31 August 2023, so it still shows the 7-day rule. Full pay; birth leave taken within a 15-day period around the delivery date."
 related:
+  - taiwan-sick-leave-how-many-days-paid
   - baby-born-in-taiwan-to-foreign-parents-arc-nhi
   - taiwan-annual-leave-how-many-days
   - bring-spouse-and-children-to-taiwan-can-they-work
