@@ -14,7 +14,7 @@ sources:
     note: "Chinese official text, last amended 30 September 2026. Articles 4, 5, 7, 9, 9-1 and 10; Article 9-1 in force from 1 January 2026."
   - agency: "Ministry of Labor"
     title: "Regulations of Leave-Taking by Workers, English translation"
-    url: "https://laws.mol.gov.tw/Eng/PrintFLAWDAT0202.aspx?id=FL014935"
+    url: "https://laws.mol.gov.tw/Eng/FLAWDAT0202.aspx?id=FL014935"
     accessed: 2026-12-29
     note: "Official English translation of the 1 May 2023 version. Correct on the 30-day and half-pay rules, but it does not yet include Article 9-1 or the 2026 changes."
   - agency: "Ministry of Labor"
@@ -57,7 +57,7 @@ If labour insurance sickness benefit you receive comes to less than half your wa
 
 1. **Tell your employer before the leave,** in person, orally or in writing, with the reason and the number of days [1].
 2. **If it is sudden,** someone else can make the request for you [1].
-3. **Hand in proof if asked.** Your employer can ask for documents [1]. The Ministry of Labor accepts a certificate from a clinic or doctor, and also an outpatient receipt or a medicine bag; once you provide it, the leave must be granted [3].
+3. **Hand in proof if asked.** Your employer can ask for documents [1]. The Ministry of Labor accepts a certificate from a clinic or doctor, and also an outpatient receipt or a prescription slip; once you provide it, the leave must be granted [3].
 4. **Ask about half-days or hours if you need them.** Sick leave counts in days, but you and your employer can agree to count it in hours or half-days [3].
 5. **Check your payslip.** The days within the 30-day limit are paid at half your wage [1].
 
@@ -84,7 +84,7 @@ If you are still ill after the limits, you can use personal leave or annual leav
 - **Reading the English translation as current.** The Ministry's English version dates from 2023 and lacks the 2026 protection rules [2]; the Chinese text is the law in force [1].
 - **Assuming sick days are fully paid.** The legal minimum is half pay for up to 30 days a year [1]; full pay only comes from your contract.
 - **Losing the whole attendance bonus for one sick day.** Deductions must be proportional to the days taken [1].
-- **Thinking only a doctor's certificate counts.** A receipt or medicine bag also works [3].
+- **Thinking only a doctor's certificate counts.** A receipt or prescription slip also works [3].
 - **Counting period days as sick days from the start.** The first 3 menstrual days a year sit outside your sick leave [4].
 
 ## What we could not confirm
