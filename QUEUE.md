@@ -42,6 +42,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] lost-job-in-taiwan-how-long-can-i-stay-on-arc — I lost my job in Taiwan: how long can I stay on my ARC, and can I look for a new one? (visa) — added by writer (queue empty): Act for the Recruitment and Employment of Foreign Professionals (job-seeking extension); NIA pages on ARC after employment ends; Employment Service Act
 - [x] taiwan-severance-pay-how-much-if-laid-off — How much severance pay do I get if I am laid off in Taiwan, and does it apply to foreigners? (company) — added by writer (queue empty): Labor Standards Act art. 11, 16, 17, 18; Labor Pension Act art. 12; MOL pages
 - [x] taiwan-sick-leave-how-many-days-paid — How many sick days do I get in Taiwan, and are they paid? (company) — added by writer (queue empty): Regulations of Leave-Taking of Workers art. 4 and 9 (2025 amendment); Act of Gender Equality in Employment art. 14; MOL pages
+- [x] taiwan-overtime-pay-rates-and-limits — How is overtime paid in Taiwan, and how many overtime hours are allowed? (company) — added by writer (queue empty): Labor Standards Act art. 24, 32, 39, 40; MOL overtime pages
 
 ## When the queue is empty
 
