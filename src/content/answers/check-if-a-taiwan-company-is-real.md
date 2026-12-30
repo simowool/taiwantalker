@@ -4,14 +4,14 @@ shortAnswer: "Ask for the company's unified business number (統一編號) and i
 description: "Look up the company's unified business number on the Ministry of Economic Affairs register and the eTax lookup, then check that every detail matches."
 category: company
 published: 2026-12-10
-lastVerified: 2026-12-10
+lastVerified: 2026-12-29
 live: true
 sources:
   - agency: "Ministry of Economic Affairs (law database)"
     title: "Company Act"
     url: "https://law.moea.gov.tw/EngLawContent.aspx?id=10484"
     accessed: 2026-12-10
-    note: "Official English translation, last amended 29 December 2021. Articles 19 and 393."
+    note: "Official English translation of the 29 December 2021 version. Articles 19 and 393. The Act was amended again on 26 December 2025 (new Article 387-1 only); this translation does not show that change, and Articles 19 and 393 are unchanged [6]."
   - agency: "Ministry of Economic Affairs (law database)"
     title: "Business Registration Act"
     url: "https://law.moea.gov.tw/EngLawContent.aspx?id=10716"
@@ -32,6 +32,11 @@ sources:
     url: "https://gcis.nat.gov.tw/F/t80062"
     accessed: 2026-12-10
     note: "Chinese only. Describes the registration search: by company name, unified business number, address, or director and supervisor names."
+  - agency: "Ministry of Justice (Laws & Regulations Database)"
+    title: "公司法 修正 (Company Act amendment, promulgated 26 December 2025)"
+    url: "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=195816"
+    accessed: 2026-12-29
+    note: "Chinese only. Amends Article 449 and adds Article 387-1 (labour rights training for newly registered companies, in force six months after promulgation). Articles 19 and 393 are not affected."
 related:
   - how-to-open-a-company-in-taiwan-as-a-foreigner
   - taiwan-company-do-i-need-a-local-partner-or-director
@@ -47,7 +52,7 @@ Every Taiwan company is on a public register that anyone can search for free, in
 | findbiz.nat.gov.tw (company and business registration search) | Ministry of Economic Affairs | Name, unified business number, registration status, capital, representative, address, business scope, registration date, last change, branches and factories [3] |
 | eTax portal, public tax registration lookup (稅籍登記資料公示查詢) | Ministry of Finance | The business's tax registration details, searched by unified business number or business name [4] |
 
-The law makes these details public. For a company, anyone may inspect its name, business scope, location, directors and supervisors with their shareholdings, manager's name and capital, and anyone may view them on the authority's website [1]. The articles of incorporation are public only if the company agrees [1].
+The law makes these details public. For a company, anyone may inspect its name, business scope, location, directors and supervisors with their shareholdings, manager's name and capital, and anyone may view them on the authority's website [1]. The December 2025 amendment to the Company Act did not change these rules [6]. The articles of incorporation are public only if the company agrees [1].
 
 ## Step by step
 
