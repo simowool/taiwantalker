@@ -43,6 +43,7 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] taiwan-severance-pay-how-much-if-laid-off — How much severance pay do I get if I am laid off in Taiwan, and does it apply to foreigners? (company) — added by writer (queue empty): Labor Standards Act art. 11, 16, 17, 18; Labor Pension Act art. 12; MOL pages
 - [x] taiwan-sick-leave-how-many-days-paid — How many sick days do I get in Taiwan, and are they paid? (company) — added by writer (queue empty): Regulations of Leave-Taking of Workers art. 4 and 9 (2025 amendment); Act of Gender Equality in Employment art. 14; MOL pages
 - [x] taiwan-overtime-pay-rates-and-limits — How is overtime paid in Taiwan, and how many overtime hours are allowed? (company) — added by writer (queue empty): Labor Standards Act art. 24, 32, 39, 40; MOL overtime pages
+- [x] taiwan-public-holidays-2027-dates — What are Taiwan's public holidays in 2027, and which days off do I get? (life) — added by writer (queue empty): DGPA 2027 (民國116年) government office calendar; Implementation Rules on Memorial Days and Holidays; MOL statutory holiday page
 
 ## When the queue is empty
 
