@@ -39,6 +39,7 @@ sources:
     accessed: 2026-12-30
     note: "Chinese only. Published 14 September 2018, updated 3 November 2021. Monthly pay ÷ 30 ÷ 8 gives the hourly wage; NT$36,000 example."
 related:
+  - taiwan-public-holidays-2027-dates
   - taiwan-annual-leave-how-many-days
   - taiwan-minimum-wage-2027-does-it-apply-to-foreigners
   - taiwan-sick-leave-how-many-days-paid
