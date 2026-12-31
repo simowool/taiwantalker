@@ -4,9 +4,10 @@ summary: "Taiwan's minimum wage rises to NT$30,900 a month and NT$205 an hour on
 description: "Taiwan's minimum wage rises to NT$30,900 on 1 Jan 2027, with higher labour insurance and NHI costs. What changes for foreign staff and who is left out."
 seoTitle: "Taiwan 1 Jan 2027: minimum wage and insurance changes"
 category: company
-stage: announced
+stage: in-force
 effective: 2027-01-01
 published: 2026-12-26
+updated: 2027-01-01
 figure:
   value: "NT$30,900"
   label: "monthly minimum wage from 1 January 2027"
@@ -37,6 +38,11 @@ reports:
     url: "https://newtalk.tw/news/view/2026-12-23/1077702"
     date: 2026-12-23
     lang: zh
+  - outlet: "Central News Agency (中央社)"
+    title: "元旦新制加強型流感疫苗擴大接種 調整健保投保金額下限"
+    url: "https://www.cna.com.tw/news/ahel/202612280153.aspx"
+    date: 2026-12-28
+    lang: zh
 official:
   - agency: "Ministry of Labor"
     title: "2027年勞動新制上路，持續守護勞工！"
@@ -59,7 +65,7 @@ related:
   - taiwan-labour-pension-for-foreigners-take-it-when-leaving
 ---
 
-Several pay and insurance rules change on 1 January 2027, and most apply to foreign employees exactly as they do to Taiwanese ones. The Ministry of Labor set out the full list on 23 December.
+Several pay and insurance rules changed on 1 January 2027, and most apply to foreign employees exactly as they do to Taiwanese ones. The Ministry of Labor set out the full list on 23 December.
 
 ## What changes
 
@@ -72,7 +78,7 @@ Several pay and insurance rules change on 1 January 2027, and most apply to fore
 | Lowest labour insurance grade | NT$29,500 | NT$30,900 |
 
 - **Labour insurance.** Employees pay 20% of the premium, employers 70% and the government 10%. The NT$30,300 grade disappears, and the Bureau of Labor Insurance will move anyone on NT$29,500 or NT$30,300 up to NT$30,900 without the employer having to file, the ministry said.
-- **National Health Insurance.** The lowest insured amount follows the wage up to NT$30,900. Storm Media calculated that an employee on that amount with no dependants will pay NT$479 a month, up from NT$458.
+- **National Health Insurance.** The lowest insured amount follows the wage up to NT$30,900. The Ministry of Health and Welfare said on 28 December that an employee on that amount with no dependants will pay NT$479 a month, up from NT$458, and that about 7.89 million people are affected, CNA reported.
 - **Tax for short-stay staff.** Foreigners who are not yet tax residents have 18% of their salary withheld, or 6% if monthly pay is no more than 1.5 times the minimum wage, according to the tax administration. With the new wage, that limit works out at NT$46,350 a month. See our answer on [the 18% withholding and getting it back](/answers/taiwan-18-percent-withholding-refund).
 - **Leave for new parents.** Under the amended gender equality in employment law, maternity leave grows from eight to 14 weeks, and leave for partners to attend check-ups and the birth grows from seven to 14 days. Employers pay the extra days and can claim the full cost back from the ministry. Unpaid parental leave can be taken until a child turns nine.
 
@@ -89,5 +95,7 @@ Employers must raise pay from 1 January without being asked. Paying less than th
 ## What we don't know yet
 
 - **Who gets the parental leave changes.** The ministry's notice does not say how the new leave rules apply to household workers, who are outside the Labour Standards Act.
-- **Exact NHI figures.** We did not find the health insurance administration's 2027 premium table; the NHI figures above are press calculations.
+- **The full NHI premium table.** The health ministry has confirmed the new lowest amount and the NT$479 example, but we did not find the health insurance administration's complete 2027 table.
 - **Your own deductions** depend on your insured grade, any dependants and whether you are in employment insurance; check your January payslip against the tables when the bureaus publish them.
+
+**Updated 2027-01-01:** The changes are now in force. Added the health ministry's confirmation of the new NHI minimum premium.
