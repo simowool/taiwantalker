@@ -10,12 +10,12 @@ live: true
 sources:
   - agency: "Executive Yuan (Directorate-General of Personnel Administration)"
     title: "院授人培字第1153026132號: 中華民國116年（西元2027年）政府行政機關辦公日曆表 (Cover letter for the 2027 government office calendar)"
-    url: "https://cfjh.chc.edu.tw/storage/074518/posts/2211/files/376470000A_1150203168_ATTACH1.pdf"
+    url: "https://hlps.chc.edu.tw/storage/074656/posts/736/files/1150201243_ATTACH1.pdf"
     accessed: 2026-12-30
     note: "Chinese only. Executive Yuan letter of 21 May 2026, as forwarded by Changhua County to its schools: 121 days off, Lunar New Year 4–10 February, and each substitute day off. The DGPA site (dgpa.gov.tw) blocks automated access, so we used this copy."
   - agency: "Executive Yuan (Directorate-General of Personnel Administration)"
     title: "中華民國116年（西元2027年）政府行政機關辦公日曆表 (2027 government office calendar)"
-    url: "https://hlps.chc.edu.tw/storage/074656/posts/736/files/1150203168_ATTACH2.pdf"
+    url: "https://hcjh.chc.edu.tw/storage/074535/posts/1120/files/376470000A_1150203168_ATTACH2.pdf"
     accessed: 2026-12-30
     note: "Chinese only. The calendar itself, attached to the same letter. Prints Qingming on 5 April, Dragon Boat Festival on 9 June and Mid-Autumn Festival on 15 September."
   - agency: "Ministry of Justice (Laws & Regulations Database)"
@@ -82,7 +82,6 @@ Indigenous workers can also take 3 days off during their own, their spouse's or 
 - **Forgetting the Lunar New Year starts on Thursday.** The holiday begins on 4 February, the day before New Year's Eve [1][3].
 - **Thinking Teachers' Day is a normal workday.** Since the 2025 law, 28 September is a day off [3][4].
 - **Accepting single pay for a worked holiday.** Holiday work is paid double [5].
-- **Mixing holidays with annual leave.** Holidays come on top of your [annual leave](/answers/taiwan-annual-leave-how-many-days) [4].
 
 ## What we could not confirm
 
