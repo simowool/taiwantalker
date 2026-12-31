@@ -43,6 +43,8 @@ sources:
     accessed: 2026-12-25
     note: "Chinese only. Press release of 18 December 2026: Constitution Day 2026 and Founding Day 2027 are paid holidays; double pay if worked."
 related:
+  - taiwan-public-holidays-2027-dates
+  - taiwan-overtime-pay-rates-and-limits
   - taiwan-sick-leave-how-many-days-paid
   - taiwan-severance-pay-how-much-if-laid-off
   - taiwan-maternity-paternity-leave-how-many-weeks
