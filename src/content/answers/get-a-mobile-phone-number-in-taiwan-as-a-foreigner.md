@@ -5,7 +5,7 @@ description: "Bring two original IDs, such as passport and ARC, to a telecom sto
 seoTitle: "How to get a mobile phone number in Taiwan as a foreigner"
 category: life
 published: 2026-12-20
-lastVerified: 2026-12-20
+lastVerified: 2026-12-30
 live: true
 sources:
   - agency: "National Communications Commission"
