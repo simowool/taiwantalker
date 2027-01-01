@@ -5,7 +5,7 @@ description: "No. NHI suspension ended on 23 December 2024: resident certificate
 seoTitle: "Leaving Taiwan: can you suspend your NHI?"
 category: health
 published: 2026-12-07
-lastVerified: 2026-12-07
+lastVerified: 2026-12-31
 live: true
 sources:
   - agency: "National Health Insurance Administration, Ministry of Health and Welfare"
