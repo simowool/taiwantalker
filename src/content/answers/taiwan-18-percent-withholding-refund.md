@@ -5,7 +5,7 @@ description: "Until you reach 183 days in a year, salary is withheld at 18%. Fil
 seoTitle: "Why 18% was taken from your Taiwan salary, and the refund"
 category: tax
 published: 2026-12-04
-lastVerified: 2026-12-04
+lastVerified: 2026-12-31
 live: true
 sources:
   - agency: "Ministry of Finance, Taxation Administration (eTax portal)"

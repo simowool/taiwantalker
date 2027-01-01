@@ -34,6 +34,7 @@ sources:
     accessed: 2026-12-06
     note: "Chinese only. 8 July 2024 notice, in force 15 July 2024: landlord's duty to deliver and keep the home fit to live in."
 related:
+  - taiwan-rent-tax-deduction-for-foreigners
   - bring-dog-or-cat-to-taiwan-quarantine-rules
   - taiwan-arc-change-of-address-notify-immigration
   - can-a-foreigner-buy-property-in-taiwan
