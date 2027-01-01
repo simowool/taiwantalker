@@ -88,7 +88,7 @@ HIV screening is no longer required [3]. Country exemptions go by the country th
 
 - **Tuberculosis or Hansen's disease:** you can stay in Taiwan for treatment and a retest, but only while your current stay is valid [4].
 - **Parasites or syphilis:** get treated, then submit a negative retest or a treatment certificate from a designated hospital with the original report [4].
-- **An X-ray marked "suspected":** take the report and film to a designated TB confirmation centre, or a respiratory clinic if your county has none [4].
+- **An X-ray marked "suspected":** take the report and film to a designated TB confirmation centre, or the chest clinic of a nearby hospital if your county or city has none [4].
 
 ## Common mistakes
 
@@ -100,7 +100,7 @@ HIV screening is no longer required [3]. Country exemptions go by the country th
 
 ## What we could not confirm
 
-- **Whether Gold Card holders themselves need a certificate.** The NIA exempts Gold Card holders' visa-exempt dependants [2], and the Gold Card document list names no health certificate, but it also asks for "other documents required for a resident visa" and ARC [7]. No page we opened says outright that the holder is exempt. Ask the Gold Card Office.
+- **Whether Gold Card holders themselves need a certificate.** The NIA exempts Gold Card holders' visa-exempt dependants [2], and the Gold Card document list names a health certificate only to exempt Hong Kong and Macao applicants, but it also asks for "other documents required for a resident visa" and ARC [7]. No page we opened says outright that the holder is exempt. Ask the Gold Card Office.
 - **Which jobs art. 46(1)(4) covers.** We could not open the Employment Service Act to confirm. The CDC publishes a separate certificate form for foreign teachers [5].
 - **The cost.** None of these sources gives a fee. Ask the hospital when you book.
 - **Rules for students.** The CDC has a separate student Q&A that we could not open.

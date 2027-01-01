@@ -49,7 +49,7 @@ Since the 2024 tax year, Taiwan has a special deduction for rent on the home you
 
 ## Who cannot claim it
 
-- **You, your spouse or a dependant you claim owns a house in Taiwan** during the rental period, or holds a right to use one through a surface right (地上權) [1][2]. An MOF ruling of 3 December 2024 (No. 11304656750) lists cases where a house you hold is not treated as owned [2][3][4].
+- **You, your spouse or a dependant you claim owns a house in Taiwan** during the rental period, or holds a right to use one through a surface right (地上權) [1][2]. An MOF ruling of 3 December 2024 (No. 11304656750) lists cases where a house you hold is not treated as owned [2][4].
 - **Your tax rate is 20% or higher** after the rent and long-term care deductions. This also applies if your or your spouse's separately taxed salary or other income falls at 20% or higher [1][2].
 - **You choose the 28% separate rate** for dividends [2][4].
 - **Your basic income under the alternative minimum tax is above the exemption.** For the 2025 tax year that was NT$7.5 million [2][4].
