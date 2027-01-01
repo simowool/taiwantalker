@@ -5,7 +5,7 @@ description: "Yes for most foreign professionals: your employer pays 6% into you
 seoTitle: "Taiwan labour pension for foreigners: can you take it with you?"
 category: company
 published: 2026-12-21
-lastVerified: 2026-12-21
+lastVerified: 2027-01-01
 live: true
 sources:
   - agency: "Ministry of Labor"
