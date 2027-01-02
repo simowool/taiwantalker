@@ -44,6 +44,7 @@ sources:
     accessed: 2026-12-25
     note: "Identity verification options for foreigners filing income tax online."
 related:
+  - taiwan-customs-duty-on-online-orders-and-parcels
   - how-to-file-taiwan-income-tax-return-as-a-foreigner
   - get-a-mobile-phone-number-in-taiwan-as-a-foreigner
   - taiwan-arc-change-of-address-notify-immigration
