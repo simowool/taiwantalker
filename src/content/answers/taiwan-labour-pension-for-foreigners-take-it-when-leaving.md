@@ -5,7 +5,7 @@ description: "Yes for most foreign professionals: your employer pays 6% into you
 seoTitle: "Taiwan labour pension for foreigners: can you take it with you?"
 category: company
 published: 2026-12-21
-lastVerified: 2026-12-21
+lastVerified: 2027-01-01
 live: true
 sources:
   - agency: "Ministry of Labor"
@@ -44,6 +44,7 @@ sources:
     accessed: 2026-12-21
     note: "Gold Card holders are covered; employer and voluntary contribution rates."
 related:
+  - taiwan-labour-insurance-for-foreigners
   - taiwan-annual-leave-how-many-days
   - hire-first-employee-in-taiwan
   - taiwan-work-permit-how-employer-applies

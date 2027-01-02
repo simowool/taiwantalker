@@ -34,6 +34,7 @@ sources:
     accessed: 2026-12-23
     note: "English. Updated 6 July 2026. Limits for contact lenses, masks and other personal medical devices."
 related:
+  - taiwan-customs-duty-on-online-orders-and-parcels
   - when-can-i-join-nhi-taiwan-six-month-wait
   - taiwan-nhi-monthly-premium-cost-for-foreigners
   - bring-dog-or-cat-to-taiwan-quarantine-rules

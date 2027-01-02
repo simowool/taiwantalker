@@ -5,7 +5,7 @@ description: "Microchip, rabies shot, permit 20 days ahead. No quarantine from r
 seoTitle: "Bringing a dog or cat to Taiwan: rules and quarantine"
 category: life
 published: 2026-12-22
-lastVerified: 2026-12-22
+lastVerified: 2027-01-01
 live: true
 sources:
   - agency: "Ministry of Agriculture (English text circulated by a Taiwan overseas mission, Ministry of Foreign Affairs)"

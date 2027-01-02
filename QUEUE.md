@@ -46,6 +46,8 @@ To change priorities, reorder or add lines here. Hints after the dash are starti
 - [x] taiwan-public-holidays-2027-dates — What are Taiwan's public holidays in 2027, and which days off do I get? (life) — added by writer (queue empty): DGPA 2027 (民國116年) government office calendar; Implementation Rules on Memorial Days and Holidays; MOL statutory holiday page
 - [x] taiwan-rent-tax-deduction-for-foreigners — Can I deduct my rent on my Taiwan income tax return as a foreigner, and how much? (tax) — added by writer (queue empty): Income Tax Act art. 17 (special deduction for housing rent); MOF eTax / National Taxation Bureau pages on rent deduction conditions and documents
 - [x] taiwan-arc-health-check-do-i-need-one — Do I need a health check for my Taiwan ARC or work permit? (health) — added by writer (queue empty): CDC residence health certificate items and Q&A; NIA ARC submission guidelines (exemptions); Regulations on health examinations of employed foreigners
+- [x] taiwan-labour-insurance-for-foreigners — Do foreigners get Labour Insurance in Taiwan, and what does it cost and cover? (company) — added by writer (queue empty): Labor Insurance Act art. 6 and 13; BLI contribution rates and insured salary grade table; Employment Insurance Act art. 5
+- [x] taiwan-customs-duty-on-online-orders-and-parcels — Do I pay customs duty or tax on online orders and parcels shipped to Taiwan? (life) — added by writer (queue empty): Customs Administration low-value import rules (NT$2,000, six times per half year); EZ WAY real-name authentication
 
 ## When the queue is empty
 

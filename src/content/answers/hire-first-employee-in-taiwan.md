@@ -47,6 +47,7 @@ sources:
     accessed: 2026-12-29
     note: "Chinese only. Policy page of 14 October 2026: the Executive Yuan approved NT$30,900 a month and NT$205 an hour from 1 January 2027."
 related:
+  - taiwan-labour-insurance-for-foreigners
   - taiwan-minimum-wage-2027-does-it-apply-to-foreigners
   - taiwan-annual-leave-how-many-days
   - taiwan-labour-pension-for-foreigners-take-it-when-leaving
