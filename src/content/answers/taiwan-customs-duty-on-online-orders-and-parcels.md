@@ -5,19 +5,19 @@ description: "No tax up to NT$2,000 a parcel, for six parcels each half-year. Wh
 seoTitle: "Customs duty on online orders shipped to Taiwan: NT$2,000 rule"
 category: life
 published: 2027-01-01
-lastVerified: 2027-01-01
+lastVerified: 2027-01-02
 live: true
 sources:
   - agency: "Ministry of Finance"
     title: "關稅法 (Customs Act)"
     url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350001"
     accessed: 2027-01-01
-    note: "Chinese only. Art. 49(2): goods under the limit the Ministry of Finance announces are duty-free, except frequent imports; art. 49(3) lets the Ministry define 'frequent'. Last amended 11 May 2022."
+    note: "Chinese only. Art. 49(2): goods within the limit the Ministry of Finance announces are duty-free, except frequent imports or goods the Ministry designates. Last amended 11 May 2022."
   - agency: "Ministry of Finance (Tax Portal)"
-    title: "網路購買國外貨物應注意事項 (Notes on buying foreign goods online)"
-    url: "https://www.etax.nat.gov.tw/etwmain/tax-info/network-transaction-taxtation-area/consumer/oversea-online-shopping-notice"
-    accessed: 2027-01-01
-    note: "Chinese only. Updated 11 September 2026. The NT$2,000 exemption, the six-times-a-half-year limit, excluded goods, how tax is collected on postal and courier parcels, and the real-name platform."
+    title: "網路交易課稅專區：相關法規 (Online transaction tax rules)"
+    url: "https://www.etax.nat.gov.tw/etwmain/tax-info/network-transaction-taxtation-area/regulation"
+    accessed: 2027-01-02
+    note: "Chinese only. Updated 14 September 2026. Courier and postal rules: the NT$2,000 exemption, more than six duty-free clearances a half-year as frequent imports, excluded goods, same-day postal aggregation, full-value tax above NT$2,000 on postal items, and the NT$50,000 simplified-declaration limit."
   - agency: "Taipei Customs, Customs Administration, Ministry of Finance"
     title: "International Parcel"
     url: "https://web.customs.gov.tw/etaipei/singlehtml/1342"
@@ -28,18 +28,23 @@ sources:
     url: "https://www.immigration.gov.tw/5385/12162/238449/240434/"
     accessed: 2027-01-01
     note: "Chinese only. Since 30 March 2021, foreigners with an ARC, on old or new-style numbers, can register on EZ WAY."
-  - agency: "Executive Yuan (release by the Customs Administration, Ministry of Finance)"
+  - agency: "Customs Administration, Ministry of Finance"
     title: "防冒名、護個資！EZ WAY APP 12月3日起擴大實施健保卡實體驗證措施 (EZ WAY expands NHI card verification from 3 December)"
-    url: "https://www.ey.gov.tw/Page/88F151FFCE5C741E/e383b428-16ad-451c-a591-891a6d203935"
-    accessed: 2027-01-01
-    note: "Chinese only. Dated 26 November 2026. From 3 December 2026, foreigners registering by text message with a chip ARC must verify with a physical NHI card; how to do it and help lines."
+    url: "https://web.customs.gov.tw/singlehtml/2222?cntId=ffcdaf1ecc6141d280a9308a30d18998"
+    accessed: 2027-01-02
+    note: "Chinese only. Press release. From 3 December 2026, foreigners registering by text message with a chip ARC must verify with a physical NHI card; how to do it and help lines."
+  - agency: "Ministry of Finance (Tax Portal)"
+    title: "網路購買國外貨物案例 (Examples: buying foreign goods online)"
+    url: "https://www.etax.nat.gov.tw/etwmain/tax-info/network-transaction-taxtation-area/consumer/oversea-online-shopping-case"
+    accessed: 2027-01-02
+    note: "Chinese only. Updated 11 September 2026. Worked examples: the courier pays the tax and collects it from you, and business tax at 5% of dutiable value plus duty and other taxes."
 related:
   - bring-prescription-medicine-into-taiwan
   - taiwan-citizen-digital-certificate-for-foreigners
   - when-can-i-join-nhi-taiwan-six-month-wait
 ---
 
-Small online orders from abroad come in tax-free, up to a value limit and a number of parcels. The Customs Act lets the Ministry of Finance set both [1], and the rules below are the ones it publishes.
+Small online orders from abroad come in tax-free, up to a value limit and a number of parcels. The Customs Act lets the Ministry of Finance set the value limit and excludes frequent imports [1]. The rules below are the ones the Ministry publishes.
 
 ## What you pay
 
@@ -52,19 +57,19 @@ Small online orders from abroad come in tax-free, up to a value limit and a numb
 
 The half-years run January to June and July to December, and the count resets on 1 January and 1 July [2]. For postal parcels, Taipei Customs measures the NT$2,000 against the CIF value (cost, insurance and freight) [3]. Parcels sent by post from the same sender to the same recipient on the same day are added together [2].
 
-Business tax is worked out on the dutiable value plus any duty and goods tax [2].
+Business tax is 5% of the dutiable value plus any duty and goods tax [6].
 
 ## Step by step
 
-1. **Check how it ships.** Postal parcels and courier (express) parcels are collected differently [2].
+1. **Check how it ships.** Postal parcels and courier (express) parcels are collected differently [2][6].
 2. **Postal parcel over NT$2,000 but under US$5,000:** the post office delivers it with a duty memo and collects the tax from you [3].
 3. **Postal parcel over US$5,000 (FOB):** you clear it yourself and pay at the customs office [3].
-4. **Courier parcel up to NT$50,000:** it can go through a simplified declaration, and the courier can pay the tax and collect it from you [2]. Above NT$50,000 it needs a full import declaration [2].
+4. **Courier parcel up to NT$50,000:** it can go through a simplified declaration [2], and the courier pays the tax first and collects it from you [6]. Above NT$50,000 it needs a full import declaration [2].
 5. **Disagree with the bill?** For postal parcels, file a written protest within 30 days of receiving the duty memo [3].
 
 ## EZ WAY for foreigners
 
-Courier parcels are declared by a broker acting for you. You can authorise that online through a real-name platform [2]. For individuals that platform is the EZ WAY (易利委) app [4].
+For courier parcels, customs runs real-name checks through the EZ WAY (易利委) app, which also offers faster clearance [4][5].
 
 - **Who can register:** anyone with an ARC, on an old or new-style number, since 30 March 2021 [4].
 - **Text-message sign-up now needs your NHI card.** From 3 December 2026, foreigners who register by text message with a chip ARC must verify once with a physical NHI card [5]. Existing text-message users, Taiwanese and foreign, are being asked in the app to do the same [5].
@@ -82,8 +87,7 @@ Courier parcels are declared by a broker acting for you. You can authorise that 
 
 ## What we could not confirm
 
-- **The business tax rate.** The Ministry of Finance page gives the formula but no rate [2].
-- **Whether courier parcels over NT$2,000 are taxed on the full value.** The Ministry says so for postal parcels [2]. Its courier section gives only the NT$2,000 exemption and does not state the full-value rule [2].
-- **What happens if you don't use EZ WAY.** The official pages describe the app as a way to authorise your broker online [2][5]. None we opened says a parcel is held or returned without it. Ask your courier.
+- **Whether courier parcels over NT$2,000 are taxed on the full value.** The Ministry says so for postal parcels [2]. Its courier rules give only the NT$2,000 exemption and do not state the full-value rule [2].
+- **What happens if you don't use EZ WAY.** The official pages we opened describe EZ WAY as a real-name and faster-clearance service [4][5]. None we opened says a parcel is held or returned without it. Ask your courier.
 - **Whether existing users who ignore the NHI card request lose access.** The release says users who complete it can keep using the app [5], but not what happens to those who don't.
 - **Any change to the NT$2,000 limit.** None of these official pages announces one.

@@ -5,14 +5,14 @@ description: "Yes, if your employer has five or more staff. The 2027 rate is 13%
 seoTitle: "Taiwan Labour Insurance for foreigners: cost, cover, eligibility"
 category: company
 published: 2027-01-01
-lastVerified: 2027-01-01
+lastVerified: 2027-01-02
 live: true
 sources:
   - agency: "Ministry of Justice (national laws database)"
     title: "勞工保險條例 (Labor Insurance Act)"
     url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001"
     accessed: 2027-01-01
-    note: "Chinese. Last amended 21 January 2026. Articles 2 (benefits), 6 (compulsory cover, foreign employees), 8 (voluntary cover), 11 (start of cover), 13 (rate), 15 (premium shares) and 58 (old-age benefit)."
+    note: "Chinese. Last amended 21 January 2026. Articles 2 (benefits), 6 (compulsory cover, foreign employees), 8 (voluntary cover), 11 (cover starts on notification), 13 (rate), 15 (premium shares) and 58 (old-age benefit)."
   - agency: "Bureau of Labor Insurance, Ministry of Labor"
     title: "自116年1月1日起，勞工保險費率依法調整為13%(含就業保險費率1%)"
     url: "https://www.bli.gov.tw/0110278.html"
@@ -78,7 +78,7 @@ Occupational injury insurance is a separate scheme. It is compulsory for every e
 
 ## Step by step
 
-1. **Your employer enrols you on your first day.** It files with the Bureau of Labor Insurance and attaches your work-permit documents [8]. Cover starts on the day the employer was required to notify, so a late filing leaves you uninsured until then [1].
+1. **Your employer enrols you on your first day.** It files with the Bureau of Labor Insurance and attaches your work-permit documents [8]. Cover starts on the day your employer notifies the Bureau, so if it files after your first day you are uninsured until then [1].
 2. **Check your payslip.** Your 20% share should appear as a deduction [1].
 3. **Claim when something happens.** The general scheme pays childbirth, injury and illness, disability, old-age and death benefits. The occupational injury scheme pays its own injury, medical, disability and death benefits [1].
 
@@ -96,7 +96,7 @@ You can claim at 60, and the qualifying age rises to 65 over time [1]. With 15 o
 
 - **Assuming a small employer has to enrol you.** Labour Insurance is compulsory only at five or more staff. Below that it is voluntary [1]. Occupational injury insurance is compulsory either way [4].
 - **Expecting unemployment benefit on a work permit or Gold Card alone.** Employment insurance covers foreign spouses of Taiwanese citizens and foreign professionals with permanent residency [5][6].
-- **Accepting enrolment a few days late.** Cover runs from the day the employer had to notify, which for a foreign employee is the first day of work [1][8].
+- **Accepting enrolment a few days late.** Cover starts only when the employer notifies the Bureau [1], and for a foreign employee that should be the first day of work [8].
 - **Budgeting on your full salary.** The premium stops at the NT$45,800 grade [3].
 - **Confusing Labour Insurance with the labour pension.** The pension is a separate account. See [labour pension for foreigners](/answers/taiwan-labour-pension-for-foreigners-take-it-when-leaving).
 
